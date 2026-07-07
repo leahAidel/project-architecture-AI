@@ -1,0 +1,624 @@
+2026-02-20 00:03:03 [Information] Get all gifts called
+2026-02-20 00:03:03 [Information] BLL: Get all gifts called
+2026-02-20 00:03:03 [Information] BLL: Retrieved gifts successfully
+2026-02-20 00:03:03 [Information] Returned gifts successfully
+2026-02-20 00:03:03 [Information] HTTP "GET" "/api/Gift" responded 200 in 18.6614 ms
+2026-02-20 00:03:05 [Information] HTTP "GET" "/api/Sponsor/5" responded 401 in 3.0616 ms
+2026-02-20 00:03:05 [Information] HTTP "GET" "/api/Sponsor/3" responded 401 in 3.0362 ms
+2026-02-20 00:03:05 [Information] HTTP "GET" "/api/Sponsor/2" responded 401 in 3.6015 ms
+2026-02-20 00:03:05 [Information] HTTP "GET" "/api/Sponsor/4" responded 401 in 0.5964 ms
+2026-02-20 00:03:05 [Information] HTTP "GET" "/api/Sponsor/15" responded 401 in 0.6982 ms
+2026-02-20 01:23:11 [Information] Get all gifts called
+2026-02-20 01:23:11 [Information] BLL: Get all gifts called
+2026-02-20 01:23:11 [Information] BLL: Retrieved gifts successfully
+2026-02-20 01:23:11 [Information] Returned gifts successfully
+2026-02-20 01:23:11 [Information] HTTP "GET" "/api/Gift" responded 200 in 135.5045 ms
+2026-02-20 01:23:11 [Information] HTTP "GET" "/api/Sponsor/2" responded 401 in 3.5368 ms
+2026-02-20 01:23:11 [Information] HTTP "GET" "/api/Sponsor/3" responded 401 in 4.1333 ms
+2026-02-20 01:23:11 [Information] HTTP "GET" "/api/Sponsor/4" responded 401 in 2.4671 ms
+2026-02-20 01:23:11 [Information] HTTP "GET" "/api/Sponsor/15" responded 401 in 13.3837 ms
+2026-02-20 01:23:11 [Information] HTTP "GET" "/api/Sponsor/5" responded 401 in 15.6924 ms
+2026-02-20 01:23:14 [Information] Get all gifts called
+2026-02-20 01:23:14 [Information] BLL: Get all gifts called
+2026-02-20 01:23:14 [Information] BLL: Retrieved gifts successfully
+2026-02-20 01:23:14 [Information] Returned gifts successfully
+2026-02-20 01:23:14 [Information] HTTP "GET" "/api/Gift" responded 200 in 18.2991 ms
+2026-02-20 01:23:14 [Information] Get all gifts called
+2026-02-20 01:23:14 [Information] BLL: Get all gifts called
+2026-02-20 01:23:14 [Information] BLL: Retrieved gifts successfully
+2026-02-20 01:23:14 [Information] Returned gifts successfully
+2026-02-20 01:23:14 [Information] HTTP "GET" "/api/Gift" responded 200 in 43.2074 ms
+2026-02-20 01:24:26 [Information] Login attempt for Email: "leah@gmail.com"
+2026-02-20 01:24:26 [Information] BLL: Login attempt for Email: "leah@gmail.com"
+2026-02-20 01:24:26 [Information] BLL: Login successful. UserId: 9
+2026-02-20 01:24:26 [Information] BLL: CreateToken called for UserId: 9, Email: "leah@gmail.com"
+2026-02-20 01:24:26 [Information] BLL: Token created successfully for UserId: 9. ExpireMinutes: 60
+2026-02-20 01:24:26 [Information] Login successful. UserId: 9
+2026-02-20 01:24:26 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 47.0402 ms
+2026-02-20 01:24:27 [Information] Get all gifts called
+2026-02-20 01:24:27 [Information] BLL: Get all gifts called
+2026-02-20 01:24:27 [Information] BLL: Retrieved gifts successfully
+2026-02-20 01:24:27 [Information] Returned gifts successfully
+2026-02-20 01:24:27 [Information] HTTP "GET" "/api/Gift" responded 200 in 40.0034 ms
+2026-02-20 01:24:27 [Information] Get all gifts called
+2026-02-20 01:24:27 [Information] BLL: Get all gifts called
+2026-02-20 01:24:27 [Information] BLL: Retrieved gifts successfully
+2026-02-20 01:24:27 [Information] Returned gifts successfully
+2026-02-20 01:24:27 [Information] HTTP "GET" "/api/Gift" responded 200 in 12.5715 ms
+2026-02-20 01:25:29 [Information] Get all gifts called
+2026-02-20 01:25:29 [Information] BLL: Get all gifts called
+2026-02-20 01:25:29 [Information] BLL: Retrieved gifts successfully
+2026-02-20 01:25:29 [Information] Returned gifts successfully
+2026-02-20 01:25:29 [Information] HTTP "GET" "/api/Gift" responded 200 in 26.6854 ms
+2026-02-20 01:25:29 [Information] Get all gifts called
+2026-02-20 01:25:29 [Information] BLL: Get all gifts called
+2026-02-20 01:25:29 [Information] BLL: Retrieved gifts successfully
+2026-02-20 01:25:29 [Information] Returned gifts successfully
+2026-02-20 01:25:29 [Information] HTTP "GET" "/api/Gift" responded 200 in 27.8389 ms
+2026-02-20 01:26:06 [Information] Login attempt for Email: "leah@gmail.com"
+2026-02-20 01:26:06 [Information] BLL: Login attempt for Email: "leah@gmail.com"
+2026-02-20 01:26:06 [Information] BLL: Login successful. UserId: 9
+2026-02-20 01:26:06 [Information] BLL: CreateToken called for UserId: 9, Email: "leah@gmail.com"
+2026-02-20 01:26:06 [Information] BLL: Token created successfully for UserId: 9. ExpireMinutes: 60
+2026-02-20 01:26:06 [Information] Login successful. UserId: 9
+2026-02-20 01:26:06 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 72.6378 ms
+2026-02-20 01:26:07 [Information] Get all gifts called
+2026-02-20 01:26:07 [Information] BLL: Get all gifts called
+2026-02-20 01:26:07 [Information] BLL: Retrieved gifts successfully
+2026-02-20 01:26:07 [Information] Returned gifts successfully
+2026-02-20 01:26:07 [Information] HTTP "GET" "/api/Gift" responded 200 in 27.2583 ms
+2026-02-20 01:26:07 [Information] Get all gifts called
+2026-02-20 01:26:07 [Information] BLL: Get all gifts called
+2026-02-20 01:26:07 [Information] BLL: Retrieved gifts successfully
+2026-02-20 01:26:07 [Information] Returned gifts successfully
+2026-02-20 01:26:07 [Information] HTTP "GET" "/api/Gift" responded 200 in 16.4803 ms
+2026-02-20 01:26:26 [Information] Login attempt for Email: "a@a.a"
+2026-02-20 01:26:26 [Information] BLL: Login attempt for Email: "a@a.a"
+2026-02-20 01:26:26 [Information] BLL: Login successful. UserId: 8
+2026-02-20 01:26:26 [Information] BLL: CreateToken called for UserId: 8, Email: "a@a.a"
+2026-02-20 01:26:26 [Information] BLL: Token created successfully for UserId: 8. ExpireMinutes: 60
+2026-02-20 01:26:26 [Information] Login successful. UserId: 8
+2026-02-20 01:26:26 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 21.8019 ms
+2026-02-20 01:26:27 [Information] Get all gifts called
+2026-02-20 01:26:27 [Information] BLL: Get all gifts called
+2026-02-20 01:26:27 [Information] BLL: Retrieved gifts successfully
+2026-02-20 01:26:27 [Information] Returned gifts successfully
+2026-02-20 01:26:27 [Information] HTTP "GET" "/api/Gift" responded 200 in 8.3697 ms
+2026-02-20 01:26:27 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-20 01:26:27 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-20 01:26:27 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-20 01:26:27 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-20 01:26:27 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-20 01:26:27 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-20 01:26:27 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-20 01:26:27 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-20 01:26:27 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-20 01:26:27 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 22.4925 ms
+2026-02-20 01:26:27 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-20 01:26:27 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 34.1282 ms
+2026-02-20 01:26:27 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 51.6790 ms
+2026-02-20 01:26:27 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 62.9805 ms
+2026-02-20 01:26:27 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 64.0613 ms
+2026-02-20 01:26:32 [Information] Get all gifts called
+2026-02-20 01:26:32 [Information] BLL: Get all gifts called
+2026-02-20 01:26:32 [Information] BLL: Retrieved gifts successfully
+2026-02-20 01:26:32 [Information] Returned gifts successfully
+2026-02-20 01:26:32 [Information] HTTP "GET" "/api/Gift" responded 200 in 9.9201 ms
+2026-02-20 01:26:32 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-20 01:26:32 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-20 01:26:32 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-20 01:26:32 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-20 01:26:32 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-20 01:26:32 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-20 01:26:32 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-20 01:26:32 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-20 01:26:32 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-20 01:26:32 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-20 01:26:32 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 20.5662 ms
+2026-02-20 01:26:32 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 29.8636 ms
+2026-02-20 01:26:32 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 16.9923 ms
+2026-02-20 01:26:32 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 31.6853 ms
+2026-02-20 01:26:32 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 34.7151 ms
+2026-02-20 01:28:57 [Information] Delete gift called. GiftId: 1
+2026-02-20 01:28:57 [Information] BLL: Delete gift called. GiftId: 1
+2026-02-20 01:28:57 [Warning] Invalid operation while deleting gift. GiftId: 1
+System.InvalidOperationException: This gift already has tickets assigned and cannot be deleted
+   at project.DAL.GiftDAL.Delete(Int32 id) in C:\Users\This User\Desktop\final project\server\project\DAL\GiftDAL.cs:line 78
+   at project.BLL.GiftBLL.Delete(Int32 id) in C:\Users\This User\Desktop\final project\server\project\BLL\GiftBLL.cs:line 65
+   at project.Controllers.GiftController.Delete(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\GiftController.cs:line 237
+2026-02-20 01:28:57 [Information] HTTP "DELETE" "/api/Gift/1" responded 400 in 554.6920 ms
+2026-02-20 01:29:04 [Information] Delete gift called. GiftId: 35
+2026-02-20 01:29:04 [Information] BLL: Delete gift called. GiftId: 35
+2026-02-20 01:29:04 [Information] BLL: Gift deleted successfully. GiftId: 35
+2026-02-20 01:29:04 [Information] Gift deleted successfully. GiftId: 35
+2026-02-20 01:29:04 [Information] HTTP "DELETE" "/api/Gift/35" responded 204 in 307.7911 ms
+2026-02-20 02:55:49 [Information] Get all gifts called
+2026-02-20 02:55:49 [Information] BLL: Get all gifts called
+2026-02-20 02:55:50 [Information] BLL: Retrieved gifts successfully
+2026-02-20 02:55:50 [Information] Returned gifts successfully
+2026-02-20 02:55:50 [Information] HTTP "GET" "/api/Gift" responded 200 in 189.7416 ms
+2026-02-20 02:55:50 [Information] HTTP "GET" "/api/Sponsor/5" responded 401 in 7.5360 ms
+2026-02-20 02:55:50 [Information] HTTP "GET" "/api/Sponsor/2" responded 401 in 7.6684 ms
+2026-02-20 02:55:50 [Information] HTTP "GET" "/api/Sponsor/4" responded 401 in 46.5924 ms
+2026-02-20 02:55:50 [Information] HTTP "GET" "/api/Sponsor/3" responded 401 in 47.4336 ms
+2026-02-20 02:55:50 [Information] HTTP "GET" "/api/Sponsor/15" responded 401 in 0.7981 ms
+2026-02-20 02:59:15 [Information] Get all gifts called
+2026-02-20 02:59:15 [Information] BLL: Get all gifts called
+2026-02-20 02:59:15 [Information] BLL: Retrieved gifts successfully
+2026-02-20 02:59:15 [Information] Returned gifts successfully
+2026-02-20 02:59:15 [Information] HTTP "GET" "/api/Gift" responded 200 in 116.6316 ms
+2026-02-20 02:59:15 [Information] HTTP "GET" "/api/Sponsor/5" responded 401 in 9.0735 ms
+2026-02-20 02:59:15 [Information] HTTP "GET" "/api/Sponsor/3" responded 401 in 2.3076 ms
+2026-02-20 02:59:15 [Information] HTTP "GET" "/api/Sponsor/15" responded 401 in 2.4498 ms
+2026-02-20 02:59:15 [Information] HTTP "GET" "/api/Sponsor/2" responded 401 in 93.7656 ms
+2026-02-20 02:59:15 [Information] HTTP "GET" "/api/Sponsor/4" responded 401 in 104.1971 ms
+2026-02-20 02:59:25 [Information] Get all gifts called
+2026-02-20 02:59:25 [Information] BLL: Get all gifts called
+2026-02-20 02:59:25 [Information] BLL: Retrieved gifts successfully
+2026-02-20 02:59:25 [Information] Returned gifts successfully
+2026-02-20 02:59:25 [Information] HTTP "GET" "/api/Gift" responded 200 in 18.8634 ms
+2026-02-20 02:59:25 [Information] HTTP "GET" "/api/Sponsor/5" responded 401 in 1.2107 ms
+2026-02-20 02:59:25 [Information] HTTP "GET" "/api/Sponsor/4" responded 401 in 10.3661 ms
+2026-02-20 02:59:25 [Information] HTTP "GET" "/api/Sponsor/3" responded 401 in 1.3122 ms
+2026-02-20 02:59:25 [Information] HTTP "GET" "/api/Sponsor/2" responded 401 in 1.7218 ms
+2026-02-20 02:59:25 [Information] HTTP "GET" "/api/Sponsor/15" responded 401 in 11.7721 ms
+2026-02-20 02:59:29 [Information] Get all gifts called
+2026-02-20 02:59:29 [Information] BLL: Get all gifts called
+2026-02-20 02:59:29 [Information] BLL: Retrieved gifts successfully
+2026-02-20 02:59:29 [Information] Returned gifts successfully
+2026-02-20 02:59:29 [Information] HTTP "GET" "/api/Gift" responded 200 in 7.6202 ms
+2026-02-20 02:59:29 [Information] Get all gifts called
+2026-02-20 02:59:29 [Information] BLL: Get all gifts called
+2026-02-20 02:59:29 [Information] BLL: Retrieved gifts successfully
+2026-02-20 02:59:29 [Information] Returned gifts successfully
+2026-02-20 02:59:29 [Information] HTTP "GET" "/api/Gift" responded 200 in 36.2451 ms
+2026-02-20 02:59:32 [Information] HTTP "GET" "/api/Sponsor" responded 401 in 0.9796 ms
+2026-02-20 02:59:34 [Information] Get all gifts called
+2026-02-20 02:59:34 [Information] BLL: Get all gifts called
+2026-02-20 02:59:34 [Information] BLL: Retrieved gifts successfully
+2026-02-20 02:59:34 [Information] Returned gifts successfully
+2026-02-20 02:59:34 [Information] HTTP "GET" "/api/Gift" responded 200 in 10.0037 ms
+2026-02-20 02:59:34 [Information] HTTP "GET" "/api/Sponsor/3" responded 401 in 28.3590 ms
+2026-02-20 02:59:34 [Information] HTTP "GET" "/api/Sponsor/5" responded 401 in 31.9406 ms
+2026-02-20 02:59:34 [Information] HTTP "GET" "/api/Sponsor/4" responded 401 in 28.1981 ms
+2026-02-20 02:59:34 [Information] HTTP "GET" "/api/Sponsor/15" responded 401 in 26.0302 ms
+2026-02-20 02:59:34 [Information] HTTP "GET" "/api/Sponsor/2" responded 401 in 32.8765 ms
+2026-02-20 02:59:36 [Information] Get all gifts called
+2026-02-20 02:59:36 [Information] BLL: Get all gifts called
+2026-02-20 02:59:36 [Information] BLL: Retrieved gifts successfully
+2026-02-20 02:59:36 [Information] Returned gifts successfully
+2026-02-20 02:59:36 [Information] HTTP "GET" "/api/Gift" responded 200 in 6.5797 ms
+2026-02-20 02:59:36 [Information] Get all gifts called
+2026-02-20 02:59:36 [Information] BLL: Get all gifts called
+2026-02-20 02:59:36 [Information] BLL: Retrieved gifts successfully
+2026-02-20 02:59:36 [Information] Returned gifts successfully
+2026-02-20 02:59:36 [Information] HTTP "GET" "/api/Gift" responded 200 in 8.0888 ms
+2026-02-20 02:59:37 [Information] Get all gifts called
+2026-02-20 02:59:37 [Information] BLL: Get all gifts called
+2026-02-20 02:59:37 [Information] BLL: Retrieved gifts successfully
+2026-02-20 02:59:37 [Information] Returned gifts successfully
+2026-02-20 02:59:37 [Information] HTTP "GET" "/api/Gift" responded 200 in 37.9468 ms
+2026-02-20 02:59:37 [Information] Get all gifts called
+2026-02-20 02:59:37 [Information] BLL: Get all gifts called
+2026-02-20 02:59:37 [Information] BLL: Retrieved gifts successfully
+2026-02-20 02:59:37 [Information] Returned gifts successfully
+2026-02-20 02:59:37 [Information] HTTP "GET" "/api/Gift" responded 200 in 15.4934 ms
+2026-02-20 02:59:39 [Information] Get all gifts called
+2026-02-20 02:59:39 [Information] BLL: Get all gifts called
+2026-02-20 02:59:39 [Information] BLL: Retrieved gifts successfully
+2026-02-20 02:59:39 [Information] Returned gifts successfully
+2026-02-20 02:59:39 [Information] HTTP "GET" "/api/Gift" responded 200 in 13.1170 ms
+2026-02-20 02:59:39 [Information] Get all gifts called
+2026-02-20 02:59:39 [Information] BLL: Get all gifts called
+2026-02-20 02:59:39 [Information] BLL: Retrieved gifts successfully
+2026-02-20 02:59:39 [Information] Returned gifts successfully
+2026-02-20 02:59:39 [Information] HTTP "GET" "/api/Gift" responded 200 in 28.7201 ms
+2026-02-20 02:59:40 [Information] Get all gifts called
+2026-02-20 02:59:40 [Information] BLL: Get all gifts called
+2026-02-20 02:59:40 [Information] BLL: Retrieved gifts successfully
+2026-02-20 02:59:40 [Information] Returned gifts successfully
+2026-02-20 02:59:40 [Information] HTTP "GET" "/api/Gift" responded 200 in 15.4765 ms
+2026-02-20 02:59:40 [Information] Get all gifts called
+2026-02-20 02:59:40 [Information] BLL: Get all gifts called
+2026-02-20 02:59:40 [Information] BLL: Retrieved gifts successfully
+2026-02-20 02:59:40 [Information] Returned gifts successfully
+2026-02-20 02:59:40 [Information] HTTP "GET" "/api/Gift" responded 200 in 18.6562 ms
+2026-02-20 05:04:45 [Information] Get all gifts called
+2026-02-20 05:04:45 [Information] BLL: Get all gifts called
+2026-02-20 05:04:45 [Information] BLL: Retrieved gifts successfully
+2026-02-20 05:04:45 [Information] Returned gifts successfully
+2026-02-20 05:04:45 [Information] HTTP "GET" "/api/Gift" responded 200 in 67.8251 ms
+2026-02-20 05:04:45 [Information] Get all gifts called
+2026-02-20 05:04:45 [Information] BLL: Get all gifts called
+2026-02-20 05:04:45 [Information] BLL: Retrieved gifts successfully
+2026-02-20 05:04:45 [Information] Returned gifts successfully
+2026-02-20 05:04:45 [Information] HTTP "GET" "/api/Gift" responded 200 in 8.8148 ms
+2026-02-20 05:05:04 [Information] Get all gifts called
+2026-02-20 05:05:04 [Information] BLL: Get all gifts called
+2026-02-20 05:05:04 [Information] BLL: Retrieved gifts successfully
+2026-02-20 05:05:04 [Information] Returned gifts successfully
+2026-02-20 05:05:04 [Information] HTTP "GET" "/api/Gift" responded 200 in 20.2156 ms
+2026-02-20 05:05:04 [Information] HTTP "GET" "/api/Sponsor/2" responded 401 in 10.0643 ms
+2026-02-20 05:05:04 [Information] HTTP "GET" "/api/Sponsor/5" responded 401 in 5.5251 ms
+2026-02-20 05:05:04 [Information] HTTP "GET" "/api/Sponsor/3" responded 401 in 17.4017 ms
+2026-02-20 05:05:04 [Information] HTTP "GET" "/api/Sponsor/4" responded 401 in 10.3656 ms
+2026-02-20 05:05:04 [Information] HTTP "GET" "/api/Sponsor/15" responded 401 in 2.4330 ms
+2026-02-20 05:48:01 [Information] Get all gifts called
+2026-02-20 05:48:01 [Information] BLL: Get all gifts called
+2026-02-20 05:48:01 [Information] BLL: Retrieved gifts successfully
+2026-02-20 05:48:01 [Information] Returned gifts successfully
+2026-02-20 05:48:01 [Information] HTTP "GET" "/api/Gift" responded 200 in 49.8804 ms
+2026-02-20 05:48:01 [Information] HTTP "GET" "/api/Sponsor/2" responded 401 in 0.9079 ms
+2026-02-20 05:48:01 [Information] HTTP "GET" "/api/Sponsor/5" responded 401 in 0.7815 ms
+2026-02-20 05:48:01 [Information] HTTP "GET" "/api/Sponsor/3" responded 401 in 0.7059 ms
+2026-02-20 05:48:01 [Information] HTTP "GET" "/api/Sponsor/4" responded 401 in 1.2874 ms
+2026-02-20 05:48:01 [Information] HTTP "GET" "/api/Sponsor/15" responded 401 in 2.6666 ms
+2026-02-20 05:48:13 [Information] Get all gifts called
+2026-02-20 05:48:13 [Information] BLL: Get all gifts called
+2026-02-20 05:48:13 [Information] BLL: Retrieved gifts successfully
+2026-02-20 05:48:13 [Information] Returned gifts successfully
+2026-02-20 05:48:13 [Information] HTTP "GET" "/api/Gift" responded 200 in 24.6019 ms
+2026-02-20 05:48:17 [Information] HTTP "GET" "/api/Sponsor/2" responded 401 in 2.0436 ms
+2026-02-20 05:48:17 [Information] HTTP "GET" "/api/Sponsor/5" responded 401 in 1.5647 ms
+2026-02-20 05:48:17 [Information] HTTP "GET" "/api/Sponsor/4" responded 401 in 2.0099 ms
+2026-02-20 05:48:17 [Information] HTTP "GET" "/api/Sponsor/3" responded 401 in 1.4450 ms
+2026-02-20 05:48:17 [Information] HTTP "GET" "/api/Sponsor/15" responded 401 in 6.0766 ms
+2026-02-20 11:59:09 [Information] Get all gifts called
+2026-02-20 11:59:09 [Information] BLL: Get all gifts called
+2026-02-20 11:59:09 [Information] BLL: Retrieved gifts successfully
+2026-02-20 11:59:09 [Information] Returned gifts successfully
+2026-02-20 11:59:09 [Information] HTTP "GET" "/api/Gift" responded 200 in 65.8240 ms
+2026-02-20 11:59:10 [Information] HTTP "GET" "/api/Sponsor/2" responded 401 in 7.5687 ms
+2026-02-20 11:59:10 [Information] HTTP "GET" "/api/Sponsor/5" responded 401 in 0.8413 ms
+2026-02-20 11:59:10 [Information] HTTP "GET" "/api/Sponsor/3" responded 401 in 0.7452 ms
+2026-02-20 11:59:10 [Information] HTTP "GET" "/api/Sponsor/4" responded 401 in 1.7128 ms
+2026-02-20 11:59:13 [Information] HTTP "GET" "/api/Sponsor/15" responded 401 in 0.9285 ms
+2026-02-20 12:02:44 [Information] Get all gifts called
+2026-02-20 12:02:44 [Information] BLL: Get all gifts called
+2026-02-20 12:02:44 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:02:44 [Information] Returned gifts successfully
+2026-02-20 12:02:44 [Information] HTTP "GET" "/api/Gift" responded 200 in 26.6847 ms
+2026-02-20 12:02:44 [Information] Get all gifts called
+2026-02-20 12:02:44 [Information] BLL: Get all gifts called
+2026-02-20 12:02:44 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:02:44 [Information] Returned gifts successfully
+2026-02-20 12:02:44 [Information] HTTP "GET" "/api/Gift" responded 200 in 8.9948 ms
+2026-02-20 12:20:21 [Information] Get all gifts called
+2026-02-20 12:20:21 [Information] BLL: Get all gifts called
+2026-02-20 12:20:21 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:20:21 [Information] Returned gifts successfully
+2026-02-20 12:20:21 [Information] HTTP "GET" "/api/Gift" responded 200 in 11.7955 ms
+2026-02-20 12:20:21 [Information] Get all gifts called
+2026-02-20 12:20:21 [Information] BLL: Get all gifts called
+2026-02-20 12:20:21 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:20:21 [Information] Returned gifts successfully
+2026-02-20 12:20:21 [Information] HTTP "GET" "/api/Gift" responded 200 in 6.6395 ms
+2026-02-20 12:26:05 [Information] Get all gifts called
+2026-02-20 12:26:05 [Information] BLL: Get all gifts called
+2026-02-20 12:26:05 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:26:05 [Information] Returned gifts successfully
+2026-02-20 12:26:05 [Information] HTTP "GET" "/api/Gift" responded 200 in 91.7069 ms
+2026-02-20 12:26:05 [Information] Get all gifts called
+2026-02-20 12:26:05 [Information] BLL: Get all gifts called
+2026-02-20 12:26:05 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:26:05 [Information] Returned gifts successfully
+2026-02-20 12:26:05 [Information] HTTP "GET" "/api/Gift" responded 200 in 17.0786 ms
+2026-02-20 12:26:10 [Information] Get all gifts called
+2026-02-20 12:26:10 [Information] BLL: Get all gifts called
+2026-02-20 12:26:10 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:26:10 [Information] Returned gifts successfully
+2026-02-20 12:26:10 [Information] HTTP "GET" "/api/Gift" responded 200 in 12.3580 ms
+2026-02-20 12:26:10 [Information] Get all gifts called
+2026-02-20 12:26:10 [Information] BLL: Get all gifts called
+2026-02-20 12:26:10 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:26:10 [Information] Returned gifts successfully
+2026-02-20 12:26:10 [Information] HTTP "GET" "/api/Gift" responded 200 in 25.4387 ms
+2026-02-20 12:26:16 [Information] Get all gifts called
+2026-02-20 12:26:16 [Information] BLL: Get all gifts called
+2026-02-20 12:26:16 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:26:16 [Information] Returned gifts successfully
+2026-02-20 12:26:16 [Information] HTTP "GET" "/api/Gift" responded 200 in 8.8508 ms
+2026-02-20 12:26:16 [Information] Get all gifts called
+2026-02-20 12:26:16 [Information] BLL: Get all gifts called
+2026-02-20 12:26:16 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:26:16 [Information] Returned gifts successfully
+2026-02-20 12:26:16 [Information] HTTP "GET" "/api/Gift" responded 200 in 21.0314 ms
+2026-02-20 12:26:43 [Information] Get all gifts called
+2026-02-20 12:26:43 [Information] BLL: Get all gifts called
+2026-02-20 12:26:43 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:26:43 [Information] Returned gifts successfully
+2026-02-20 12:26:43 [Information] HTTP "GET" "/api/Gift" responded 200 in 24.5966 ms
+2026-02-20 12:26:43 [Information] Get all gifts called
+2026-02-20 12:26:43 [Information] BLL: Get all gifts called
+2026-02-20 12:26:43 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:26:43 [Information] Returned gifts successfully
+2026-02-20 12:26:43 [Information] HTTP "GET" "/api/Gift" responded 200 in 11.3404 ms
+2026-02-20 12:27:29 [Information] Get all gifts called
+2026-02-20 12:27:29 [Information] BLL: Get all gifts called
+2026-02-20 12:27:29 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:27:29 [Information] Returned gifts successfully
+2026-02-20 12:27:29 [Information] HTTP "GET" "/api/Gift" responded 200 in 16.9847 ms
+2026-02-20 12:27:29 [Information] Get all gifts called
+2026-02-20 12:27:29 [Information] BLL: Get all gifts called
+2026-02-20 12:27:29 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:27:29 [Information] Returned gifts successfully
+2026-02-20 12:27:29 [Information] HTTP "GET" "/api/Gift" responded 200 in 11.2510 ms
+2026-02-20 12:27:44 [Information] Login attempt for Email: "a@a.a"
+2026-02-20 12:27:44 [Information] BLL: Login attempt for Email: "a@a.a"
+2026-02-20 12:27:44 [Information] BLL: Login successful. UserId: 8
+2026-02-20 12:27:44 [Information] BLL: CreateToken called for UserId: 8, Email: "a@a.a"
+2026-02-20 12:27:44 [Information] BLL: Token created successfully for UserId: 8. ExpireMinutes: 60
+2026-02-20 12:27:44 [Information] Login successful. UserId: 8
+2026-02-20 12:27:44 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 63.2491 ms
+2026-02-20 12:27:45 [Information] Get all gifts called
+2026-02-20 12:27:45 [Information] BLL: Get all gifts called
+2026-02-20 12:27:45 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:27:45 [Information] Returned gifts successfully
+2026-02-20 12:27:45 [Information] HTTP "GET" "/api/Gift" responded 200 in 8.5637 ms
+2026-02-20 12:27:45 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-20 12:27:45 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-20 12:27:45 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-20 12:27:45 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-20 12:27:45 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-20 12:27:45 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-20 12:27:45 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 18.8411 ms
+2026-02-20 12:27:45 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-20 12:27:45 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-20 12:27:45 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-20 12:27:45 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 36.0267 ms
+2026-02-20 12:27:45 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 34.0274 ms
+2026-02-20 12:27:45 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-20 12:27:45 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 48.7857 ms
+2026-02-20 12:27:45 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 41.6267 ms
+2026-02-20 12:27:50 [Information] Get all gifts called
+2026-02-20 12:27:50 [Information] BLL: Get all gifts called
+2026-02-20 12:27:50 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:27:50 [Information] Returned gifts successfully
+2026-02-20 12:27:50 [Information] HTTP "GET" "/api/Gift" responded 200 in 6.5119 ms
+2026-02-20 12:27:50 [Information] Get all gifts called
+2026-02-20 12:27:50 [Information] BLL: Get all gifts called
+2026-02-20 12:27:50 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:27:50 [Information] Returned gifts successfully
+2026-02-20 12:27:50 [Information] HTTP "GET" "/api/Gift" responded 200 in 11.1631 ms
+2026-02-20 12:27:51 [Information] Get all sponsors called
+2026-02-20 12:27:51 [Information] BLL: Get all sponsors called
+2026-02-20 12:27:51 [Information] BLL: Retrieved sponsors successfully
+2026-02-20 12:27:51 [Information] Returned sponsors successfully
+2026-02-20 12:27:51 [Information] HTTP "GET" "/api/Sponsor" responded 200 in 11.9579 ms
+2026-02-20 12:27:51 [Information] GetGifts called for SponsorId: 2
+2026-02-20 12:27:51 [Information] GetGifts called for SponsorId: 3
+2026-02-20 12:27:51 [Information] BLL: GetGifts called. SponsorId: 2
+2026-02-20 12:27:51 [Information] BLL: GetGifts called. SponsorId: 3
+2026-02-20 12:27:51 [Information] GetGifts called for SponsorId: 16
+2026-02-20 12:27:51 [Information] GetGifts called for SponsorId: 15
+2026-02-20 12:27:51 [Information] BLL: GetGifts called. SponsorId: 16
+2026-02-20 12:27:51 [Information] BLL: GetGifts called. SponsorId: 15
+2026-02-20 12:27:51 [Information] GetGifts called for SponsorId: 5
+2026-02-20 12:27:51 [Information] GetGifts called for SponsorId: 4
+2026-02-20 12:27:51 [Information] BLL: GetGifts called. SponsorId: 5
+2026-02-20 12:27:51 [Information] BLL: Retrieved gifts for SponsorId: 2
+2026-02-20 12:27:51 [Information] BLL: GetGifts called. SponsorId: 4
+2026-02-20 12:27:51 [Information] BLL: Retrieved gifts for SponsorId: 16
+2026-02-20 12:27:51 [Information] Returned gifts for SponsorId: 2
+2026-02-20 12:27:51 [Information] Returned gifts for SponsorId: 16
+2026-02-20 12:27:51 [Information] HTTP "GET" "/api/Sponsor/2/gifts" responded 200 in 78.1105 ms
+2026-02-20 12:27:51 [Information] HTTP "GET" "/api/Sponsor/16/gifts" responded 200 in 77.2727 ms
+2026-02-20 12:27:51 [Information] BLL: Retrieved gifts for SponsorId: 15
+2026-02-20 12:27:51 [Information] BLL: Retrieved gifts for SponsorId: 4
+2026-02-20 12:27:51 [Information] BLL: Retrieved gifts for SponsorId: 3
+2026-02-20 12:27:51 [Information] BLL: Retrieved gifts for SponsorId: 5
+2026-02-20 12:27:51 [Information] Returned gifts for SponsorId: 15
+2026-02-20 12:27:51 [Information] Returned gifts for SponsorId: 4
+2026-02-20 12:27:51 [Information] Returned gifts for SponsorId: 3
+2026-02-20 12:27:51 [Information] Returned gifts for SponsorId: 5
+2026-02-20 12:27:51 [Information] HTTP "GET" "/api/Sponsor/15/gifts" responded 200 in 91.6248 ms
+2026-02-20 12:27:51 [Information] HTTP "GET" "/api/Sponsor/4/gifts" responded 200 in 94.4010 ms
+2026-02-20 12:27:51 [Information] HTTP "GET" "/api/Sponsor/3/gifts" responded 200 in 97.5331 ms
+2026-02-20 12:27:51 [Information] HTTP "GET" "/api/Sponsor/5/gifts" responded 200 in 94.6297 ms
+2026-02-20 12:28:05 [Information] Login attempt for Email: "leah@gmail.com"
+2026-02-20 12:28:05 [Information] BLL: Login attempt for Email: "leah@gmail.com"
+2026-02-20 12:28:05 [Information] BLL: Login successful. UserId: 9
+2026-02-20 12:28:05 [Information] BLL: CreateToken called for UserId: 9, Email: "leah@gmail.com"
+2026-02-20 12:28:05 [Information] BLL: Token created successfully for UserId: 9. ExpireMinutes: 60
+2026-02-20 12:28:05 [Information] Login successful. UserId: 9
+2026-02-20 12:28:05 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 31.1567 ms
+2026-02-20 12:28:06 [Information] Get all gifts called
+2026-02-20 12:28:06 [Information] BLL: Get all gifts called
+2026-02-20 12:28:06 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:28:06 [Information] Returned gifts successfully
+2026-02-20 12:28:06 [Information] HTTP "GET" "/api/Gift" responded 200 in 6.5022 ms
+2026-02-20 12:28:06 [Information] Get all gifts called
+2026-02-20 12:28:06 [Information] BLL: Get all gifts called
+2026-02-20 12:28:06 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:28:06 [Information] Returned gifts successfully
+2026-02-20 12:28:06 [Information] HTTP "GET" "/api/Gift" responded 200 in 9.7895 ms
+2026-02-20 12:38:57 [Information] Get all gifts called
+2026-02-20 12:38:57 [Information] BLL: Get all gifts called
+2026-02-20 12:38:57 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:38:57 [Information] Returned gifts successfully
+2026-02-20 12:38:57 [Information] HTTP "GET" "/api/Gift" responded 200 in 32.7029 ms
+2026-02-20 12:38:57 [Information] Get all gifts called
+2026-02-20 12:38:57 [Information] BLL: Get all gifts called
+2026-02-20 12:38:57 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:38:57 [Information] Returned gifts successfully
+2026-02-20 12:38:57 [Information] HTTP "GET" "/api/Gift" responded 200 in 6.9633 ms
+2026-02-20 12:43:23 [Information] Get all gifts called
+2026-02-20 12:43:23 [Information] BLL: Get all gifts called
+2026-02-20 12:43:23 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:43:23 [Information] Returned gifts successfully
+2026-02-20 12:43:23 [Information] HTTP "GET" "/api/Gift" responded 200 in 174.6419 ms
+2026-02-20 12:43:23 [Information] Get all gifts called
+2026-02-20 12:43:23 [Information] BLL: Get all gifts called
+2026-02-20 12:43:23 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:43:23 [Information] Returned gifts successfully
+2026-02-20 12:43:23 [Information] HTTP "GET" "/api/Gift" responded 200 in 11.1614 ms
+2026-02-20 12:49:46 [Information] Get all gifts called
+2026-02-20 12:49:46 [Information] BLL: Get all gifts called
+2026-02-20 12:49:46 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:49:46 [Information] Returned gifts successfully
+2026-02-20 12:49:46 [Information] HTTP "GET" "/api/Gift" responded 200 in 38.9535 ms
+2026-02-20 12:49:46 [Information] Get all gifts called
+2026-02-20 12:49:46 [Information] BLL: Get all gifts called
+2026-02-20 12:49:46 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:49:46 [Information] Returned gifts successfully
+2026-02-20 12:49:46 [Information] HTTP "GET" "/api/Gift" responded 200 in 15.1285 ms
+2026-02-20 12:56:21 [Information] Get all gifts called
+2026-02-20 12:56:21 [Information] BLL: Get all gifts called
+2026-02-20 12:56:21 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:56:21 [Information] Returned gifts successfully
+2026-02-20 12:56:21 [Information] HTTP "GET" "/api/Gift" responded 200 in 38.3391 ms
+2026-02-20 12:56:21 [Information] Get all gifts called
+2026-02-20 12:56:21 [Information] BLL: Get all gifts called
+2026-02-20 12:56:21 [Information] BLL: Retrieved gifts successfully
+2026-02-20 12:56:21 [Information] Returned gifts successfully
+2026-02-20 12:56:21 [Information] HTTP "GET" "/api/Gift" responded 200 in 11.5068 ms
+2026-02-20 13:15:05 [Information] Get all gifts called
+2026-02-20 13:15:05 [Information] BLL: Get all gifts called
+2026-02-20 13:15:05 [Information] BLL: Retrieved gifts successfully
+2026-02-20 13:15:05 [Information] Returned gifts successfully
+2026-02-20 13:15:05 [Information] HTTP "GET" "/api/Gift" responded 200 in 20.4499 ms
+2026-02-20 13:15:05 [Information] Get all gifts called
+2026-02-20 13:15:05 [Information] BLL: Get all gifts called
+2026-02-20 13:15:05 [Information] BLL: Retrieved gifts successfully
+2026-02-20 13:15:05 [Information] Returned gifts successfully
+2026-02-20 13:15:05 [Information] HTTP "GET" "/api/Gift" responded 200 in 11.6948 ms
+2026-02-20 14:19:42 [Information] Get all gifts called
+2026-02-20 14:19:42 [Information] BLL: Get all gifts called
+2026-02-20 14:19:42 [Information] BLL: Retrieved gifts successfully
+2026-02-20 14:19:42 [Information] Returned gifts successfully
+2026-02-20 14:19:42 [Information] Get all gifts called
+2026-02-20 14:19:42 [Information] BLL: Get all gifts called
+2026-02-20 14:19:42 [Information] HTTP "GET" "/api/Gift" responded 200 in 169.5132 ms
+2026-02-20 14:19:42 [Information] BLL: Retrieved gifts successfully
+2026-02-20 14:19:42 [Information] Returned gifts successfully
+2026-02-20 14:19:42 [Information] HTTP "GET" "/api/Gift" responded 200 in 25.7650 ms
+2026-02-20 14:55:05 [Information] Get all gifts called
+2026-02-20 14:55:05 [Information] BLL: Get all gifts called
+2026-02-20 14:55:05 [Information] BLL: Retrieved gifts successfully
+2026-02-20 14:55:05 [Information] Returned gifts successfully
+2026-02-20 14:55:05 [Information] HTTP "GET" "/api/Gift" responded 200 in 85.7086 ms
+2026-02-20 14:55:05 [Information] Get all gifts called
+2026-02-20 14:55:05 [Information] BLL: Get all gifts called
+2026-02-20 14:55:05 [Information] BLL: Retrieved gifts successfully
+2026-02-20 14:55:05 [Information] Returned gifts successfully
+2026-02-20 14:55:05 [Information] HTTP "GET" "/api/Gift" responded 200 in 27.8639 ms
+2026-02-20 15:03:27 [Information] Get all gifts called
+2026-02-20 15:03:27 [Information] BLL: Get all gifts called
+2026-02-20 15:03:27 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:03:27 [Information] Returned gifts successfully
+2026-02-20 15:03:27 [Information] HTTP "GET" "/api/Gift" responded 200 in 66.8054 ms
+2026-02-20 15:03:27 [Information] Get all gifts called
+2026-02-20 15:03:27 [Information] BLL: Get all gifts called
+2026-02-20 15:03:27 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:03:27 [Information] Returned gifts successfully
+2026-02-20 15:03:27 [Information] HTTP "GET" "/api/Gift" responded 200 in 13.9477 ms
+2026-02-20 15:11:31 [Information] Get all gifts called
+2026-02-20 15:11:31 [Information] BLL: Get all gifts called
+2026-02-20 15:11:31 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:11:31 [Information] Returned gifts successfully
+2026-02-20 15:11:31 [Information] HTTP "GET" "/api/Gift" responded 200 in 90.7186 ms
+2026-02-20 15:11:31 [Information] Get all gifts called
+2026-02-20 15:11:31 [Information] BLL: Get all gifts called
+2026-02-20 15:11:31 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:11:31 [Information] Returned gifts successfully
+2026-02-20 15:11:31 [Information] HTTP "GET" "/api/Gift" responded 200 in 20.3067 ms
+2026-02-20 15:22:03 [Information] Get all gifts called
+2026-02-20 15:22:03 [Information] BLL: Get all gifts called
+2026-02-20 15:22:04 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:22:04 [Information] Returned gifts successfully
+2026-02-20 15:22:04 [Information] HTTP "GET" "/api/Gift" responded 200 in 97.3911 ms
+2026-02-20 15:22:04 [Information] Get all gifts called
+2026-02-20 15:22:04 [Information] BLL: Get all gifts called
+2026-02-20 15:22:04 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:22:04 [Information] Returned gifts successfully
+2026-02-20 15:22:04 [Information] HTTP "GET" "/api/Gift" responded 200 in 63.0899 ms
+2026-02-20 15:22:06 [Information] Get all gifts called
+2026-02-20 15:22:06 [Information] BLL: Get all gifts called
+2026-02-20 15:22:06 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:22:06 [Information] Returned gifts successfully
+2026-02-20 15:22:06 [Information] HTTP "GET" "/api/Gift" responded 200 in 10.8653 ms
+2026-02-20 15:22:06 [Information] Get all gifts called
+2026-02-20 15:22:06 [Information] BLL: Get all gifts called
+2026-02-20 15:22:06 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:22:06 [Information] Returned gifts successfully
+2026-02-20 15:22:06 [Information] HTTP "GET" "/api/Gift" responded 200 in 13.9374 ms
+2026-02-20 15:22:35 [Information] Get all gifts called
+2026-02-20 15:22:35 [Information] BLL: Get all gifts called
+2026-02-20 15:22:35 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:22:35 [Information] Returned gifts successfully
+2026-02-20 15:22:35 [Information] HTTP "GET" "/api/Gift" responded 200 in 23.2971 ms
+2026-02-20 15:22:35 [Information] Get all gifts called
+2026-02-20 15:22:35 [Information] BLL: Get all gifts called
+2026-02-20 15:22:35 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:22:35 [Information] Returned gifts successfully
+2026-02-20 15:22:35 [Information] HTTP "GET" "/api/Gift" responded 200 in 18.0237 ms
+2026-02-20 15:22:38 [Information] Get all gifts called
+2026-02-20 15:22:38 [Information] BLL: Get all gifts called
+2026-02-20 15:22:38 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:22:38 [Information] Returned gifts successfully
+2026-02-20 15:22:38 [Information] HTTP "GET" "/api/Gift" responded 200 in 14.3559 ms
+2026-02-20 15:22:38 [Information] Get all gifts called
+2026-02-20 15:22:38 [Information] BLL: Get all gifts called
+2026-02-20 15:22:38 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:22:38 [Information] Returned gifts successfully
+2026-02-20 15:22:38 [Information] HTTP "GET" "/api/Gift" responded 200 in 12.7577 ms
+2026-02-20 15:22:46 [Information] Get all gifts called
+2026-02-20 15:22:46 [Information] BLL: Get all gifts called
+2026-02-20 15:22:46 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:22:46 [Information] Returned gifts successfully
+2026-02-20 15:22:46 [Information] HTTP "GET" "/api/Gift" responded 200 in 13.0769 ms
+2026-02-20 15:22:46 [Information] Get all gifts called
+2026-02-20 15:22:46 [Information] BLL: Get all gifts called
+2026-02-20 15:22:46 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:22:46 [Information] Returned gifts successfully
+2026-02-20 15:22:46 [Information] HTTP "GET" "/api/Gift" responded 200 in 16.3024 ms
+2026-02-20 15:22:53 [Information] Get all gifts called
+2026-02-20 15:22:53 [Information] BLL: Get all gifts called
+2026-02-20 15:22:53 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:22:53 [Information] Returned gifts successfully
+2026-02-20 15:22:53 [Information] HTTP "GET" "/api/Gift" responded 200 in 15.7256 ms
+2026-02-20 15:22:53 [Information] Get all gifts called
+2026-02-20 15:22:53 [Information] BLL: Get all gifts called
+2026-02-20 15:22:53 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:22:53 [Information] Returned gifts successfully
+2026-02-20 15:22:53 [Information] HTTP "GET" "/api/Gift" responded 200 in 12.5098 ms
+2026-02-20 15:22:55 [Information] Get all gifts called
+2026-02-20 15:22:55 [Information] BLL: Get all gifts called
+2026-02-20 15:22:55 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:22:55 [Information] Returned gifts successfully
+2026-02-20 15:22:55 [Information] HTTP "GET" "/api/Gift" responded 200 in 11.9109 ms
+2026-02-20 15:22:55 [Information] Get all gifts called
+2026-02-20 15:22:55 [Information] BLL: Get all gifts called
+2026-02-20 15:22:55 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:22:55 [Information] Returned gifts successfully
+2026-02-20 15:22:55 [Information] HTTP "GET" "/api/Gift" responded 200 in 12.3333 ms
+2026-02-20 15:23:04 [Information] Get all gifts called
+2026-02-20 15:23:04 [Information] BLL: Get all gifts called
+2026-02-20 15:23:04 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:23:04 [Information] Returned gifts successfully
+2026-02-20 15:23:04 [Information] HTTP "GET" "/api/Gift" responded 200 in 10.4714 ms
+2026-02-20 15:23:04 [Information] Get all gifts called
+2026-02-20 15:23:04 [Information] BLL: Get all gifts called
+2026-02-20 15:23:04 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:23:04 [Information] Returned gifts successfully
+2026-02-20 15:23:04 [Information] HTTP "GET" "/api/Gift" responded 200 in 13.6137 ms
+2026-02-20 15:23:09 [Information] Get all gifts called
+2026-02-20 15:23:09 [Information] BLL: Get all gifts called
+2026-02-20 15:23:09 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:23:09 [Information] Returned gifts successfully
+2026-02-20 15:23:09 [Information] HTTP "GET" "/api/Gift" responded 200 in 10.8848 ms
+2026-02-20 15:23:09 [Information] Get all gifts called
+2026-02-20 15:23:09 [Information] BLL: Get all gifts called
+2026-02-20 15:23:09 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:23:09 [Information] Returned gifts successfully
+2026-02-20 15:23:09 [Information] HTTP "GET" "/api/Gift" responded 200 in 12.8482 ms
+2026-02-20 15:49:27 [Information] Get all gifts called
+2026-02-20 15:49:27 [Information] BLL: Get all gifts called
+2026-02-20 15:49:27 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:49:27 [Information] Returned gifts successfully
+2026-02-20 15:49:27 [Information] HTTP "GET" "/api/Gift" responded 200 in 39.7132 ms
+2026-02-20 15:49:27 [Information] Get all gifts called
+2026-02-20 15:49:27 [Information] BLL: Get all gifts called
+2026-02-20 15:49:27 [Information] BLL: Retrieved gifts successfully
+2026-02-20 15:49:27 [Information] Returned gifts successfully
+2026-02-20 15:49:27 [Information] HTTP "GET" "/api/Gift" responded 200 in 8.6402 ms

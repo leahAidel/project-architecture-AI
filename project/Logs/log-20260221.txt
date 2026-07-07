@@ -1,0 +1,1254 @@
+2026-02-21 21:06:03 [Information] Get all gifts called
+2026-02-21 21:06:03 [Information] BLL: Get all gifts called
+2026-02-21 21:06:03 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:06:03 [Information] Returned gifts successfully
+2026-02-21 21:06:03 [Information] HTTP "GET" "/api/Gift" responded 200 in 101.7196 ms
+2026-02-21 21:06:03 [Information] Get all gifts called
+2026-02-21 21:06:03 [Information] BLL: Get all gifts called
+2026-02-21 21:06:03 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:06:03 [Information] Returned gifts successfully
+2026-02-21 21:06:03 [Information] HTTP "GET" "/api/Gift" responded 200 in 7.6687 ms
+2026-02-21 21:06:45 [Information] Login attempt for Email: "a@a.a"
+2026-02-21 21:06:45 [Information] BLL: Login attempt for Email: "a@a.a"
+2026-02-21 21:06:45 [Information] BLL: Login successful. UserId: 8
+2026-02-21 21:06:45 [Information] BLL: CreateToken called for UserId: 8, Email: "a@a.a"
+2026-02-21 21:06:45 [Information] BLL: Token created successfully for UserId: 8. ExpireMinutes: 60
+2026-02-21 21:06:45 [Information] Login successful. UserId: 8
+2026-02-21 21:06:45 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 95.6164 ms
+2026-02-21 21:06:46 [Information] Get all gifts called
+2026-02-21 21:06:46 [Information] BLL: Get all gifts called
+2026-02-21 21:06:46 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:06:46 [Information] Returned gifts successfully
+2026-02-21 21:06:46 [Information] HTTP "GET" "/api/Gift" responded 200 in 11.0328 ms
+2026-02-21 21:06:46 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-21 21:06:46 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-21 21:06:46 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-21 21:06:46 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-21 21:06:46 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-21 21:06:46 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-21 21:06:46 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-21 21:06:46 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-21 21:06:46 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-21 21:06:46 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 59.5390 ms
+2026-02-21 21:06:46 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-21 21:06:46 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 68.3007 ms
+2026-02-21 21:06:46 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 32.9010 ms
+2026-02-21 21:06:46 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 70.0407 ms
+2026-02-21 21:06:46 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 62.3197 ms
+2026-02-21 21:06:52 [Information] Get all sponsors called
+2026-02-21 21:06:52 [Information] BLL: Get all sponsors called
+2026-02-21 21:06:52 [Information] BLL: Retrieved sponsors successfully
+2026-02-21 21:06:52 [Information] Returned sponsors successfully
+2026-02-21 21:06:52 [Information] HTTP "GET" "/api/Sponsor" responded 200 in 10.3032 ms
+2026-02-21 21:06:52 [Information] GetGifts called for SponsorId: 4
+2026-02-21 21:06:52 [Information] GetGifts called for SponsorId: 15
+2026-02-21 21:06:52 [Information] GetGifts called for SponsorId: 16
+2026-02-21 21:06:52 [Information] GetGifts called for SponsorId: 3
+2026-02-21 21:06:52 [Information] GetGifts called for SponsorId: 2
+2026-02-21 21:06:52 [Information] GetGifts called for SponsorId: 5
+2026-02-21 21:06:52 [Information] BLL: GetGifts called. SponsorId: 4
+2026-02-21 21:06:52 [Information] BLL: GetGifts called. SponsorId: 15
+2026-02-21 21:06:52 [Information] BLL: GetGifts called. SponsorId: 16
+2026-02-21 21:06:52 [Information] BLL: GetGifts called. SponsorId: 5
+2026-02-21 21:06:52 [Information] BLL: GetGifts called. SponsorId: 3
+2026-02-21 21:06:52 [Information] BLL: GetGifts called. SponsorId: 2
+2026-02-21 21:06:52 [Information] BLL: Retrieved gifts for SponsorId: 4
+2026-02-21 21:06:52 [Information] Returned gifts for SponsorId: 4
+2026-02-21 21:06:52 [Information] BLL: Retrieved gifts for SponsorId: 5
+2026-02-21 21:06:52 [Information] BLL: Retrieved gifts for SponsorId: 15
+2026-02-21 21:06:52 [Information] Returned gifts for SponsorId: 5
+2026-02-21 21:06:52 [Information] Returned gifts for SponsorId: 15
+2026-02-21 21:06:52 [Information] HTTP "GET" "/api/Sponsor/5/gifts" responded 200 in 115.7715 ms
+2026-02-21 21:06:52 [Information] HTTP "GET" "/api/Sponsor/15/gifts" responded 200 in 126.1101 ms
+2026-02-21 21:06:52 [Information] BLL: Retrieved gifts for SponsorId: 2
+2026-02-21 21:06:52 [Information] HTTP "GET" "/api/Sponsor/4/gifts" responded 200 in 97.7866 ms
+2026-02-21 21:06:52 [Information] BLL: Retrieved gifts for SponsorId: 16
+2026-02-21 21:06:52 [Information] BLL: Retrieved gifts for SponsorId: 3
+2026-02-21 21:06:52 [Information] Returned gifts for SponsorId: 2
+2026-02-21 21:06:52 [Information] Returned gifts for SponsorId: 16
+2026-02-21 21:06:52 [Information] Returned gifts for SponsorId: 3
+2026-02-21 21:06:52 [Information] HTTP "GET" "/api/Sponsor/2/gifts" responded 200 in 138.1307 ms
+2026-02-21 21:06:52 [Information] HTTP "GET" "/api/Sponsor/16/gifts" responded 200 in 139.1909 ms
+2026-02-21 21:06:52 [Information] HTTP "GET" "/api/Sponsor/3/gifts" responded 200 in 139.8263 ms
+2026-02-21 21:06:53 [Information] Get all gifts called
+2026-02-21 21:06:53 [Information] BLL: Get all gifts called
+2026-02-21 21:06:53 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:06:53 [Information] Returned gifts successfully
+2026-02-21 21:06:53 [Information] HTTP "GET" "/api/Gift" responded 200 in 11.9990 ms
+2026-02-21 21:06:53 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-21 21:06:53 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-21 21:06:53 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-21 21:06:53 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-21 21:06:53 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-21 21:06:53 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-21 21:06:53 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-21 21:06:53 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-21 21:06:53 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-21 21:06:53 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 15.2389 ms
+2026-02-21 21:06:53 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 19.0864 ms
+2026-02-21 21:06:53 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 23.1167 ms
+2026-02-21 21:06:53 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-21 21:06:53 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 24.7983 ms
+2026-02-21 21:06:53 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 32.4394 ms
+2026-02-21 21:23:09 [Information] Get all gifts called
+2026-02-21 21:23:09 [Information] BLL: Get all gifts called
+2026-02-21 21:23:10 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:23:10 [Information] Returned gifts successfully
+2026-02-21 21:23:10 [Information] HTTP "GET" "/api/Gift" responded 200 in 55.2293 ms
+2026-02-21 21:23:10 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-21 21:23:10 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-21 21:23:10 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-21 21:23:10 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-21 21:23:10 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-21 21:23:10 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-21 21:23:10 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-21 21:23:10 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-21 21:23:10 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-21 21:23:10 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-21 21:23:10 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 23.2192 ms
+2026-02-21 21:23:10 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 31.3080 ms
+2026-02-21 21:23:10 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 60.9946 ms
+2026-02-21 21:23:10 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 75.4184 ms
+2026-02-21 21:23:10 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 80.8271 ms
+2026-02-21 21:24:10 [Information] Get all gifts called
+2026-02-21 21:24:10 [Information] BLL: Get all gifts called
+2026-02-21 21:24:10 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:24:10 [Information] Returned gifts successfully
+2026-02-21 21:24:10 [Information] HTTP "GET" "/api/Gift" responded 200 in 19.6864 ms
+2026-02-21 21:24:10 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-21 21:24:10 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-21 21:24:10 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-21 21:24:10 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-21 21:24:10 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-21 21:24:10 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-21 21:24:10 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-21 21:24:10 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-21 21:24:10 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-21 21:24:10 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 47.5872 ms
+2026-02-21 21:24:10 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-21 21:24:10 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 35.3585 ms
+2026-02-21 21:24:10 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 65.2154 ms
+2026-02-21 21:24:10 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 62.6617 ms
+2026-02-21 21:24:10 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 79.3822 ms
+2026-02-21 21:25:30 [Information] Get all gifts called
+2026-02-21 21:25:30 [Information] BLL: Get all gifts called
+2026-02-21 21:25:30 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:25:30 [Information] Returned gifts successfully
+2026-02-21 21:25:30 [Information] HTTP "GET" "/api/Gift" responded 200 in 54.7680 ms
+2026-02-21 21:25:30 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-21 21:25:30 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-21 21:25:30 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-21 21:25:30 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-21 21:25:30 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-21 21:25:30 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-21 21:25:30 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 36.0004 ms
+2026-02-21 21:25:30 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 53.0929 ms
+2026-02-21 21:25:30 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-21 21:25:30 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-21 21:25:30 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 71.0440 ms
+2026-02-21 21:25:30 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-21 21:25:30 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-21 21:25:30 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 58.0744 ms
+2026-02-21 21:25:30 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 61.8591 ms
+2026-02-21 21:26:16 [Information] Get all gifts called
+2026-02-21 21:26:16 [Information] BLL: Get all gifts called
+2026-02-21 21:26:16 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:26:16 [Information] Returned gifts successfully
+2026-02-21 21:26:16 [Information] HTTP "GET" "/api/Gift" responded 200 in 15.4959 ms
+2026-02-21 21:26:16 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-21 21:26:16 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-21 21:26:16 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-21 21:26:16 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-21 21:26:16 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-21 21:26:16 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-21 21:26:16 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-21 21:26:16 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-21 21:26:16 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-21 21:26:16 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 33.7962 ms
+2026-02-21 21:26:16 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-21 21:26:16 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 20.0270 ms
+2026-02-21 21:26:16 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 55.6526 ms
+2026-02-21 21:26:16 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 37.9523 ms
+2026-02-21 21:26:16 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 63.3830 ms
+2026-02-21 21:26:26 [Information] Get all gifts called
+2026-02-21 21:26:26 [Information] BLL: Get all gifts called
+2026-02-21 21:26:26 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:26:26 [Information] Returned gifts successfully
+2026-02-21 21:26:26 [Information] HTTP "GET" "/api/Gift" responded 200 in 20.2354 ms
+2026-02-21 21:26:26 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-21 21:26:26 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-21 21:26:26 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-21 21:26:26 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-21 21:26:26 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-21 21:26:26 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-21 21:26:26 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-21 21:26:26 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-21 21:26:26 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-21 21:26:26 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-21 21:26:26 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 13.0697 ms
+2026-02-21 21:26:26 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 13.4057 ms
+2026-02-21 21:26:26 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 16.0518 ms
+2026-02-21 21:26:26 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 31.1183 ms
+2026-02-21 21:26:26 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 13.2898 ms
+2026-02-21 21:31:29 [Information] Get all gifts called
+2026-02-21 21:31:29 [Information] BLL: Get all gifts called
+2026-02-21 21:31:29 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:31:29 [Information] Returned gifts successfully
+2026-02-21 21:31:29 [Information] HTTP "GET" "/api/Gift" responded 200 in 67.7589 ms
+2026-02-21 21:31:29 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-21 21:31:29 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-21 21:31:29 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-21 21:31:29 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-21 21:31:29 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-21 21:31:29 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-21 21:31:29 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-21 21:31:29 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-21 21:31:29 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-21 21:31:29 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-21 21:31:29 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 26.3340 ms
+2026-02-21 21:31:29 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 35.5527 ms
+2026-02-21 21:31:29 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 27.2575 ms
+2026-02-21 21:31:29 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 49.6863 ms
+2026-02-21 21:31:29 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 37.7742 ms
+2026-02-21 21:32:28 [Information] Login attempt for Email: "leah@gmail.com"
+2026-02-21 21:32:28 [Information] BLL: Login attempt for Email: "leah@gmail.com"
+2026-02-21 21:32:28 [Information] BLL: Login successful. UserId: 9
+2026-02-21 21:32:28 [Information] BLL: CreateToken called for UserId: 9, Email: "leah@gmail.com"
+2026-02-21 21:32:28 [Information] BLL: Token created successfully for UserId: 9. ExpireMinutes: 60
+2026-02-21 21:32:28 [Information] Login successful. UserId: 9
+2026-02-21 21:32:28 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 45.6412 ms
+2026-02-21 21:32:29 [Information] Get all gifts called
+2026-02-21 21:32:29 [Information] BLL: Get all gifts called
+2026-02-21 21:32:29 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:32:29 [Information] Returned gifts successfully
+2026-02-21 21:32:29 [Information] HTTP "GET" "/api/Gift" responded 200 in 16.4123 ms
+2026-02-21 21:32:29 [Information] Get all gifts called
+2026-02-21 21:32:29 [Information] BLL: Get all gifts called
+2026-02-21 21:32:29 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:32:29 [Information] Returned gifts successfully
+2026-02-21 21:32:29 [Information] HTTP "GET" "/api/Gift" responded 200 in 12.9658 ms
+2026-02-21 21:32:42 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-21 21:32:42 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-21 21:32:42 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 450.7940 ms
+2026-02-21 21:32:42 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 21:32:42 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 21:32:42 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 207.0903 ms
+2026-02-21 21:33:04 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-21 21:33:04 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-21 21:33:04 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 214.8228 ms
+2026-02-21 21:33:04 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 21:33:04 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 21:33:04 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 14.6976 ms
+2026-02-21 21:33:10 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-21 21:33:10 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-21 21:33:10 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 42.3240 ms
+2026-02-21 21:33:10 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 21:33:10 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 21:33:10 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.0684 ms
+2026-02-21 21:38:26 [Information] Get all gifts called
+2026-02-21 21:38:26 [Information] BLL: Get all gifts called
+2026-02-21 21:38:26 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:38:26 [Information] Returned gifts successfully
+2026-02-21 21:38:26 [Information] HTTP "GET" "/api/Gift" responded 200 in 81.0459 ms
+2026-02-21 21:38:26 [Information] Get all gifts called
+2026-02-21 21:38:26 [Information] BLL: Get all gifts called
+2026-02-21 21:38:26 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:38:26 [Information] Returned gifts successfully
+2026-02-21 21:38:26 [Information] HTTP "GET" "/api/Gift" responded 200 in 11.1690 ms
+2026-02-21 21:39:23 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-21 21:39:23 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-21 21:39:23 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 39.3731 ms
+2026-02-21 21:39:23 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 21:39:23 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 21:39:23 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 11.3091 ms
+2026-02-21 21:39:25 [Information] Get all gifts called
+2026-02-21 21:39:25 [Information] BLL: Get all gifts called
+2026-02-21 21:39:25 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:39:25 [Information] Returned gifts successfully
+2026-02-21 21:39:25 [Information] HTTP "GET" "/api/Gift" responded 200 in 30.1024 ms
+2026-02-21 21:39:25 [Information] Get all gifts called
+2026-02-21 21:39:25 [Information] BLL: Get all gifts called
+2026-02-21 21:39:25 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:39:25 [Information] Returned gifts successfully
+2026-02-21 21:39:25 [Information] HTTP "GET" "/api/Gift" responded 200 in 12.0198 ms
+2026-02-21 21:39:27 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-21 21:39:27 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-21 21:39:27 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 11.2958 ms
+2026-02-21 21:39:27 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 21:39:27 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 21:39:27 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 7.9990 ms
+2026-02-21 21:47:55 [Information] Get all gifts called
+2026-02-21 21:47:55 [Information] BLL: Get all gifts called
+2026-02-21 21:47:55 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:47:55 [Information] Returned gifts successfully
+2026-02-21 21:47:55 [Information] HTTP "GET" "/api/Gift" responded 200 in 86.9954 ms
+2026-02-21 21:47:55 [Information] Get all gifts called
+2026-02-21 21:47:55 [Information] BLL: Get all gifts called
+2026-02-21 21:47:55 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:47:55 [Information] Returned gifts successfully
+2026-02-21 21:47:55 [Information] HTTP "GET" "/api/Gift" responded 200 in 18.5544 ms
+2026-02-21 21:49:32 [Information] Get all gifts called
+2026-02-21 21:49:32 [Information] BLL: Get all gifts called
+2026-02-21 21:49:32 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:49:32 [Information] Returned gifts successfully
+2026-02-21 21:49:32 [Information] HTTP "GET" "/api/Gift" responded 200 in 75.0785 ms
+2026-02-21 21:49:32 [Information] Get all gifts called
+2026-02-21 21:49:32 [Information] BLL: Get all gifts called
+2026-02-21 21:49:32 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:49:32 [Information] Returned gifts successfully
+2026-02-21 21:49:32 [Information] HTTP "GET" "/api/Gift" responded 200 in 14.9783 ms
+2026-02-21 21:49:35 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-21 21:49:35 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-21 21:49:35 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 25.9669 ms
+2026-02-21 21:49:35 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 21:49:35 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 21:49:35 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.5483 ms
+2026-02-21 21:49:46 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "minus"
+2026-02-21 21:49:46 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "minus"
+2026-02-21 21:49:46 [Information] HTTP "PUT" "/api/Basket/9/1/minus" responded 200 in 97.2842 ms
+2026-02-21 21:49:46 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 21:49:46 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 21:49:46 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 7.0673 ms
+2026-02-21 21:53:33 [Information] Get all gifts called
+2026-02-21 21:53:33 [Information] BLL: Get all gifts called
+2026-02-21 21:53:33 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:53:33 [Information] Returned gifts successfully
+2026-02-21 21:53:33 [Information] HTTP "GET" "/api/Gift" responded 200 in 47.7920 ms
+2026-02-21 21:53:33 [Information] Get all gifts called
+2026-02-21 21:53:33 [Information] BLL: Get all gifts called
+2026-02-21 21:53:33 [Information] BLL: Retrieved gifts successfully
+2026-02-21 21:53:33 [Information] Returned gifts successfully
+2026-02-21 21:53:33 [Information] HTTP "GET" "/api/Gift" responded 200 in 10.9308 ms
+2026-02-21 21:53:38 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-21 21:53:38 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-21 21:53:38 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 22.3671 ms
+2026-02-21 21:53:38 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 21:53:38 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 21:53:38 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 11.0583 ms
+2026-02-21 21:53:45 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "plus"
+2026-02-21 21:53:45 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "plus"
+2026-02-21 21:53:45 [Information] HTTP "PUT" "/api/Basket/9/1/plus" responded 200 in 16.4795 ms
+2026-02-21 21:53:45 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 21:53:45 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 21:53:45 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.3522 ms
+2026-02-21 21:55:11 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 4
+2026-02-21 21:55:11 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 4
+2026-02-21 21:55:11 [Information] HTTP "POST" "/api/Basket/9/4" responded 200 in 71.7653 ms
+2026-02-21 21:55:11 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 21:55:11 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 21:55:11 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 19.9474 ms
+2026-02-21 22:01:53 [Information] Get all gifts called
+2026-02-21 22:01:53 [Information] BLL: Get all gifts called
+2026-02-21 22:01:53 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:01:53 [Information] Returned gifts successfully
+2026-02-21 22:01:53 [Information] HTTP "GET" "/api/Gift" responded 200 in 118.7273 ms
+2026-02-21 22:01:53 [Information] Get all gifts called
+2026-02-21 22:01:53 [Information] BLL: Get all gifts called
+2026-02-21 22:01:53 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:01:53 [Information] Returned gifts successfully
+2026-02-21 22:01:53 [Information] HTTP "GET" "/api/Gift" responded 200 in 35.6056 ms
+2026-02-21 22:02:15 [Information] Get all gifts called
+2026-02-21 22:02:15 [Information] BLL: Get all gifts called
+2026-02-21 22:02:15 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:02:15 [Information] Returned gifts successfully
+2026-02-21 22:02:15 [Information] HTTP "GET" "/api/Gift" responded 200 in 110.4221 ms
+2026-02-21 22:02:15 [Information] Get all gifts called
+2026-02-21 22:02:15 [Information] BLL: Get all gifts called
+2026-02-21 22:02:15 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:02:15 [Information] Returned gifts successfully
+2026-02-21 22:02:15 [Information] HTTP "GET" "/api/Gift" responded 200 in 16.1003 ms
+2026-02-21 22:02:17 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-21 22:02:17 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-21 22:02:17 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 30.0242 ms
+2026-02-21 22:02:17 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:02:17 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:02:17 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 12.5248 ms
+2026-02-21 22:03:35 [Information] Get all gifts called
+2026-02-21 22:03:35 [Information] BLL: Get all gifts called
+2026-02-21 22:03:35 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:03:35 [Information] Returned gifts successfully
+2026-02-21 22:03:35 [Information] HTTP "GET" "/api/Gift" responded 200 in 12.7078 ms
+2026-02-21 22:03:35 [Information] Get all gifts called
+2026-02-21 22:03:35 [Information] BLL: Get all gifts called
+2026-02-21 22:03:35 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:03:35 [Information] Returned gifts successfully
+2026-02-21 22:03:35 [Information] HTTP "GET" "/api/Gift" responded 200 in 17.0307 ms
+2026-02-21 22:05:00 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 4
+2026-02-21 22:05:00 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 4
+2026-02-21 22:05:00 [Information] HTTP "POST" "/api/Basket/9/4" responded 200 in 38.9854 ms
+2026-02-21 22:05:00 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:05:00 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:05:00 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.5982 ms
+2026-02-21 22:05:05 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 11, Action: "plus"
+2026-02-21 22:05:06 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 11, Action: "plus"
+2026-02-21 22:05:06 [Information] HTTP "PUT" "/api/Basket/9/11/plus" responded 200 in 67.8366 ms
+2026-02-21 22:05:06 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:05:06 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:05:06 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 14.3976 ms
+2026-02-21 22:05:08 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-21 22:05:08 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-21 22:05:08 [Information] HTTP "PUT" "/api/Basket/9/3/plus" responded 200 in 10.2026 ms
+2026-02-21 22:05:08 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:05:08 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:05:08 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 7.0560 ms
+2026-02-21 22:05:08 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-21 22:05:08 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-21 22:05:08 [Information] HTTP "PUT" "/api/Basket/9/3/plus" responded 200 in 46.2969 ms
+2026-02-21 22:05:08 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:05:08 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:05:08 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.0627 ms
+2026-02-21 22:05:13 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "minus"
+2026-02-21 22:05:13 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "minus"
+2026-02-21 22:05:13 [Information] HTTP "PUT" "/api/Basket/9/1/minus" responded 200 in 44.5375 ms
+2026-02-21 22:05:13 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:05:13 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:05:13 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 10.3979 ms
+2026-02-21 22:05:13 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "minus"
+2026-02-21 22:05:13 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "minus"
+2026-02-21 22:05:13 [Information] HTTP "PUT" "/api/Basket/9/1/minus" responded 200 in 57.2264 ms
+2026-02-21 22:05:13 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:05:13 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:05:13 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.7388 ms
+2026-02-21 22:05:17 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 4, Action: "minus"
+2026-02-21 22:05:17 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 4, Action: "minus"
+2026-02-21 22:05:17 [Information] HTTP "PUT" "/api/Basket/9/4/minus" responded 200 in 41.1391 ms
+2026-02-21 22:05:17 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:05:17 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:05:17 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 5.4410 ms
+2026-02-21 22:05:23 [Information] Get all gifts called
+2026-02-21 22:05:23 [Information] BLL: Get all gifts called
+2026-02-21 22:05:23 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:05:23 [Information] Returned gifts successfully
+2026-02-21 22:05:23 [Information] HTTP "GET" "/api/Gift" responded 200 in 7.9115 ms
+2026-02-21 22:05:23 [Information] Get all gifts called
+2026-02-21 22:05:23 [Information] BLL: Get all gifts called
+2026-02-21 22:05:23 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:05:23 [Information] Returned gifts successfully
+2026-02-21 22:05:23 [Information] HTTP "GET" "/api/Gift" responded 200 in 24.2603 ms
+2026-02-21 22:05:25 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-21 22:05:25 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-21 22:05:25 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 47.0280 ms
+2026-02-21 22:05:25 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:05:25 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:05:25 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.5467 ms
+2026-02-21 22:05:30 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 12
+2026-02-21 22:05:30 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 12
+2026-02-21 22:05:30 [Information] HTTP "POST" "/api/Basket/9/12" responded 200 in 46.9979 ms
+2026-02-21 22:05:30 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:05:30 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:05:30 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 5.7719 ms
+2026-02-21 22:05:34 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 12, Action: "plus"
+2026-02-21 22:05:34 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 12, Action: "plus"
+2026-02-21 22:05:34 [Information] HTTP "PUT" "/api/Basket/9/12/plus" responded 200 in 47.6517 ms
+2026-02-21 22:05:34 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:05:34 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:05:34 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 7.6993 ms
+2026-02-21 22:05:47 [Information] Get all gifts called
+2026-02-21 22:05:47 [Information] BLL: Get all gifts called
+2026-02-21 22:05:47 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:05:47 [Information] Returned gifts successfully
+2026-02-21 22:05:47 [Information] HTTP "GET" "/api/Gift" responded 200 in 16.0775 ms
+2026-02-21 22:05:47 [Information] Get all gifts called
+2026-02-21 22:05:47 [Information] BLL: Get all gifts called
+2026-02-21 22:05:47 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:05:47 [Information] Returned gifts successfully
+2026-02-21 22:05:47 [Information] HTTP "GET" "/api/Gift" responded 200 in 9.1599 ms
+2026-02-21 22:05:49 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 32
+2026-02-21 22:05:49 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 32
+2026-02-21 22:05:49 [Information] HTTP "POST" "/api/Basket/9/32" responded 200 in 11.6190 ms
+2026-02-21 22:05:49 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:05:49 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:05:49 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 3.8278 ms
+2026-02-21 22:05:54 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 32, Action: "plus"
+2026-02-21 22:05:54 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 32, Action: "plus"
+2026-02-21 22:05:54 [Information] HTTP "PUT" "/api/Basket/9/32/plus" responded 200 in 43.3225 ms
+2026-02-21 22:05:54 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:05:54 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:05:54 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 10.4572 ms
+2026-02-21 22:07:05 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 34
+2026-02-21 22:07:05 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 34
+2026-02-21 22:07:05 [Information] HTTP "POST" "/api/Basket/9/34" responded 200 in 33.3465 ms
+2026-02-21 22:07:05 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:07:05 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:07:05 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 10.9265 ms
+2026-02-21 22:07:21 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 34, Action: "plus"
+2026-02-21 22:07:21 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 34, Action: "plus"
+2026-02-21 22:07:21 [Information] HTTP "PUT" "/api/Basket/9/34/plus" responded 200 in 25.0766 ms
+2026-02-21 22:07:21 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:07:21 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:07:21 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 11.7377 ms
+2026-02-21 22:30:53 [Information] Get all gifts called
+2026-02-21 22:30:53 [Information] BLL: Get all gifts called
+2026-02-21 22:30:53 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:30:53 [Information] Returned gifts successfully
+2026-02-21 22:30:53 [Information] HTTP "GET" "/api/Gift" responded 200 in 72.6432 ms
+2026-02-21 22:30:53 [Information] Get all gifts called
+2026-02-21 22:30:53 [Information] BLL: Get all gifts called
+2026-02-21 22:30:53 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:30:53 [Information] Returned gifts successfully
+2026-02-21 22:30:53 [Information] HTTP "GET" "/api/Gift" responded 200 in 38.2028 ms
+2026-02-21 22:30:54 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 4
+2026-02-21 22:30:54 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 4
+2026-02-21 22:30:54 [Information] HTTP "POST" "/api/Basket/9/4" responded 200 in 55.1204 ms
+2026-02-21 22:30:54 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:30:54 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:30:54 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 30.1181 ms
+2026-02-21 22:32:33 [Information] Get all gifts called
+2026-02-21 22:32:33 [Information] BLL: Get all gifts called
+2026-02-21 22:32:33 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:32:33 [Information] Returned gifts successfully
+2026-02-21 22:32:33 [Information] HTTP "GET" "/api/Gift" responded 200 in 30.5899 ms
+2026-02-21 22:32:33 [Information] Get all gifts called
+2026-02-21 22:32:33 [Information] BLL: Get all gifts called
+2026-02-21 22:32:33 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:32:33 [Information] Returned gifts successfully
+2026-02-21 22:32:33 [Information] HTTP "GET" "/api/Gift" responded 200 in 34.0316 ms
+2026-02-21 22:33:11 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 4
+2026-02-21 22:33:11 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 4
+2026-02-21 22:33:11 [Information] HTTP "POST" "/api/Basket/9/4" responded 200 in 69.9487 ms
+2026-02-21 22:33:11 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:33:11 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:33:11 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 14.6108 ms
+2026-02-21 22:36:20 [Information] Get all gifts called
+2026-02-21 22:36:20 [Information] BLL: Get all gifts called
+2026-02-21 22:36:20 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:36:20 [Information] Returned gifts successfully
+2026-02-21 22:36:20 [Information] HTTP "GET" "/api/Gift" responded 200 in 88.5282 ms
+2026-02-21 22:36:20 [Information] Get all gifts called
+2026-02-21 22:36:20 [Information] BLL: Get all gifts called
+2026-02-21 22:36:20 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:36:20 [Information] Returned gifts successfully
+2026-02-21 22:36:20 [Information] HTTP "GET" "/api/Gift" responded 200 in 33.0975 ms
+2026-02-21 22:36:21 [Information] Get all gifts called
+2026-02-21 22:36:21 [Information] BLL: Get all gifts called
+2026-02-21 22:36:21 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:36:21 [Information] Returned gifts successfully
+2026-02-21 22:36:21 [Information] HTTP "GET" "/api/Gift" responded 200 in 44.0700 ms
+2026-02-21 22:36:21 [Information] Get all gifts called
+2026-02-21 22:36:21 [Information] BLL: Get all gifts called
+2026-02-21 22:36:21 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:36:21 [Information] Returned gifts successfully
+2026-02-21 22:36:21 [Information] HTTP "GET" "/api/Gift" responded 200 in 16.6608 ms
+2026-02-21 22:37:43 [Information] Get all gifts called
+2026-02-21 22:37:43 [Information] BLL: Get all gifts called
+2026-02-21 22:37:43 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:37:43 [Information] Returned gifts successfully
+2026-02-21 22:37:43 [Information] HTTP "GET" "/api/Gift" responded 200 in 246.2375 ms
+2026-02-21 22:37:43 [Information] Get all gifts called
+2026-02-21 22:37:43 [Information] BLL: Get all gifts called
+2026-02-21 22:37:43 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:37:43 [Information] Returned gifts successfully
+2026-02-21 22:37:43 [Information] HTTP "GET" "/api/Gift" responded 200 in 26.5578 ms
+2026-02-21 22:37:50 [Information] HTTP "POST" "/api/Basket/9/4" responded 401 in 8.1879 ms
+2026-02-21 22:37:51 [Information] HTTP "POST" "/api/Basket/9/4" responded 401 in 1.1851 ms
+2026-02-21 22:37:53 [Information] HTTP "POST" "/api/Basket/9/4" responded 401 in 1.1170 ms
+2026-02-21 22:37:57 [Information] HTTP "POST" "/api/Basket/9/1" responded 401 in 1.6415 ms
+2026-02-21 22:38:02 [Information] Get all gifts called
+2026-02-21 22:38:02 [Information] BLL: Get all gifts called
+2026-02-21 22:38:02 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:38:02 [Information] Returned gifts successfully
+2026-02-21 22:38:02 [Information] HTTP "GET" "/api/Gift" responded 200 in 56.3503 ms
+2026-02-21 22:38:02 [Information] Get all gifts called
+2026-02-21 22:38:02 [Information] BLL: Get all gifts called
+2026-02-21 22:38:02 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:38:02 [Information] Returned gifts successfully
+2026-02-21 22:38:03 [Information] HTTP "GET" "/api/Gift" responded 200 in 9.4600 ms
+2026-02-21 22:38:06 [Information] HTTP "POST" "/api/Basket/9/10" responded 401 in 37.8225 ms
+2026-02-21 22:38:43 [Information] Get all gifts called
+2026-02-21 22:38:43 [Information] BLL: Get all gifts called
+2026-02-21 22:38:43 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:38:43 [Information] Returned gifts successfully
+2026-02-21 22:38:43 [Information] HTTP "GET" "/api/Gift" responded 200 in 48.0402 ms
+2026-02-21 22:38:43 [Information] Get all gifts called
+2026-02-21 22:38:43 [Information] BLL: Get all gifts called
+2026-02-21 22:38:43 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:38:43 [Information] Returned gifts successfully
+2026-02-21 22:38:43 [Information] HTTP "GET" "/api/Gift" responded 200 in 79.7715 ms
+2026-02-21 22:38:57 [Information] Get all gifts called
+2026-02-21 22:38:57 [Information] BLL: Get all gifts called
+2026-02-21 22:38:57 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:38:57 [Information] Returned gifts successfully
+2026-02-21 22:38:57 [Information] HTTP "GET" "/api/Gift" responded 200 in 32.6816 ms
+2026-02-21 22:38:57 [Information] Get all gifts called
+2026-02-21 22:38:57 [Information] BLL: Get all gifts called
+2026-02-21 22:38:57 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:38:57 [Information] Returned gifts successfully
+2026-02-21 22:38:57 [Information] HTTP "GET" "/api/Gift" responded 200 in 14.4179 ms
+2026-02-21 22:38:58 [Information] HTTP "POST" "/api/Basket/9/4" responded 401 in 2.8424 ms
+2026-02-21 22:38:59 [Information] HTTP "POST" "/api/Basket/9/4" responded 401 in 0.8722 ms
+2026-02-21 22:39:17 [Information] Get all gifts called
+2026-02-21 22:39:17 [Information] BLL: Get all gifts called
+2026-02-21 22:39:17 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:39:17 [Information] Returned gifts successfully
+2026-02-21 22:39:17 [Information] HTTP "GET" "/api/Gift" responded 200 in 29.5987 ms
+2026-02-21 22:39:17 [Information] Get all gifts called
+2026-02-21 22:39:17 [Information] BLL: Get all gifts called
+2026-02-21 22:39:17 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:39:17 [Information] Returned gifts successfully
+2026-02-21 22:39:17 [Information] HTTP "GET" "/api/Gift" responded 200 in 16.3075 ms
+2026-02-21 22:40:03 [Information] Get all gifts called
+2026-02-21 22:40:03 [Information] BLL: Get all gifts called
+2026-02-21 22:40:04 [Information] Get all gifts called
+2026-02-21 22:40:04 [Information] BLL: Get all gifts called
+2026-02-21 22:40:04 [Information] Get all gifts called
+2026-02-21 22:40:04 [Information] BLL: Get all gifts called
+2026-02-21 22:40:06 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:40:06 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:40:06 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:40:06 [Information] Returned gifts successfully
+2026-02-21 22:40:06 [Information] Returned gifts successfully
+2026-02-21 22:40:06 [Information] Returned gifts successfully
+2026-02-21 22:40:07 [Information] Get all gifts called
+2026-02-21 22:40:07 [Information] BLL: Get all gifts called
+2026-02-21 22:40:07 [Information] HTTP "GET" "/api/Gift" responded 200 in 5736.6185 ms
+2026-02-21 22:40:07 [Information] HTTP "GET" "/api/Gift" responded 200 in 2617.8082 ms
+2026-02-21 22:40:07 [Information] HTTP "GET" "/api/Gift" responded 200 in 2255.8463 ms
+2026-02-21 22:40:07 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:40:07 [Information] Returned gifts successfully
+2026-02-21 22:40:07 [Information] HTTP "GET" "/api/Gift" responded 200 in 160.9986 ms
+2026-02-21 22:40:45 [Information] HTTP "POST" "/api/Basket/9/4" responded 401 in 34.3532 ms
+2026-02-21 22:41:23 [Information] Login attempt for Email: "leah@gmail.com"
+2026-02-21 22:41:23 [Information] BLL: Login attempt for Email: "leah@gmail.com"
+2026-02-21 22:41:24 [Information] BLL: Login successful. UserId: 9
+2026-02-21 22:41:24 [Information] BLL: CreateToken called for UserId: 9, Email: "leah@gmail.com"
+2026-02-21 22:41:24 [Information] BLL: Token created successfully for UserId: 9. ExpireMinutes: 60
+2026-02-21 22:41:24 [Information] Login successful. UserId: 9
+2026-02-21 22:41:24 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 543.5317 ms
+2026-02-21 22:41:24 [Information] Get all gifts called
+2026-02-21 22:41:24 [Information] BLL: Get all gifts called
+2026-02-21 22:41:24 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:41:24 [Information] Returned gifts successfully
+2026-02-21 22:41:24 [Information] HTTP "GET" "/api/Gift" responded 200 in 40.1379 ms
+2026-02-21 22:41:25 [Information] Get all gifts called
+2026-02-21 22:41:25 [Information] BLL: Get all gifts called
+2026-02-21 22:41:25 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:41:25 [Information] Returned gifts successfully
+2026-02-21 22:41:25 [Information] HTTP "GET" "/api/Gift" responded 200 in 23.6321 ms
+2026-02-21 22:41:28 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 4
+2026-02-21 22:41:28 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 4
+2026-02-21 22:41:28 [Information] HTTP "POST" "/api/Basket/9/4" responded 200 in 403.9805 ms
+2026-02-21 22:41:28 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:41:28 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:41:28 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 189.9749 ms
+2026-02-21 22:42:13 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 4, Action: "plus"
+2026-02-21 22:42:13 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 4, Action: "plus"
+2026-02-21 22:42:13 [Information] HTTP "PUT" "/api/Basket/9/4/plus" responded 200 in 63.4318 ms
+2026-02-21 22:42:13 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:42:13 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:42:13 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 28.7316 ms
+2026-02-21 22:42:15 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 4, Action: "plus"
+2026-02-21 22:42:15 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 4, Action: "plus"
+2026-02-21 22:42:15 [Information] HTTP "PUT" "/api/Basket/9/4/plus" responded 200 in 69.7747 ms
+2026-02-21 22:42:15 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:42:15 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:42:15 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 26.0858 ms
+2026-02-21 22:42:35 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 4, Action: "minus"
+2026-02-21 22:42:35 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 4, Action: "minus"
+2026-02-21 22:42:35 [Information] HTTP "PUT" "/api/Basket/9/4/minus" responded 200 in 59.2811 ms
+2026-02-21 22:42:35 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:42:35 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:42:35 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 14.7454 ms
+2026-02-21 22:42:39 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 4, Action: "minus"
+2026-02-21 22:42:39 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 4, Action: "minus"
+2026-02-21 22:42:39 [Information] HTTP "PUT" "/api/Basket/9/4/minus" responded 200 in 71.6905 ms
+2026-02-21 22:42:39 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:42:39 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:42:39 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 14.6386 ms
+2026-02-21 22:42:46 [Information] Get all gifts called
+2026-02-21 22:42:47 [Information] BLL: Get all gifts called
+2026-02-21 22:42:47 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:42:47 [Information] Returned gifts successfully
+2026-02-21 22:42:47 [Information] HTTP "GET" "/api/Gift" responded 200 in 72.7486 ms
+2026-02-21 22:42:47 [Information] Get all gifts called
+2026-02-21 22:42:47 [Information] BLL: Get all gifts called
+2026-02-21 22:42:47 [Information] BLL: Retrieved gifts successfully
+2026-02-21 22:42:47 [Information] Returned gifts successfully
+2026-02-21 22:42:47 [Information] HTTP "GET" "/api/Gift" responded 200 in 36.1833 ms
+2026-02-21 22:42:50 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 4
+2026-02-21 22:42:50 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 4
+2026-02-21 22:42:50 [Information] HTTP "POST" "/api/Basket/9/4" responded 200 in 229.7166 ms
+2026-02-21 22:42:50 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:42:50 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:42:50 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 22.3193 ms
+2026-02-21 22:42:53 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 10
+2026-02-21 22:42:53 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 10
+2026-02-21 22:42:53 [Information] HTTP "POST" "/api/Basket/9/10" responded 200 in 31.1925 ms
+2026-02-21 22:42:53 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:42:53 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:42:53 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 17.5882 ms
+2026-02-21 22:42:55 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 10, Action: "plus"
+2026-02-21 22:42:55 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 10, Action: "plus"
+2026-02-21 22:42:55 [Information] HTTP "PUT" "/api/Basket/9/10/plus" responded 200 in 56.5841 ms
+2026-02-21 22:42:55 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 22:42:55 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 22:42:55 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 16.2651 ms
+2026-02-21 23:04:51 [Information] Get all gifts called
+2026-02-21 23:04:51 [Information] BLL: Get all gifts called
+2026-02-21 23:04:51 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:04:51 [Information] Returned gifts successfully
+2026-02-21 23:04:51 [Information] HTTP "GET" "/api/Gift" responded 200 in 46.1833 ms
+2026-02-21 23:04:51 [Information] Get all gifts called
+2026-02-21 23:04:51 [Information] BLL: Get all gifts called
+2026-02-21 23:04:51 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:04:51 [Information] Returned gifts successfully
+2026-02-21 23:04:51 [Information] HTTP "GET" "/api/Gift" responded 200 in 15.8963 ms
+2026-02-21 23:13:18 [Information] Get all gifts called
+2026-02-21 23:13:18 [Information] BLL: Get all gifts called
+2026-02-21 23:13:18 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:13:18 [Information] Returned gifts successfully
+2026-02-21 23:13:18 [Information] HTTP "GET" "/api/Gift" responded 200 in 31.8819 ms
+2026-02-21 23:13:18 [Information] Get all gifts called
+2026-02-21 23:13:18 [Information] BLL: Get all gifts called
+2026-02-21 23:13:18 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:13:18 [Information] Returned gifts successfully
+2026-02-21 23:13:18 [Information] HTTP "GET" "/api/Gift" responded 200 in 15.3076 ms
+2026-02-21 23:36:31 [Information] Get all gifts called
+2026-02-21 23:36:31 [Information] BLL: Get all gifts called
+2026-02-21 23:36:31 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:36:31 [Information] Returned gifts successfully
+2026-02-21 23:36:31 [Information] HTTP "GET" "/api/Gift" responded 200 in 169.9573 ms
+2026-02-21 23:36:31 [Information] Get all gifts called
+2026-02-21 23:36:31 [Information] BLL: Get all gifts called
+2026-02-21 23:36:31 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:36:31 [Information] Returned gifts successfully
+2026-02-21 23:36:31 [Information] HTTP "GET" "/api/Gift" responded 200 in 65.3788 ms
+2026-02-21 23:37:59 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-21 23:37:59 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-21 23:37:59 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 47.0665 ms
+2026-02-21 23:37:59 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:37:59 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:37:59 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 17.3281 ms
+2026-02-21 23:38:03 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-21 23:38:03 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-21 23:38:03 [Information] HTTP "PUT" "/api/Basket/9/3/plus" responded 200 in 51.2506 ms
+2026-02-21 23:38:03 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:03 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:03 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 12.3846 ms
+2026-02-21 23:38:30 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-21 23:38:30 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-21 23:38:30 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 53.9897 ms
+2026-02-21 23:38:30 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:30 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:30 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 12.8983 ms
+2026-02-21 23:38:31 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-21 23:38:31 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-21 23:38:31 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 30.3258 ms
+2026-02-21 23:38:31 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:31 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:31 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 10.5235 ms
+2026-02-21 23:38:33 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-21 23:38:33 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-21 23:38:33 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 63.9547 ms
+2026-02-21 23:38:33 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:33 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:33 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 12.1378 ms
+2026-02-21 23:38:35 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-21 23:38:35 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-21 23:38:35 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 38.7172 ms
+2026-02-21 23:38:35 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:35 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:35 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 15.8131 ms
+2026-02-21 23:38:36 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-21 23:38:36 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-21 23:38:36 [Information] HTTP "PUT" "/api/Basket/9/3/plus" responded 200 in 29.6310 ms
+2026-02-21 23:38:36 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:36 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:36 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 15.5264 ms
+2026-02-21 23:38:37 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-21 23:38:37 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-21 23:38:37 [Information] HTTP "PUT" "/api/Basket/9/3/plus" responded 200 in 24.0329 ms
+2026-02-21 23:38:37 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:37 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:37 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 13.5825 ms
+2026-02-21 23:38:41 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-21 23:38:41 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-21 23:38:41 [Information] HTTP "PUT" "/api/Basket/9/3/plus" responded 200 in 56.2548 ms
+2026-02-21 23:38:41 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:41 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:41 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 19.0905 ms
+2026-02-21 23:38:43 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "minus"
+2026-02-21 23:38:43 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "minus"
+2026-02-21 23:38:43 [Information] HTTP "PUT" "/api/Basket/9/3/minus" responded 200 in 52.4734 ms
+2026-02-21 23:38:43 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:43 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:43 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 11.8917 ms
+2026-02-21 23:38:45 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-21 23:38:45 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-21 23:38:45 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 27.0819 ms
+2026-02-21 23:38:45 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:45 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:45 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 11.2361 ms
+2026-02-21 23:38:47 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-21 23:38:47 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-21 23:38:47 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 58.6753 ms
+2026-02-21 23:38:47 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:47 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:47 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 13.7830 ms
+2026-02-21 23:38:48 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-21 23:38:48 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-21 23:38:48 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 53.1644 ms
+2026-02-21 23:38:48 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:48 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:48 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 11.5738 ms
+2026-02-21 23:38:50 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-21 23:38:50 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-21 23:38:50 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 53.4687 ms
+2026-02-21 23:38:50 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:50 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:50 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 10.0273 ms
+2026-02-21 23:38:51 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "minus"
+2026-02-21 23:38:51 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "minus"
+2026-02-21 23:38:51 [Information] HTTP "PUT" "/api/Basket/9/3/minus" responded 200 in 48.9701 ms
+2026-02-21 23:38:51 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:51 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:51 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 11.8493 ms
+2026-02-21 23:38:52 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "minus"
+2026-02-21 23:38:52 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "minus"
+2026-02-21 23:38:52 [Information] HTTP "PUT" "/api/Basket/9/3/minus" responded 200 in 50.6746 ms
+2026-02-21 23:38:52 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:52 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:52 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 13.1308 ms
+2026-02-21 23:38:57 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "minus"
+2026-02-21 23:38:57 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "minus"
+2026-02-21 23:38:57 [Information] HTTP "PUT" "/api/Basket/9/3/minus" responded 200 in 29.8197 ms
+2026-02-21 23:38:57 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:38:57 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:38:57 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 13.2145 ms
+2026-02-21 23:40:11 [Information] Login attempt for Email: "a@a.a"
+2026-02-21 23:40:11 [Information] BLL: Login attempt for Email: "a@a.a"
+2026-02-21 23:40:11 [Information] BLL: Login successful. UserId: 8
+2026-02-21 23:40:11 [Information] BLL: CreateToken called for UserId: 8, Email: "a@a.a"
+2026-02-21 23:40:11 [Information] BLL: Token created successfully for UserId: 8. ExpireMinutes: 60
+2026-02-21 23:40:11 [Information] Login successful. UserId: 8
+2026-02-21 23:40:11 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 79.3922 ms
+2026-02-21 23:40:12 [Information] Get all gifts called
+2026-02-21 23:40:12 [Information] BLL: Get all gifts called
+2026-02-21 23:40:12 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:40:12 [Information] Returned gifts successfully
+2026-02-21 23:40:12 [Information] HTTP "GET" "/api/Gift" responded 200 in 15.2465 ms
+2026-02-21 23:40:12 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-21 23:40:12 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-21 23:40:12 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-21 23:40:12 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-21 23:40:12 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-21 23:40:12 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-21 23:40:12 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-21 23:40:12 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-21 23:40:12 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-21 23:40:12 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-21 23:40:12 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 143.9238 ms
+2026-02-21 23:40:12 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 143.7868 ms
+2026-02-21 23:40:12 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 143.7878 ms
+2026-02-21 23:40:12 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 142.5852 ms
+2026-02-21 23:40:12 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 143.5462 ms
+2026-02-21 23:40:16 [Information] Get all gifts called
+2026-02-21 23:40:16 [Information] BLL: Get all gifts called
+2026-02-21 23:40:16 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:40:16 [Information] Returned gifts successfully
+2026-02-21 23:40:16 [Information] HTTP "GET" "/api/Gift" responded 200 in 14.1472 ms
+2026-02-21 23:40:16 [Information] Get all gifts called
+2026-02-21 23:40:16 [Information] BLL: Get all gifts called
+2026-02-21 23:40:16 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:40:16 [Information] Returned gifts successfully
+2026-02-21 23:40:16 [Information] HTTP "GET" "/api/Gift" responded 200 in 16.9761 ms
+2026-02-21 23:40:31 [Information] Get all gifts called
+2026-02-21 23:40:31 [Information] BLL: Get all gifts called
+2026-02-21 23:40:31 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:40:31 [Information] Returned gifts successfully
+2026-02-21 23:40:31 [Information] HTTP "GET" "/api/Gift" responded 200 in 18.0882 ms
+2026-02-21 23:40:31 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-21 23:40:31 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-21 23:40:31 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-21 23:40:31 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-21 23:40:31 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-21 23:40:31 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-21 23:40:31 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-21 23:40:31 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-21 23:40:31 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-21 23:40:31 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 16.3426 ms
+2026-02-21 23:40:31 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 30.7159 ms
+2026-02-21 23:40:31 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 34.8044 ms
+2026-02-21 23:40:31 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-21 23:40:31 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 27.1607 ms
+2026-02-21 23:40:31 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 54.6468 ms
+2026-02-21 23:40:34 [Information] Get all sponsors called
+2026-02-21 23:40:34 [Information] BLL: Get all sponsors called
+2026-02-21 23:40:35 [Information] BLL: Retrieved sponsors successfully
+2026-02-21 23:40:35 [Information] Returned sponsors successfully
+2026-02-21 23:40:35 [Information] HTTP "GET" "/api/Sponsor" responded 200 in 40.2468 ms
+2026-02-21 23:40:35 [Information] GetGifts called for SponsorId: 16
+2026-02-21 23:40:35 [Information] GetGifts called for SponsorId: 15
+2026-02-21 23:40:35 [Information] GetGifts called for SponsorId: 3
+2026-02-21 23:40:35 [Information] GetGifts called for SponsorId: 5
+2026-02-21 23:40:35 [Information] GetGifts called for SponsorId: 4
+2026-02-21 23:40:35 [Information] GetGifts called for SponsorId: 2
+2026-02-21 23:40:35 [Information] BLL: GetGifts called. SponsorId: 15
+2026-02-21 23:40:35 [Information] BLL: GetGifts called. SponsorId: 16
+2026-02-21 23:40:35 [Information] BLL: GetGifts called. SponsorId: 3
+2026-02-21 23:40:35 [Information] BLL: GetGifts called. SponsorId: 5
+2026-02-21 23:40:35 [Information] BLL: GetGifts called. SponsorId: 4
+2026-02-21 23:40:35 [Information] BLL: GetGifts called. SponsorId: 2
+2026-02-21 23:40:35 [Information] BLL: Retrieved gifts for SponsorId: 4
+2026-02-21 23:40:35 [Information] BLL: Retrieved gifts for SponsorId: 15
+2026-02-21 23:40:35 [Information] BLL: Retrieved gifts for SponsorId: 16
+2026-02-21 23:40:35 [Information] Returned gifts for SponsorId: 4
+2026-02-21 23:40:35 [Information] BLL: Retrieved gifts for SponsorId: 3
+2026-02-21 23:40:35 [Information] BLL: Retrieved gifts for SponsorId: 5
+2026-02-21 23:40:35 [Information] BLL: Retrieved gifts for SponsorId: 2
+2026-02-21 23:40:35 [Information] Returned gifts for SponsorId: 15
+2026-02-21 23:40:35 [Information] Returned gifts for SponsorId: 16
+2026-02-21 23:40:35 [Information] HTTP "GET" "/api/Sponsor/4/gifts" responded 200 in 110.4504 ms
+2026-02-21 23:40:35 [Information] Returned gifts for SponsorId: 3
+2026-02-21 23:40:35 [Information] Returned gifts for SponsorId: 5
+2026-02-21 23:40:35 [Information] Returned gifts for SponsorId: 2
+2026-02-21 23:40:35 [Information] HTTP "GET" "/api/Sponsor/15/gifts" responded 200 in 116.8370 ms
+2026-02-21 23:40:35 [Information] HTTP "GET" "/api/Sponsor/16/gifts" responded 200 in 115.6032 ms
+2026-02-21 23:40:35 [Information] HTTP "GET" "/api/Sponsor/3/gifts" responded 200 in 120.5103 ms
+2026-02-21 23:40:35 [Information] HTTP "GET" "/api/Sponsor/5/gifts" responded 200 in 121.9150 ms
+2026-02-21 23:40:35 [Information] HTTP "GET" "/api/Sponsor/2/gifts" responded 200 in 123.3943 ms
+2026-02-21 23:40:36 [Information] Get all gifts called
+2026-02-21 23:40:36 [Information] BLL: Get all gifts called
+2026-02-21 23:40:36 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:40:36 [Information] Returned gifts successfully
+2026-02-21 23:40:36 [Information] HTTP "GET" "/api/Gift" responded 200 in 12.4935 ms
+2026-02-21 23:40:36 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-21 23:40:36 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-21 23:40:36 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-21 23:40:36 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-21 23:40:36 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-21 23:40:36 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-21 23:40:36 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-21 23:40:36 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-21 23:40:36 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-21 23:40:36 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 17.6523 ms
+2026-02-21 23:40:36 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 23.7035 ms
+2026-02-21 23:40:36 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 29.1042 ms
+2026-02-21 23:40:36 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-21 23:40:36 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 35.4388 ms
+2026-02-21 23:40:36 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 46.4324 ms
+2026-02-21 23:40:38 [Information] Get all sponsors called
+2026-02-21 23:40:38 [Information] BLL: Get all sponsors called
+2026-02-21 23:40:38 [Information] BLL: Retrieved sponsors successfully
+2026-02-21 23:40:38 [Information] Returned sponsors successfully
+2026-02-21 23:40:38 [Information] HTTP "GET" "/api/Sponsor" responded 200 in 21.4428 ms
+2026-02-21 23:40:38 [Information] GetGifts called for SponsorId: 4
+2026-02-21 23:40:38 [Information] GetGifts called for SponsorId: 3
+2026-02-21 23:40:38 [Information] GetGifts called for SponsorId: 2
+2026-02-21 23:40:38 [Information] GetGifts called for SponsorId: 5
+2026-02-21 23:40:38 [Information] GetGifts called for SponsorId: 15
+2026-02-21 23:40:38 [Information] GetGifts called for SponsorId: 16
+2026-02-21 23:40:38 [Information] BLL: GetGifts called. SponsorId: 4
+2026-02-21 23:40:38 [Information] BLL: GetGifts called. SponsorId: 3
+2026-02-21 23:40:38 [Information] BLL: GetGifts called. SponsorId: 2
+2026-02-21 23:40:38 [Information] BLL: GetGifts called. SponsorId: 16
+2026-02-21 23:40:38 [Information] BLL: GetGifts called. SponsorId: 5
+2026-02-21 23:40:39 [Information] BLL: Retrieved gifts for SponsorId: 3
+2026-02-21 23:40:39 [Information] BLL: Retrieved gifts for SponsorId: 2
+2026-02-21 23:40:39 [Information] Returned gifts for SponsorId: 3
+2026-02-21 23:40:39 [Information] Returned gifts for SponsorId: 2
+2026-02-21 23:40:39 [Information] BLL: Retrieved gifts for SponsorId: 4
+2026-02-21 23:40:39 [Information] BLL: Retrieved gifts for SponsorId: 16
+2026-02-21 23:40:38 [Information] BLL: GetGifts called. SponsorId: 15
+2026-02-21 23:40:39 [Information] HTTP "GET" "/api/Sponsor/3/gifts" responded 200 in 66.5882 ms
+2026-02-21 23:40:39 [Information] HTTP "GET" "/api/Sponsor/2/gifts" responded 200 in 69.5226 ms
+2026-02-21 23:40:39 [Information] Returned gifts for SponsorId: 4
+2026-02-21 23:40:39 [Information] BLL: Retrieved gifts for SponsorId: 5
+2026-02-21 23:40:39 [Information] Returned gifts for SponsorId: 16
+2026-02-21 23:40:39 [Information] BLL: Retrieved gifts for SponsorId: 15
+2026-02-21 23:40:39 [Information] HTTP "GET" "/api/Sponsor/4/gifts" responded 200 in 90.2239 ms
+2026-02-21 23:40:39 [Information] Returned gifts for SponsorId: 5
+2026-02-21 23:40:39 [Information] HTTP "GET" "/api/Sponsor/16/gifts" responded 200 in 91.2281 ms
+2026-02-21 23:40:39 [Information] Returned gifts for SponsorId: 15
+2026-02-21 23:40:39 [Information] HTTP "GET" "/api/Sponsor/5/gifts" responded 200 in 98.6856 ms
+2026-02-21 23:40:39 [Information] HTTP "GET" "/api/Sponsor/15/gifts" responded 200 in 101.7799 ms
+2026-02-21 23:40:40 [Information] Get all gifts called
+2026-02-21 23:40:40 [Information] BLL: Get all gifts called
+2026-02-21 23:40:40 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:40:40 [Information] Returned gifts successfully
+2026-02-21 23:40:40 [Information] HTTP "GET" "/api/Gift" responded 200 in 15.6831 ms
+2026-02-21 23:40:40 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-21 23:40:40 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-21 23:40:40 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-21 23:40:40 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-21 23:40:40 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-21 23:40:40 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-21 23:40:40 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-21 23:40:40 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-21 23:40:40 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-21 23:40:40 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 25.3298 ms
+2026-02-21 23:40:40 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 32.1381 ms
+2026-02-21 23:40:40 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 34.5377 ms
+2026-02-21 23:40:40 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-21 23:40:40 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 24.9638 ms
+2026-02-21 23:40:40 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 51.0504 ms
+2026-02-21 23:41:09 [Information] Get all gifts called
+2026-02-21 23:41:09 [Information] BLL: Get all gifts called
+2026-02-21 23:41:09 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:41:09 [Information] Returned gifts successfully
+2026-02-21 23:41:09 [Information] HTTP "GET" "/api/Gift" responded 200 in 61.1897 ms
+2026-02-21 23:41:09 [Information] Get sponsor by id called. SponsorId: 5
+2026-02-21 23:41:09 [Information] Get sponsor by id called. SponsorId: 4
+2026-02-21 23:41:09 [Information] Get sponsor by id called. SponsorId: 2
+2026-02-21 23:41:09 [Information] Get sponsor by id called. SponsorId: 15
+2026-02-21 23:41:09 [Information] Get sponsor by id called. SponsorId: 3
+2026-02-21 23:41:09 [Information] BLL: Get sponsor by id called. SponsorId: 5
+2026-02-21 23:41:09 [Information] BLL: Get sponsor by id called. SponsorId: 4
+2026-02-21 23:41:09 [Information] BLL: Get sponsor by id called. SponsorId: 2
+2026-02-21 23:41:09 [Information] BLL: Get sponsor by id called. SponsorId: 15
+2026-02-21 23:41:09 [Information] BLL: Get sponsor by id called. SponsorId: 3
+2026-02-21 23:41:09 [Information] HTTP "GET" "/api/Sponsor/5" responded 200 in 29.0324 ms
+2026-02-21 23:41:09 [Information] HTTP "GET" "/api/Sponsor/2" responded 200 in 32.3656 ms
+2026-02-21 23:41:09 [Information] HTTP "GET" "/api/Sponsor/15" responded 200 in 37.2420 ms
+2026-02-21 23:41:09 [Information] HTTP "GET" "/api/Sponsor/4" responded 200 in 31.5701 ms
+2026-02-21 23:41:09 [Information] HTTP "GET" "/api/Sponsor/3" responded 200 in 39.3465 ms
+2026-02-21 23:42:12 [Information] Get all sponsors called
+2026-02-21 23:42:12 [Information] BLL: Get all sponsors called
+2026-02-21 23:42:12 [Information] BLL: Retrieved sponsors successfully
+2026-02-21 23:42:12 [Information] Returned sponsors successfully
+2026-02-21 23:42:12 [Information] HTTP "GET" "/api/Sponsor" responded 200 in 24.4420 ms
+2026-02-21 23:42:12 [Information] GetGifts called for SponsorId: 3
+2026-02-21 23:42:12 [Information] GetGifts called for SponsorId: 2
+2026-02-21 23:42:12 [Information] BLL: GetGifts called. SponsorId: 3
+2026-02-21 23:42:12 [Information] BLL: GetGifts called. SponsorId: 2
+2026-02-21 23:42:12 [Information] GetGifts called for SponsorId: 5
+2026-02-21 23:42:12 [Information] GetGifts called for SponsorId: 4
+2026-02-21 23:42:12 [Information] BLL: GetGifts called. SponsorId: 5
+2026-02-21 23:42:12 [Information] BLL: GetGifts called. SponsorId: 4
+2026-02-21 23:42:12 [Information] GetGifts called for SponsorId: 15
+2026-02-21 23:42:12 [Information] GetGifts called for SponsorId: 16
+2026-02-21 23:42:12 [Information] BLL: Retrieved gifts for SponsorId: 2
+2026-02-21 23:42:12 [Information] BLL: GetGifts called. SponsorId: 15
+2026-02-21 23:42:12 [Information] Returned gifts for SponsorId: 2
+2026-02-21 23:42:12 [Information] BLL: GetGifts called. SponsorId: 16
+2026-02-21 23:42:12 [Information] BLL: Retrieved gifts for SponsorId: 4
+2026-02-21 23:42:12 [Information] HTTP "GET" "/api/Sponsor/2/gifts" responded 200 in 80.8696 ms
+2026-02-21 23:42:12 [Information] Returned gifts for SponsorId: 4
+2026-02-21 23:42:12 [Information] BLL: Retrieved gifts for SponsorId: 15
+2026-02-21 23:42:12 [Information] BLL: Retrieved gifts for SponsorId: 3
+2026-02-21 23:42:12 [Information] BLL: Retrieved gifts for SponsorId: 5
+2026-02-21 23:42:12 [Information] HTTP "GET" "/api/Sponsor/4/gifts" responded 200 in 92.8939 ms
+2026-02-21 23:42:12 [Information] BLL: Retrieved gifts for SponsorId: 16
+2026-02-21 23:42:12 [Information] Returned gifts for SponsorId: 15
+2026-02-21 23:42:12 [Information] Returned gifts for SponsorId: 3
+2026-02-21 23:42:12 [Information] Returned gifts for SponsorId: 5
+2026-02-21 23:42:12 [Information] Returned gifts for SponsorId: 16
+2026-02-21 23:42:12 [Information] HTTP "GET" "/api/Sponsor/15/gifts" responded 200 in 98.1287 ms
+2026-02-21 23:42:12 [Information] HTTP "GET" "/api/Sponsor/3/gifts" responded 200 in 105.1809 ms
+2026-02-21 23:42:12 [Information] HTTP "GET" "/api/Sponsor/5/gifts" responded 200 in 102.1111 ms
+2026-02-21 23:42:12 [Information] HTTP "GET" "/api/Sponsor/16/gifts" responded 200 in 92.1338 ms
+2026-02-21 23:42:41 [Information] Login attempt for Email: "leah@gmail.com"
+2026-02-21 23:42:41 [Information] BLL: Login attempt for Email: "leah@gmail.com"
+2026-02-21 23:42:41 [Information] BLL: Login successful. UserId: 9
+2026-02-21 23:42:41 [Information] BLL: CreateToken called for UserId: 9, Email: "leah@gmail.com"
+2026-02-21 23:42:41 [Information] BLL: Token created successfully for UserId: 9. ExpireMinutes: 60
+2026-02-21 23:42:41 [Information] Login successful. UserId: 9
+2026-02-21 23:42:41 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 62.6874 ms
+2026-02-21 23:42:42 [Information] Get all gifts called
+2026-02-21 23:42:42 [Information] BLL: Get all gifts called
+2026-02-21 23:42:42 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:42:42 [Information] Returned gifts successfully
+2026-02-21 23:42:42 [Information] HTTP "GET" "/api/Gift" responded 200 in 20.5502 ms
+2026-02-21 23:42:42 [Information] Get all gifts called
+2026-02-21 23:42:42 [Information] BLL: Get all gifts called
+2026-02-21 23:42:42 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:42:42 [Information] Returned gifts successfully
+2026-02-21 23:42:42 [Information] HTTP "GET" "/api/Gift" responded 200 in 12.2722 ms
+2026-02-21 23:42:51 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 10
+2026-02-21 23:42:51 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 10
+2026-02-21 23:42:51 [Information] HTTP "POST" "/api/Basket/9/10" responded 200 in 27.8941 ms
+2026-02-21 23:42:51 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:42:51 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:42:51 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 11.9765 ms
+2026-02-21 23:42:55 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 10, Action: "minus"
+2026-02-21 23:42:55 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 10, Action: "minus"
+2026-02-21 23:42:55 [Information] HTTP "PUT" "/api/Basket/9/10/minus" responded 200 in 21.8404 ms
+2026-02-21 23:42:55 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:42:55 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:42:55 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.5390 ms
+2026-02-21 23:42:57 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 10
+2026-02-21 23:42:57 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 10
+2026-02-21 23:42:57 [Information] HTTP "POST" "/api/Basket/9/10" responded 200 in 18.5104 ms
+2026-02-21 23:42:57 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:42:57 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:42:57 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 12.3687 ms
+2026-02-21 23:42:58 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 10
+2026-02-21 23:42:58 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 10
+2026-02-21 23:42:58 [Information] HTTP "POST" "/api/Basket/9/10" responded 200 in 62.8413 ms
+2026-02-21 23:42:58 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:42:58 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:42:58 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 16.0766 ms
+2026-02-21 23:43:08 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 10
+2026-02-21 23:43:08 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 10
+2026-02-21 23:43:08 [Information] HTTP "POST" "/api/Basket/9/10" responded 200 in 38.4175 ms
+2026-02-21 23:43:08 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:43:08 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:43:08 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 20.7206 ms
+2026-02-21 23:44:24 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 7
+2026-02-21 23:44:24 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 7
+2026-02-21 23:44:24 [Information] HTTP "POST" "/api/Basket/9/7" responded 200 in 44.4347 ms
+2026-02-21 23:44:24 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:44:24 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:44:24 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 11.2428 ms
+2026-02-21 23:44:26 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "minus"
+2026-02-21 23:44:26 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "minus"
+2026-02-21 23:44:26 [Information] HTTP "PUT" "/api/Basket/9/1/minus" responded 200 in 20.1399 ms
+2026-02-21 23:44:26 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:44:26 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:44:26 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.7958 ms
+2026-02-21 23:44:26 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "minus"
+2026-02-21 23:44:26 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "minus"
+2026-02-21 23:44:26 [Information] HTTP "PUT" "/api/Basket/9/1/minus" responded 200 in 18.2545 ms
+2026-02-21 23:44:26 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:44:26 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:44:26 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.2739 ms
+2026-02-21 23:44:26 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "minus"
+2026-02-21 23:44:26 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "minus"
+2026-02-21 23:44:26 [Information] HTTP "PUT" "/api/Basket/9/1/minus" responded 200 in 15.3420 ms
+2026-02-21 23:44:26 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:44:26 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:44:26 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.0653 ms
+2026-02-21 23:44:27 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "minus"
+2026-02-21 23:44:27 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "minus"
+2026-02-21 23:44:27 [Information] HTTP "PUT" "/api/Basket/9/1/minus" responded 200 in 28.3890 ms
+2026-02-21 23:44:27 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:44:27 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:44:27 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.9677 ms
+2026-02-21 23:44:28 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 4, Action: "minus"
+2026-02-21 23:44:28 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 4, Action: "minus"
+2026-02-21 23:44:28 [Information] HTTP "PUT" "/api/Basket/9/4/minus" responded 200 in 14.7643 ms
+2026-02-21 23:44:28 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:44:28 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:44:28 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.0155 ms
+2026-02-21 23:44:28 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "minus"
+2026-02-21 23:44:28 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "minus"
+2026-02-21 23:44:28 [Information] HTTP "PUT" "/api/Basket/9/3/minus" responded 200 in 14.7959 ms
+2026-02-21 23:44:28 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:44:28 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:44:28 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.5110 ms
+2026-02-21 23:44:29 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 10, Action: "minus"
+2026-02-21 23:44:29 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 10, Action: "minus"
+2026-02-21 23:44:29 [Information] HTTP "PUT" "/api/Basket/9/10/minus" responded 200 in 25.9036 ms
+2026-02-21 23:44:29 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:44:29 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:44:29 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.4776 ms
+2026-02-21 23:44:30 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 10, Action: "minus"
+2026-02-21 23:44:30 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 10, Action: "minus"
+2026-02-21 23:44:30 [Information] HTTP "PUT" "/api/Basket/9/10/minus" responded 200 in 29.1808 ms
+2026-02-21 23:44:30 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:44:30 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:44:30 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.2943 ms
+2026-02-21 23:44:30 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 10, Action: "minus"
+2026-02-21 23:44:30 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 10, Action: "minus"
+2026-02-21 23:44:30 [Information] HTTP "PUT" "/api/Basket/9/10/minus" responded 200 in 33.4099 ms
+2026-02-21 23:44:30 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:44:30 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:44:30 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.0752 ms
+2026-02-21 23:44:30 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 7, Action: "minus"
+2026-02-21 23:44:30 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 7, Action: "minus"
+2026-02-21 23:44:30 [Information] HTTP "PUT" "/api/Basket/9/7/minus" responded 200 in 17.3649 ms
+2026-02-21 23:44:30 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:44:30 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:44:30 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 7.8229 ms
+2026-02-21 23:45:46 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-21 23:45:46 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-21 23:45:46 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 43.1961 ms
+2026-02-21 23:45:46 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:45:46 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:45:46 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 11.1545 ms
+2026-02-21 23:45:56 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-21 23:45:56 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-21 23:45:56 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 20.3476 ms
+2026-02-21 23:45:56 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:45:56 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:45:56 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.7971 ms
+2026-02-21 23:45:59 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "plus"
+2026-02-21 23:45:59 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "plus"
+2026-02-21 23:45:59 [Information] HTTP "PUT" "/api/Basket/9/1/plus" responded 200 in 18.3895 ms
+2026-02-21 23:45:59 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:45:59 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:45:59 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 13.2680 ms
+2026-02-21 23:45:59 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "plus"
+2026-02-21 23:45:59 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "plus"
+2026-02-21 23:45:59 [Information] HTTP "PUT" "/api/Basket/9/1/plus" responded 200 in 13.6746 ms
+2026-02-21 23:45:59 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:45:59 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:45:59 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 17.7499 ms
+2026-02-21 23:46:50 [Information] Get all gifts called
+2026-02-21 23:46:50 [Information] BLL: Get all gifts called
+2026-02-21 23:46:50 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:46:50 [Information] Returned gifts successfully
+2026-02-21 23:46:50 [Information] HTTP "GET" "/api/Gift" responded 200 in 52.2341 ms
+2026-02-21 23:46:50 [Information] Get all gifts called
+2026-02-21 23:46:50 [Information] BLL: Get all gifts called
+2026-02-21 23:46:50 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:46:50 [Information] Returned gifts successfully
+2026-02-21 23:46:50 [Information] HTTP "GET" "/api/Gift" responded 200 in 16.0285 ms
+2026-02-21 23:48:43 [Information] HTTP "PUT" "/api/Basket/9/2/plus" responded 401 in 2.4724 ms
+2026-02-21 23:54:44 [Information] Get all gifts called
+2026-02-21 23:54:44 [Information] BLL: Get all gifts called
+2026-02-21 23:54:44 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:54:44 [Information] Returned gifts successfully
+2026-02-21 23:54:44 [Information] HTTP "GET" "/api/Gift" responded 200 in 90.9986 ms
+2026-02-21 23:54:44 [Information] Get all gifts called
+2026-02-21 23:54:44 [Information] BLL: Get all gifts called
+2026-02-21 23:54:44 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:54:44 [Information] Returned gifts successfully
+2026-02-21 23:54:44 [Information] HTTP "GET" "/api/Gift" responded 200 in 15.0030 ms
+2026-02-21 23:54:47 [Information] Get all gifts called
+2026-02-21 23:54:47 [Information] BLL: Get all gifts called
+2026-02-21 23:54:47 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:54:47 [Information] Returned gifts successfully
+2026-02-21 23:54:47 [Information] HTTP "GET" "/api/Gift" responded 200 in 12.0656 ms
+2026-02-21 23:54:47 [Information] Get all gifts called
+2026-02-21 23:54:47 [Information] BLL: Get all gifts called
+2026-02-21 23:54:47 [Information] BLL: Retrieved gifts successfully
+2026-02-21 23:54:47 [Information] Returned gifts successfully
+2026-02-21 23:54:47 [Information] HTTP "GET" "/api/Gift" responded 200 in 8.9191 ms
+2026-02-21 23:54:49 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-21 23:54:49 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-21 23:54:49 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 32.8404 ms
+2026-02-21 23:54:49 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:54:49 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:54:49 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 12.1445 ms
+2026-02-21 23:54:51 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "+"
+2026-02-21 23:54:51 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "+"
+2026-02-21 23:54:51 [Information] HTTP "PUT" "/api/Basket/9/1/+" responded 200 in 21.0375 ms
+2026-02-21 23:54:51 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:54:51 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:54:51 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 13.0276 ms
+2026-02-21 23:54:52 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "+"
+2026-02-21 23:54:52 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "+"
+2026-02-21 23:54:52 [Information] HTTP "PUT" "/api/Basket/9/1/+" responded 200 in 22.2302 ms
+2026-02-21 23:54:52 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:54:52 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:54:52 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.9400 ms
+2026-02-21 23:54:52 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "+"
+2026-02-21 23:54:52 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "+"
+2026-02-21 23:54:52 [Information] HTTP "PUT" "/api/Basket/9/1/+" responded 200 in 9.0585 ms
+2026-02-21 23:54:52 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:54:52 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:54:52 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 10.9966 ms
+2026-02-21 23:54:53 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "+"
+2026-02-21 23:54:53 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "+"
+2026-02-21 23:54:53 [Information] HTTP "PUT" "/api/Basket/9/1/+" responded 200 in 25.7066 ms
+2026-02-21 23:54:53 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:54:53 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:54:53 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 15.9318 ms
+2026-02-21 23:54:53 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "+"
+2026-02-21 23:54:53 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "+"
+2026-02-21 23:54:53 [Information] HTTP "PUT" "/api/Basket/9/1/+" responded 200 in 21.9937 ms
+2026-02-21 23:54:53 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:54:53 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:54:53 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.5338 ms
+2026-02-21 23:54:55 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "-"
+2026-02-21 23:54:55 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "-"
+2026-02-21 23:54:55 [Information] HTTP "PUT" "/api/Basket/9/1/-" responded 200 in 16.6624 ms
+2026-02-21 23:54:55 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:54:55 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:54:55 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.1291 ms
+2026-02-21 23:54:56 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "-"
+2026-02-21 23:54:56 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "-"
+2026-02-21 23:54:56 [Information] HTTP "PUT" "/api/Basket/9/1/-" responded 200 in 10.1167 ms
+2026-02-21 23:54:56 [Information] BLL: Get basket items for UserId: 9
+2026-02-21 23:54:56 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-21 23:54:56 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 7.6345 ms

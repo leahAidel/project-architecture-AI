@@ -1,0 +1,2 @@
+2026-07-06 21:19:35 [Warning] Failed to determine the https port for redirect.
+2026-07-06 21:19:35 [Information] HTTP "GET" "/health" responded 200 in 102.5912 ms

@@ -1,0 +1,20 @@
+2026-02-23 00:05:50 [Information] Get all gifts called
+2026-02-23 00:05:51 [Information] BLL: Get all gifts called
+2026-02-23 00:05:51 [Information] BLL: Retrieved gifts successfully
+2026-02-23 00:05:51 [Information] Returned gifts successfully
+2026-02-23 00:05:51 [Information] HTTP "GET" "/api/Gift" responded 200 in 232.2285 ms
+2026-02-23 00:05:51 [Information] Get all gifts called
+2026-02-23 00:05:51 [Information] BLL: Get all gifts called
+2026-02-23 00:05:51 [Information] BLL: Retrieved gifts successfully
+2026-02-23 00:05:51 [Information] Returned gifts successfully
+2026-02-23 00:05:51 [Information] HTTP "GET" "/api/Gift" responded 200 in 14.4260 ms
+2026-02-23 02:10:50 [Information] Get all gifts called
+2026-02-23 02:10:50 [Information] BLL: Get all gifts called
+2026-02-23 02:10:50 [Information] BLL: Retrieved gifts successfully
+2026-02-23 02:10:50 [Information] Returned gifts successfully
+2026-02-23 02:10:50 [Information] HTTP "GET" "/api/Gift" responded 200 in 26.9427 ms
+2026-02-23 02:10:50 [Information] Get all gifts called
+2026-02-23 02:10:50 [Information] BLL: Get all gifts called
+2026-02-23 02:10:50 [Information] BLL: Retrieved gifts successfully
+2026-02-23 02:10:50 [Information] Returned gifts successfully
+2026-02-23 02:10:50 [Information] HTTP "GET" "/api/Gift" responded 200 in 15.8544 ms

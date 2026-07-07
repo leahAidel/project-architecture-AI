@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "cMVv4gwtA1OvHnz4cQWP/bKo6zPT00VO1P+IdOD7T7E=",
+  "Source": "BffService",
+  "BasePath": "_content/BffService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

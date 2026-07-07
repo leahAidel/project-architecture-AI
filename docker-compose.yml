@@ -1,0 +1,291 @@
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "YourStrong!Passw0rd123"
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver_data:/var/opt/mssql
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P \"$$MSSQL_SA_PASSWORD\" -C -Q 'SELECT 1' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+
+  mongodb:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+  # --- Log aggregation: every service's Serilog sink writes here in addition
+  # to console/file. UI + ingestion at http://localhost:5341. ---
+  seq:
+    image: datalust/seq:latest
+    environment:
+      ACCEPT_EULA: "Y"
+      SEQ_FIRSTRUN_NOAUTHENTICATION: "true"
+    ports:
+      - "5341:80"
+
+  # --- Backend services: no host ports published. Only reachable via the
+  # internal Docker network (Gateway, BFF, and each other). All client
+  # traffic must enter through the Gateway. Each has its own /health
+  # endpoint wired into a docker-compose healthcheck, visible via
+  # `docker compose ps`. ---
+
+  api:
+    build:
+      context: ./project
+      dockerfile: Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      ASPNETCORE_HTTP_PORTS: "8080"
+      ConnectionStrings__DefaultConnection: "Server=sqlserver;Database=MechiraSinit;User Id=sa;Password=YourStrong!Passw0rd123;TrustServerCertificate=True"
+      InventoryService__BaseUrl: "http://inventoryservice:8080"
+      Seq__Url: "http://seq:80"
+    expose:
+      - "8080"
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  productcatalog1:
+    build:
+      context: ./ProductCatalogService
+      dockerfile: Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      ASPNETCORE_HTTP_PORTS: "8080"
+      INSTANCE_NAME: "productcatalog1"
+      MongoSettings__ConnectionString: "mongodb://mongodb:27017"
+      MongoSettings__DatabaseName: "ProductCatalogServiceDb"
+      MongoSettings__CollectionName: "Gifts"
+      Redis__ConnectionString: "redis:6379"
+      Seq__Url: "http://seq:80"
+    expose:
+      - "8080"
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+  productcatalog2:
+    build:
+      context: ./ProductCatalogService
+      dockerfile: Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      ASPNETCORE_HTTP_PORTS: "8080"
+      INSTANCE_NAME: "productcatalog2"
+      MongoSettings__ConnectionString: "mongodb://mongodb:27017"
+      MongoSettings__DatabaseName: "ProductCatalogServiceDb"
+      MongoSettings__CollectionName: "Gifts"
+      Redis__ConnectionString: "redis:6379"
+      Seq__Url: "http://seq:80"
+    expose:
+      - "8080"
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+  inventoryservice:
+    build:
+      context: .
+      dockerfile: InventoryService/Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      ASPNETCORE_HTTP_PORTS: "8080"
+      ConnectionStrings__DefaultConnection: "Server=sqlserver;Database=InventoryServiceDb;User Id=sa;Password=YourStrong!Passw0rd123;TrustServerCertificate=True"
+      RabbitMq__Host: "rabbitmq"
+      RabbitMq__Username: "guest"
+      RabbitMq__Password: "guest"
+      Seq__Url: "http://seq:80"
+    expose:
+      - "8080"
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  orderservice:
+    build:
+      context: .
+      dockerfile: OrderService/Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      ASPNETCORE_HTTP_PORTS: "8080"
+      ConnectionStrings__DefaultConnection: "Server=sqlserver;Database=OrderServiceDb;User Id=sa;Password=YourStrong!Passw0rd123;TrustServerCertificate=True"
+      Services__GatewayBaseUrl: "http://gateway:8080"
+      RabbitMq__Host: "rabbitmq"
+      RabbitMq__Username: "guest"
+      RabbitMq__Password: "guest"
+      Seq__Url: "http://seq:80"
+    expose:
+      - "8080"
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  notificationservice:
+    build:
+      context: .
+      dockerfile: NotificationService/Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      ASPNETCORE_HTTP_PORTS: "8080"
+      MongoSettings__ConnectionString: "mongodb://mongodb:27017"
+      MongoSettings__DatabaseName: "NotificationDb"
+      MongoSettings__CollectionName: "NotificationLogs"
+      RabbitMq__Host: "rabbitmq"
+      RabbitMq__Username: "guest"
+      RabbitMq__Password: "guest"
+      Seq__Url: "http://seq:80"
+    expose:
+      - "8080"
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+  # --- BFF: aggregates OrderService + ProductCatalogService (via Gateway) +
+  # InventoryService. Reachable only through the Gateway (/bff/*). ---
+
+  bff:
+    build:
+      context: ./BffService
+      dockerfile: Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      ASPNETCORE_HTTP_PORTS: "8080"
+      Services__OrderServiceBaseUrl: "http://orderservice:8080"
+      Services__InventoryServiceBaseUrl: "http://inventoryservice:8080"
+      Services__GatewayBaseUrl: "http://gateway:8080"
+      Seq__Url: "http://seq:80"
+    expose:
+      - "8080"
+    depends_on:
+      orderservice:
+        condition: service_healthy
+      inventoryservice:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+  # --- Gateway: the single public entry point for all client traffic. ---
+
+  gateway:
+    build:
+      context: ./Gateway
+      dockerfile: Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      ASPNETCORE_HTTP_PORTS: "8080"
+      Seq__Url: "http://seq:80"
+    ports:
+      - "8090:8080"
+    depends_on:
+      api:
+        condition: service_healthy
+      productcatalog1:
+        condition: service_healthy
+      productcatalog2:
+        condition: service_healthy
+      inventoryservice:
+        condition: service_healthy
+      orderservice:
+        condition: service_healthy
+      notificationservice:
+        condition: service_healthy
+      bff:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+volumes:
+  sqlserver_data:
+  mongodb_data:

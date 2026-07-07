@@ -1,0 +1,7 @@
+2026-07-05 20:45:34 [Warning] Failed to determine the https port for redirect.
+2026-07-05 20:45:34 [Information] HTTP "GET" "/health" responded 200 in 82.8642 ms
+2026-07-05 21:01:57 [Warning] Failed to determine the https port for redirect.
+2026-07-05 21:01:58 [Information] HTTP "GET" "/health" responded 200 in 71.8752 ms
+2026-07-05 21:02:01 [Information] HTTP "GET" "/api/gifts" responded 200 in 2821.7858 ms
+2026-07-05 21:04:29 [Information] HTTP "GET" "/api/gifts/1" responded 200 in 110.2025 ms
+2026-07-05 21:04:29 [Information] HTTP "GET" "/api/gifts/99999" responded 404 in 54.4876 ms

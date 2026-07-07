@@ -1,0 +1,901 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\This User\\Desktop\\final project\\server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\bll\\cardbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\bll\\cardbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\myprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\myprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\dal\\userdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\dal\\userdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\dal\\carddal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\dal\\carddal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\dto\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\dto\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\dto\\cardhistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\dto\\cardhistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\dto\\carddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\dto\\carddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\dto\\raffledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\dto\\raffledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\bll\\basketitembll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\bll\\basketitembll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\dal\\basketitemdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\dal\\basketitemdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\controllers\\cardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\controllers\\cardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\bll\\interface\\ibasketitembll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\bll\\interface\\ibasketitembll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\controllers\\giftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\controllers\\giftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\controllers\\sponsorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\controllers\\sponsorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\controllers\\rafflecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\controllers\\rafflecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\dal\\interface\\ibasketitemdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\dal\\interface\\ibasketitemdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\dal\\sponsordal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\dal\\sponsordal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\dal\\giftdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\dal\\giftdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\bll\\sponsorbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\bll\\sponsorbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\bll\\userbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\bll\\userbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\sponsor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\sponsor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\bll\\tokenbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\bll\\tokenbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\bll\\rafflebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\bll\\rafflebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\bll\\giftbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\bll\\giftbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\basketitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\basketitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\dto\\giftdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\dto\\giftdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\dal\\interface\\igiftdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\dal\\interface\\igiftdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\dal\\interface\\isponsordal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\dal\\interface\\isponsordal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\bll\\interface\\isponsorbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\bll\\interface\\isponsorbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\dal\\interface\\iraffledal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\dal\\interface\\iraffledal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\dal\\raffledal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\dal\\raffledal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\bll\\interface\\irafflebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\bll\\interface\\irafflebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\bll\\interface\\igiftbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\bll\\interface\\igiftbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\dto\\sponsorfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\dto\\sponsorfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\dal\\interface\\icarddal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\dal\\interface\\icarddal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\bll\\interface\\icardbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\bll\\interface\\icardbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\bll\\interface\\itokenbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\bll\\interface\\itokenbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\dto\\sponsordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\dto\\sponsordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\dto\\userlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\dto\\userlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\dal\\interface\\iuserdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\dal\\interface\\iuserdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\raffle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\raffle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\dal\\projectdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\dal\\projectdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\models\\dto\\giftfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\models\\dto\\giftfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\bll\\interface\\iuserbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\bll\\interface\\iuserbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\migrations\\20260110230752_add-category-to-gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\migrations\\20260110230752_add-category-to-gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|c:\\users\\this user\\desktop\\final project\\server\\project\\migrations\\20251230185441_addraflletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8FCD1C2-23E2-4664-9D35-D4BBEDCD6BFA}|project\\project.csproj|solutionrelative:project\\migrations\\20251230185441_addraflletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CardController.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Controllers\\CardController.cs",
+              "RelativeDocumentMoniker": "project\\Controllers\\CardController.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Controllers\\CardController.cs",
+              "RelativeToolTip": "project\\Controllers\\CardController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwFsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:23:18.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "project\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "project\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAkwG4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:24:39.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CardDTO.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\CardDTO.cs",
+              "RelativeDocumentMoniker": "project\\Models\\DTO\\CardDTO.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\CardDTO.cs",
+              "RelativeToolTip": "project\\Models\\DTO\\CardDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:27:29.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CardBLL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\CardBLL.cs",
+              "RelativeDocumentMoniker": "project\\BLL\\CardBLL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\CardBLL.cs",
+              "RelativeToolTip": "project\\BLL\\CardBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:18:58.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\AuthResponseDTO.cs",
+              "RelativeDocumentMoniker": "project\\Models\\DTO\\AuthResponseDTO.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\AuthResponseDTO.cs",
+              "RelativeToolTip": "project\\Models\\DTO\\AuthResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T12:40:47.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyProfile.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\MyProfile.cs",
+              "RelativeDocumentMoniker": "project\\MyProfile.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\MyProfile.cs",
+              "RelativeToolTip": "project\\MyProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:28:19.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CardDAL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\CardDAL.cs",
+              "RelativeDocumentMoniker": "project\\DAL\\CardDAL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\CardDAL.cs",
+              "RelativeToolTip": "project\\DAL\\CardDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:26:19.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserDAL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\UserDAL.cs",
+              "RelativeDocumentMoniker": "project\\DAL\\UserDAL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\UserDAL.cs",
+              "RelativeToolTip": "project\\DAL\\UserDAL.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:26:51.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BasketItemDAL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\BasketItemDAL.cs",
+              "RelativeDocumentMoniker": "project\\DAL\\BasketItemDAL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\BasketItemDAL.cs",
+              "RelativeToolTip": "project\\DAL\\BasketItemDAL.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAA9wAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T13:18:05.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BasketItemBLL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\BasketItemBLL.cs",
+              "RelativeDocumentMoniker": "project\\BLL\\BasketItemBLL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\BasketItemBLL.cs",
+              "RelativeToolTip": "project\\BLL\\BasketItemBLL.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:05:56.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CardHistoryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\CardHistoryDTO.cs",
+              "RelativeDocumentMoniker": "project\\Models\\DTO\\CardHistoryDTO.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\CardHistoryDTO.cs",
+              "RelativeToolTip": "project\\Models\\DTO\\CardHistoryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T00:37:52.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IBasketItemBLL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\Interface\\IBasketItemBLL.cs",
+              "RelativeDocumentMoniker": "project\\BLL\\Interface\\IBasketItemBLL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\Interface\\IBasketItemBLL.cs",
+              "RelativeToolTip": "project\\BLL\\Interface\\IBasketItemBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:02:36.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RaffleDTO.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\RaffleDTO.cs",
+              "RelativeDocumentMoniker": "project\\Models\\DTO\\RaffleDTO.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\RaffleDTO.cs",
+              "RelativeToolTip": "project\\Models\\DTO\\RaffleDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T18:51:29.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BasketController.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Controllers\\BasketController.cs",
+              "RelativeDocumentMoniker": "project\\Controllers\\BasketController.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Controllers\\BasketController.cs",
+              "RelativeToolTip": "project\\Controllers\\BasketController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwFgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T15:05:26.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RaffleController.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Controllers\\RaffleController.cs",
+              "RelativeDocumentMoniker": "project\\Controllers\\RaffleController.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Controllers\\RaffleController.cs",
+              "RelativeToolTip": "project\\Controllers\\RaffleController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T02:20:38.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SponsorController.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Controllers\\SponsorController.cs",
+              "RelativeDocumentMoniker": "project\\Controllers\\SponsorController.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Controllers\\SponsorController.cs",
+              "RelativeToolTip": "project\\Controllers\\SponsorController.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAADwvzMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:25:28.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GiftController.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Controllers\\GiftController.cs",
+              "RelativeDocumentMoniker": "project\\Controllers\\GiftController.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Controllers\\GiftController.cs",
+              "RelativeToolTip": "project\\Controllers\\GiftController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwEQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:24:57.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Program.cs",
+              "RelativeDocumentMoniker": "project\\Program.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Program.cs",
+              "RelativeToolTip": "project\\Program.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAACAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T09:45:12.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IBasketItemDAL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\Interface\\IBasketItemDAL.cs",
+              "RelativeDocumentMoniker": "project\\DAL\\Interface\\IBasketItemDAL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\Interface\\IBasketItemDAL.cs",
+              "RelativeToolTip": "project\\DAL\\Interface\\IBasketItemDAL.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T13:03:35.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SponsorDAL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\SponsorDAL.cs",
+              "RelativeDocumentMoniker": "project\\DAL\\SponsorDAL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\SponsorDAL.cs",
+              "RelativeToolTip": "project\\DAL\\SponsorDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:26:52.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GiftDAL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\GiftDAL.cs",
+              "RelativeDocumentMoniker": "project\\DAL\\GiftDAL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\GiftDAL.cs",
+              "RelativeToolTip": "project\\DAL\\GiftDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:26:28.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserBLL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\UserBLL.cs",
+              "RelativeDocumentMoniker": "project\\BLL\\UserBLL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\UserBLL.cs",
+              "RelativeToolTip": "project\\BLL\\UserBLL.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAuwGsAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:22:39.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SponsorBLL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\SponsorBLL.cs",
+              "RelativeDocumentMoniker": "project\\BLL\\SponsorBLL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\SponsorBLL.cs",
+              "RelativeToolTip": "project\\BLL\\SponsorBLL.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAswCAAAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:22:06.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Sponsor.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\Sponsor.cs",
+              "RelativeDocumentMoniker": "project\\Models\\Sponsor.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\Sponsor.cs",
+              "RelativeToolTip": "project\\Models\\Sponsor.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:27:57.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\User.cs",
+              "RelativeDocumentMoniker": "project\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\User.cs",
+              "RelativeToolTip": "project\\Models\\User.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAewAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:28:01.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TokenBLL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\TokenBLL.cs",
+              "RelativeDocumentMoniker": "project\\BLL\\TokenBLL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\TokenBLL.cs",
+              "RelativeToolTip": "project\\BLL\\TokenBLL.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T22:54:06.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RaffleBLL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\RaffleBLL.cs",
+              "RelativeDocumentMoniker": "project\\BLL\\RaffleBLL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\RaffleBLL.cs",
+              "RelativeToolTip": "project\\BLL\\RaffleBLL.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAwwEYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T02:19:32.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GiftBLL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\GiftBLL.cs",
+              "RelativeDocumentMoniker": "project\\BLL\\GiftBLL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\GiftBLL.cs",
+              "RelativeToolTip": "project\\BLL\\GiftBLL.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAwwM4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:21:43.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\appsettings.json",
+              "RelativeDocumentMoniker": "project\\appsettings.json",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\appsettings.json",
+              "RelativeToolTip": "project\\appsettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-27T12:30:27.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\UserDTO.cs",
+              "RelativeDocumentMoniker": "project\\Models\\DTO\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\UserDTO.cs",
+              "RelativeToolTip": "project\\Models\\DTO\\UserDTO.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:27:44.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\Card.cs",
+              "RelativeDocumentMoniker": "project\\Models\\Card.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\Card.cs",
+              "RelativeToolTip": "project\\Models\\Card.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T12:15:42.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BasketItem.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\BasketItem.cs",
+              "RelativeDocumentMoniker": "project\\Models\\BasketItem.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\BasketItem.cs",
+              "RelativeToolTip": "project\\Models\\BasketItem.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAywA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T12:15:57.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GiftDTO.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\GiftDTO.cs",
+              "RelativeDocumentMoniker": "project\\Models\\DTO\\GiftDTO.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\GiftDTO.cs",
+              "RelativeToolTip": "project\\Models\\DTO\\GiftDTO.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:27:38.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IGiftDAl.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\Interface\\IGiftDAl.cs",
+              "RelativeDocumentMoniker": "project\\DAL\\Interface\\IGiftDAl.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\Interface\\IGiftDAl.cs",
+              "RelativeToolTip": "project\\DAL\\Interface\\IGiftDAl.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:25:56.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "project\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "project\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T01:59:00.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IRaffleDAL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\Interface\\IRaffleDAL.cs",
+              "RelativeDocumentMoniker": "project\\DAL\\Interface\\IRaffleDAL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\Interface\\IRaffleDAL.cs",
+              "RelativeToolTip": "project\\DAL\\Interface\\IRaffleDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T02:13:42.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "RaffleDAL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\RaffleDAL.cs",
+              "RelativeDocumentMoniker": "project\\DAL\\RaffleDAL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\RaffleDAL.cs",
+              "RelativeToolTip": "project\\DAL\\RaffleDAL.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAwEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T02:14:53.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IRaffleBLL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\Interface\\IRaffleBLL.cs",
+              "RelativeDocumentMoniker": "project\\BLL\\Interface\\IRaffleBLL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\Interface\\IRaffleBLL.cs",
+              "RelativeToolTip": "project\\BLL\\Interface\\IRaffleBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T02:18:43.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ISponsorBLL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\Interface\\ISponsorBLL.cs",
+              "RelativeDocumentMoniker": "project\\BLL\\Interface\\ISponsorBLL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\Interface\\ISponsorBLL.cs",
+              "RelativeToolTip": "project\\BLL\\Interface\\ISponsorBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:18:52.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ISponsorDAL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\Interface\\ISponsorDAL.cs",
+              "RelativeDocumentMoniker": "project\\DAL\\Interface\\ISponsorDAL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\Interface\\ISponsorDAL.cs",
+              "RelativeToolTip": "project\\DAL\\Interface\\ISponsorDAL.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvw0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:26:05.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IGiftBLL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\Interface\\IGiftBLL.cs",
+              "RelativeDocumentMoniker": "project\\BLL\\Interface\\IGiftBLL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\Interface\\IGiftBLL.cs",
+              "RelativeToolTip": "project\\BLL\\Interface\\IGiftBLL.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:17:45.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SponsorFilterDTO.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\SponsorFilterDTO.cs",
+              "RelativeDocumentMoniker": "project\\Models\\DTO\\SponsorFilterDTO.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\SponsorFilterDTO.cs",
+              "RelativeToolTip": "project\\Models\\DTO\\SponsorFilterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T22:13:39.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ICardDAL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\Interface\\ICardDAL.cs",
+              "RelativeDocumentMoniker": "project\\DAL\\Interface\\ICardDAL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\Interface\\ICardDAL.cs",
+              "RelativeToolTip": "project\\DAL\\Interface\\ICardDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:25:35.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ICardBLL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\Interface\\ICardBLL.cs",
+              "RelativeDocumentMoniker": "project\\BLL\\Interface\\ICardBLL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\Interface\\ICardBLL.cs",
+              "RelativeToolTip": "project\\BLL\\Interface\\ICardBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:17:06.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ITokenBLL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\Interface\\ITokenBLL.cs",
+              "RelativeDocumentMoniker": "project\\BLL\\Interface\\ITokenBLL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\Interface\\ITokenBLL.cs",
+              "RelativeToolTip": "project\\BLL\\Interface\\ITokenBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T22:55:28.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "SponsorDTO.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\SponsorDTO.cs",
+              "RelativeDocumentMoniker": "project\\Models\\DTO\\SponsorDTO.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\SponsorDTO.cs",
+              "RelativeToolTip": "project\\Models\\DTO\\SponsorDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T22:38:04.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "UserLogin.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\UserLogin.cs",
+              "RelativeDocumentMoniker": "project\\Models\\DTO\\UserLogin.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\UserLogin.cs",
+              "RelativeToolTip": "project\\Models\\DTO\\UserLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:27:46.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IUserDAL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\Interface\\IUserDAL.cs",
+              "RelativeDocumentMoniker": "project\\DAL\\Interface\\IUserDAL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\Interface\\IUserDAL.cs",
+              "RelativeToolTip": "project\\DAL\\Interface\\IUserDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:26:12.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Gift.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\Gift.cs",
+              "RelativeDocumentMoniker": "project\\Models\\Gift.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\Gift.cs",
+              "RelativeToolTip": "project\\Models\\Gift.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:27:50.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Raffle.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\Raffle.cs",
+              "RelativeDocumentMoniker": "project\\Models\\Raffle.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\Raffle.cs",
+              "RelativeToolTip": "project\\Models\\Raffle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T18:45:48.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ProjectDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\ProjectDbContext.cs",
+              "RelativeDocumentMoniker": "project\\DAL\\ProjectDbContext.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\DAL\\ProjectDbContext.cs",
+              "RelativeToolTip": "project\\DAL\\ProjectDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwBEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:26:44.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "GiftFilterDTO.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\GiftFilterDTO.cs",
+              "RelativeDocumentMoniker": "project\\Models\\DTO\\GiftFilterDTO.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Models\\DTO\\GiftFilterDTO.cs",
+              "RelativeToolTip": "project\\Models\\DTO\\GiftFilterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T23:12:49.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20260110230752_Add-category-to-gift.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Migrations\\20260110230752_Add-category-to-gift.cs",
+              "RelativeDocumentMoniker": "project\\Migrations\\20260110230752_Add-category-to-gift.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Migrations\\20260110230752_Add-category-to-gift.cs",
+              "RelativeToolTip": "project\\Migrations\\20260110230752_Add-category-to-gift.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T23:07:52.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IUserBLL.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\Interface\\IUserBLL.cs",
+              "RelativeDocumentMoniker": "project\\BLL\\Interface\\IUserBLL.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\BLL\\Interface\\IUserBLL.cs",
+              "RelativeToolTip": "project\\BLL\\Interface\\IUserBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:21:29.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20251230185441_AddRaflleTable.cs",
+              "DocumentMoniker": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Migrations\\20251230185441_AddRaflleTable.cs",
+              "RelativeDocumentMoniker": "project\\Migrations\\20251230185441_AddRaflleTable.cs",
+              "ToolTip": "C:\\Users\\This User\\Desktop\\final project\\server\\project\\Migrations\\20251230185441_AddRaflleTable.cs",
+              "RelativeToolTip": "project\\Migrations\\20251230185441_AddRaflleTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T18:54:42.031Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

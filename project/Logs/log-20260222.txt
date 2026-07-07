@@ -1,0 +1,2040 @@
+2026-02-22 00:10:53 [Information] Get all gifts called
+2026-02-22 00:10:53 [Information] BLL: Get all gifts called
+2026-02-22 00:10:53 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:10:53 [Information] Returned gifts successfully
+2026-02-22 00:10:53 [Information] HTTP "GET" "/api/Gift" responded 200 in 70.9432 ms
+2026-02-22 00:10:53 [Information] Get all gifts called
+2026-02-22 00:10:53 [Information] BLL: Get all gifts called
+2026-02-22 00:10:53 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:10:53 [Information] Returned gifts successfully
+2026-02-22 00:10:53 [Information] HTTP "GET" "/api/Gift" responded 200 in 11.4257 ms
+2026-02-22 00:11:11 [Information] Get all gifts called
+2026-02-22 00:11:11 [Information] BLL: Get all gifts called
+2026-02-22 00:11:11 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:11:11 [Information] Returned gifts successfully
+2026-02-22 00:11:11 [Information] HTTP "GET" "/api/Gift" responded 200 in 14.0465 ms
+2026-02-22 00:11:11 [Information] Get all gifts called
+2026-02-22 00:11:11 [Information] BLL: Get all gifts called
+2026-02-22 00:11:11 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:11:11 [Information] Returned gifts successfully
+2026-02-22 00:11:11 [Information] HTTP "GET" "/api/Gift" responded 200 in 9.7247 ms
+2026-02-22 00:11:56 [Information] Get all gifts called
+2026-02-22 00:11:56 [Information] BLL: Get all gifts called
+2026-02-22 00:11:56 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:11:56 [Information] Returned gifts successfully
+2026-02-22 00:11:56 [Information] HTTP "GET" "/api/Gift" responded 200 in 23.5951 ms
+2026-02-22 00:11:56 [Information] Get all gifts called
+2026-02-22 00:11:56 [Information] BLL: Get all gifts called
+2026-02-22 00:11:56 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:11:56 [Information] Returned gifts successfully
+2026-02-22 00:11:56 [Information] HTTP "GET" "/api/Gift" responded 200 in 10.0608 ms
+2026-02-22 00:18:19 [Information] Get all gifts called
+2026-02-22 00:18:19 [Information] BLL: Get all gifts called
+2026-02-22 00:18:19 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:18:19 [Information] Returned gifts successfully
+2026-02-22 00:18:19 [Information] HTTP "GET" "/api/Gift" responded 200 in 46.2612 ms
+2026-02-22 00:18:19 [Information] Get all gifts called
+2026-02-22 00:18:19 [Information] BLL: Get all gifts called
+2026-02-22 00:18:19 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:18:19 [Information] Returned gifts successfully
+2026-02-22 00:18:19 [Information] HTTP "GET" "/api/Gift" responded 200 in 49.4040 ms
+2026-02-22 00:18:30 [Information] Get all gifts called
+2026-02-22 00:18:30 [Information] BLL: Get all gifts called
+2026-02-22 00:18:30 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:18:30 [Information] Returned gifts successfully
+2026-02-22 00:18:30 [Information] HTTP "GET" "/api/Gift" responded 200 in 7.9009 ms
+2026-02-22 00:18:30 [Information] Get all gifts called
+2026-02-22 00:18:30 [Information] BLL: Get all gifts called
+2026-02-22 00:18:30 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:18:30 [Information] Returned gifts successfully
+2026-02-22 00:18:30 [Information] HTTP "GET" "/api/Gift" responded 200 in 7.7191 ms
+2026-02-22 00:18:34 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 00:18:34 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 00:18:34 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 47.3801 ms
+2026-02-22 00:18:34 [Information] HTTP "GET" "/api/Card" responded 405 in 1.1527 ms
+2026-02-22 00:18:34 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:18:34 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:18:34 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 16.1042 ms
+2026-02-22 00:19:07 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-22 00:19:07 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-22 00:19:07 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 48.6011 ms
+2026-02-22 00:19:07 [Information] HTTP "GET" "/api/Card" responded 405 in 0.3682 ms
+2026-02-22 00:19:07 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:19:07 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:19:07 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 13.1385 ms
+2026-02-22 00:19:11 [Information] Card purchase attempt. UserId: 9, GiftId: 1, Quantity: 5
+2026-02-22 00:19:11 [Information] Card purchase attempt. UserId: 9, GiftId: 3, Quantity: 1
+2026-02-22 00:19:11 [Information] BLL: Add cards called. UserId: 9, GiftId: 3, Quantity: 1
+2026-02-22 00:19:11 [Information] BLL: Add cards called. UserId: 9, GiftId: 1, Quantity: 5
+2026-02-22 00:19:11 [Information] BLL: Cards added successfully. UserId: 9, GiftId: 3, Quantity: 1
+2026-02-22 00:19:11 [Information] Card purchase successful. UserId: 9, GiftId: 3, Quantity: 1
+2026-02-22 00:19:11 [Information] BLL: Cards added successfully. UserId: 9, GiftId: 1, Quantity: 5
+2026-02-22 00:19:11 [Information] Card purchase successful. UserId: 9, GiftId: 1, Quantity: 5
+2026-02-22 00:19:11 [Information] HTTP "POST" "/api/Card" responded 200 in 155.4022 ms
+2026-02-22 00:19:11 [Information] HTTP "POST" "/api/Card" responded 200 in 152.3786 ms
+2026-02-22 00:19:11 [Warning] BLL: ClearBasket called for UserId: 9
+2026-02-22 00:19:11 [Information] BLL: ClearBasket completed for UserId: 9
+2026-02-22 00:19:11 [Information] HTTP "DELETE" "/api/Basket/9" responded 200 in 69.2418 ms
+2026-02-22 00:19:11 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:19:11 [Information] HTTP "GET" "/api/Card" responded 405 in 0.1194 ms
+2026-02-22 00:19:11 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:19:11 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 12.5900 ms
+2026-02-22 00:19:15 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 4
+2026-02-22 00:19:15 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 4
+2026-02-22 00:19:15 [Information] HTTP "POST" "/api/Basket/9/4" responded 200 in 16.2066 ms
+2026-02-22 00:19:15 [Information] HTTP "GET" "/api/Card" responded 405 in 0.2233 ms
+2026-02-22 00:19:15 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:19:15 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:19:15 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 26.2848 ms
+2026-02-22 00:36:10 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-22 00:36:10 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-22 00:36:10 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 69.5015 ms
+2026-02-22 00:36:10 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:36:10 [Information] HTTP "GET" "/api/Card" responded 405 in 5.4592 ms
+2026-02-22 00:36:10 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:36:10 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 35.0929 ms
+2026-02-22 00:36:18 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-22 00:36:18 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-22 00:36:18 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 31.3203 ms
+2026-02-22 00:36:18 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:36:18 [Information] HTTP "GET" "/api/Card" responded 405 in 0.5382 ms
+2026-02-22 00:36:18 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:36:18 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 14.4176 ms
+2026-02-22 00:36:22 [Information] Card purchase attempt. UserId: 9, GiftId: 3, Quantity: 2
+2026-02-22 00:36:22 [Information] Card purchase attempt. UserId: 9, GiftId: 4, Quantity: 1
+2026-02-22 00:36:22 [Information] BLL: Add cards called. UserId: 9, GiftId: 3, Quantity: 2
+2026-02-22 00:36:22 [Information] BLL: Add cards called. UserId: 9, GiftId: 4, Quantity: 1
+2026-02-22 00:36:22 [Information] BLL: Cards added successfully. UserId: 9, GiftId: 4, Quantity: 1
+2026-02-22 00:36:22 [Information] Card purchase successful. UserId: 9, GiftId: 4, Quantity: 1
+2026-02-22 00:36:22 [Information] HTTP "POST" "/api/Card" responded 200 in 83.1718 ms
+2026-02-22 00:36:22 [Information] BLL: Cards added successfully. UserId: 9, GiftId: 3, Quantity: 2
+2026-02-22 00:36:22 [Information] Card purchase successful. UserId: 9, GiftId: 3, Quantity: 2
+2026-02-22 00:36:22 [Information] HTTP "POST" "/api/Card" responded 200 in 96.6422 ms
+2026-02-22 00:36:22 [Warning] BLL: ClearBasket called for UserId: 9
+2026-02-22 00:36:22 [Information] BLL: ClearBasket completed for UserId: 9
+2026-02-22 00:36:22 [Information] HTTP "DELETE" "/api/Basket/9" responded 200 in 12.8802 ms
+2026-02-22 00:36:22 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:36:22 [Information] HTTP "GET" "/api/Card" responded 405 in 0.1294 ms
+2026-02-22 00:36:22 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:36:22 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.1395 ms
+2026-02-22 00:49:48 [Information] Get all gifts called
+2026-02-22 00:49:48 [Information] BLL: Get all gifts called
+2026-02-22 00:49:48 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:49:48 [Information] Returned gifts successfully
+2026-02-22 00:49:48 [Information] HTTP "GET" "/api/Gift" responded 200 in 86.2977 ms
+2026-02-22 00:49:48 [Information] Get all gifts called
+2026-02-22 00:49:48 [Information] BLL: Get all gifts called
+2026-02-22 00:49:48 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:49:48 [Information] Returned gifts successfully
+2026-02-22 00:49:48 [Information] HTTP "GET" "/api/Gift" responded 200 in 20.8087 ms
+2026-02-22 00:50:26 [Information] Get all gifts called
+2026-02-22 00:50:26 [Information] BLL: Get all gifts called
+2026-02-22 00:50:26 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:50:26 [Information] Returned gifts successfully
+2026-02-22 00:50:26 [Information] HTTP "GET" "/api/Gift" responded 200 in 28.2933 ms
+2026-02-22 00:50:26 [Information] Get all gifts called
+2026-02-22 00:50:26 [Information] BLL: Get all gifts called
+2026-02-22 00:50:26 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:50:26 [Information] Returned gifts successfully
+2026-02-22 00:50:26 [Information] HTTP "GET" "/api/Gift" responded 200 in 8.1485 ms
+2026-02-22 00:50:28 [Information] HTTP "POST" "/api/Basket/9/1" responded 401 in 1.6873 ms
+2026-02-22 00:50:30 [Information] HTTP "POST" "/api/Basket/9/1" responded 401 in 0.8007 ms
+2026-02-22 00:51:01 [Information] Login attempt for Email: "lea@gmail.com"
+2026-02-22 00:51:01 [Information] BLL: Login attempt for Email: "lea@gmail.com"
+2026-02-22 00:51:01 [Warning] BLL: Login failed - User not found: "lea@gmail.com"
+2026-02-22 00:51:01 [Warning] Login failed for Email: "lea@gmail.com"
+2026-02-22 00:51:01 [Information] HTTP "POST" "/api/Auth/login" responded 401 in 54.4053 ms
+2026-02-22 00:51:08 [Information] Login attempt for Email: "lea@gmail.com"
+2026-02-22 00:51:08 [Information] BLL: Login attempt for Email: "lea@gmail.com"
+2026-02-22 00:51:08 [Warning] BLL: Login failed - User not found: "lea@gmail.com"
+2026-02-22 00:51:08 [Warning] Login failed for Email: "lea@gmail.com"
+2026-02-22 00:51:08 [Information] HTTP "POST" "/api/Auth/login" responded 401 in 47.4062 ms
+2026-02-22 00:51:27 [Information] Login attempt for Email: "leah@gmail.com"
+2026-02-22 00:51:27 [Information] BLL: Login attempt for Email: "leah@gmail.com"
+2026-02-22 00:51:27 [Information] BLL: Login successful. UserId: 9
+2026-02-22 00:51:27 [Information] BLL: CreateToken called for UserId: 9, Email: "leah@gmail.com"
+2026-02-22 00:51:27 [Information] BLL: Token created successfully for UserId: 9. ExpireMinutes: 60
+2026-02-22 00:51:27 [Information] Login successful. UserId: 9
+2026-02-22 00:51:27 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 60.7519 ms
+2026-02-22 00:51:28 [Information] Get all gifts called
+2026-02-22 00:51:28 [Information] BLL: Get all gifts called
+2026-02-22 00:51:28 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:51:28 [Information] Returned gifts successfully
+2026-02-22 00:51:28 [Information] HTTP "GET" "/api/Gift" responded 200 in 30.7487 ms
+2026-02-22 00:51:28 [Information] Get all gifts called
+2026-02-22 00:51:28 [Information] BLL: Get all gifts called
+2026-02-22 00:51:28 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:51:28 [Information] Returned gifts successfully
+2026-02-22 00:51:28 [Information] HTTP "GET" "/api/Gift" responded 200 in 7.4325 ms
+2026-02-22 00:51:31 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 32
+2026-02-22 00:51:31 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 32
+2026-02-22 00:51:31 [Information] HTTP "POST" "/api/Basket/9/32" responded 200 in 61.3786 ms
+2026-02-22 00:51:31 [Information] HTTP "GET" "/api/Card" responded 405 in 0.1239 ms
+2026-02-22 00:51:31 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:51:31 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:51:31 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.9257 ms
+2026-02-22 00:51:39 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 00:51:39 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 00:51:39 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 46.2581 ms
+2026-02-22 00:51:39 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:51:39 [Information] HTTP "GET" "/api/Card" responded 405 in 0.3262 ms
+2026-02-22 00:51:39 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:51:39 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 11.2344 ms
+2026-02-22 00:51:45 [Information] Card purchase attempt. UserId: 9, GiftId: 32, Quantity: 1
+2026-02-22 00:51:45 [Information] BLL: Add cards called. UserId: 9, GiftId: 32, Quantity: 1
+2026-02-22 00:51:45 [Information] Card purchase attempt. UserId: 9, GiftId: 1, Quantity: 1
+2026-02-22 00:51:45 [Information] BLL: Add cards called. UserId: 9, GiftId: 1, Quantity: 1
+2026-02-22 00:51:45 [Information] BLL: Cards added successfully. UserId: 9, GiftId: 32, Quantity: 1
+2026-02-22 00:51:45 [Information] Card purchase successful. UserId: 9, GiftId: 32, Quantity: 1
+2026-02-22 00:51:45 [Information] BLL: Cards added successfully. UserId: 9, GiftId: 1, Quantity: 1
+2026-02-22 00:51:45 [Information] HTTP "POST" "/api/Card" responded 200 in 97.0698 ms
+2026-02-22 00:51:45 [Information] Card purchase successful. UserId: 9, GiftId: 1, Quantity: 1
+2026-02-22 00:51:45 [Information] HTTP "POST" "/api/Card" responded 200 in 99.5773 ms
+2026-02-22 00:51:45 [Warning] BLL: ClearBasket called for UserId: 9
+2026-02-22 00:51:45 [Information] BLL: ClearBasket completed for UserId: 9
+2026-02-22 00:51:45 [Information] HTTP "DELETE" "/api/Basket/9" responded 200 in 12.2344 ms
+2026-02-22 00:51:45 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:51:45 [Information] HTTP "GET" "/api/Card" responded 405 in 0.1573 ms
+2026-02-22 00:51:45 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:51:45 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 5.2173 ms
+2026-02-22 00:53:04 [Information] Get all gifts called
+2026-02-22 00:53:04 [Information] BLL: Get all gifts called
+2026-02-22 00:53:04 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:53:04 [Information] Returned gifts successfully
+2026-02-22 00:53:04 [Information] HTTP "GET" "/api/Gift" responded 200 in 26.8778 ms
+2026-02-22 00:53:04 [Information] Get all gifts called
+2026-02-22 00:53:04 [Information] BLL: Get all gifts called
+2026-02-22 00:53:04 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:53:04 [Information] Returned gifts successfully
+2026-02-22 00:53:04 [Information] HTTP "GET" "/api/Gift" responded 200 in 8.3419 ms
+2026-02-22 00:53:22 [Information] Get all gifts called
+2026-02-22 00:53:22 [Information] BLL: Get all gifts called
+2026-02-22 00:53:23 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:53:23 [Information] Returned gifts successfully
+2026-02-22 00:53:23 [Information] HTTP "GET" "/api/Gift" responded 200 in 25.4708 ms
+2026-02-22 00:53:23 [Information] Get all gifts called
+2026-02-22 00:53:23 [Information] BLL: Get all gifts called
+2026-02-22 00:53:23 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:53:23 [Information] Returned gifts successfully
+2026-02-22 00:53:23 [Information] HTTP "GET" "/api/Gift" responded 200 in 18.9041 ms
+2026-02-22 00:53:26 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-22 00:53:26 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-22 00:53:26 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 33.9389 ms
+2026-02-22 00:53:26 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:53:26 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:53:26 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 10.8752 ms
+2026-02-22 00:53:28 [Information] Card purchase attempt. UserId: 9, GiftId: 3, Quantity: 1
+2026-02-22 00:53:28 [Information] BLL: Add cards called. UserId: 9, GiftId: 3, Quantity: 1
+2026-02-22 00:53:28 [Information] BLL: Cards added successfully. UserId: 9, GiftId: 3, Quantity: 1
+2026-02-22 00:53:28 [Information] Card purchase successful. UserId: 9, GiftId: 3, Quantity: 1
+2026-02-22 00:53:28 [Information] HTTP "POST" "/api/Card" responded 200 in 61.5190 ms
+2026-02-22 00:53:28 [Warning] BLL: ClearBasket called for UserId: 9
+2026-02-22 00:53:28 [Information] BLL: ClearBasket completed for UserId: 9
+2026-02-22 00:53:28 [Information] HTTP "DELETE" "/api/Basket/9" responded 200 in 13.5558 ms
+2026-02-22 00:53:28 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:53:28 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:53:28 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 5.6454 ms
+2026-02-22 00:56:46 [Information] Get all gifts called
+2026-02-22 00:56:46 [Information] BLL: Get all gifts called
+2026-02-22 00:56:46 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:56:46 [Information] Returned gifts successfully
+2026-02-22 00:56:46 [Information] HTTP "GET" "/api/Gift" responded 200 in 55.4531 ms
+2026-02-22 00:56:46 [Information] Get all gifts called
+2026-02-22 00:56:46 [Information] BLL: Get all gifts called
+2026-02-22 00:56:46 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:56:46 [Information] Returned gifts successfully
+2026-02-22 00:56:46 [Information] HTTP "GET" "/api/Gift" responded 200 in 16.5116 ms
+2026-02-22 00:57:07 [Information] Get all gifts called
+2026-02-22 00:57:07 [Information] BLL: Get all gifts called
+2026-02-22 00:57:07 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:57:07 [Information] Returned gifts successfully
+2026-02-22 00:57:07 [Information] HTTP "GET" "/api/Gift" responded 200 in 15.5890 ms
+2026-02-22 00:57:07 [Information] Get all gifts called
+2026-02-22 00:57:07 [Information] BLL: Get all gifts called
+2026-02-22 00:57:07 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:57:07 [Information] Returned gifts successfully
+2026-02-22 00:57:07 [Information] HTTP "GET" "/api/Gift" responded 200 in 7.5031 ms
+2026-02-22 00:57:09 [Information] Get all gifts called
+2026-02-22 00:57:09 [Information] BLL: Get all gifts called
+2026-02-22 00:57:09 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:57:09 [Information] Returned gifts successfully
+2026-02-22 00:57:09 [Information] HTTP "GET" "/api/Gift" responded 200 in 14.4989 ms
+2026-02-22 00:57:10 [Information] Get all gifts called
+2026-02-22 00:57:10 [Information] BLL: Get all gifts called
+2026-02-22 00:57:10 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:57:10 [Information] Returned gifts successfully
+2026-02-22 00:57:10 [Information] HTTP "GET" "/api/Gift" responded 200 in 14.9667 ms
+2026-02-22 00:57:40 [Information] Get all gifts called
+2026-02-22 00:57:40 [Information] BLL: Get all gifts called
+2026-02-22 00:57:40 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:57:40 [Information] Returned gifts successfully
+2026-02-22 00:57:40 [Information] HTTP "GET" "/api/Gift" responded 200 in 8.5721 ms
+2026-02-22 00:57:40 [Information] Get all gifts called
+2026-02-22 00:57:40 [Information] BLL: Get all gifts called
+2026-02-22 00:57:40 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:57:40 [Information] Returned gifts successfully
+2026-02-22 00:57:40 [Information] HTTP "GET" "/api/Gift" responded 200 in 10.7867 ms
+2026-02-22 00:57:54 [Information] Get all gifts called
+2026-02-22 00:57:54 [Information] BLL: Get all gifts called
+2026-02-22 00:57:54 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:57:54 [Information] Returned gifts successfully
+2026-02-22 00:57:54 [Information] HTTP "GET" "/api/Gift" responded 200 in 64.5624 ms
+2026-02-22 00:57:54 [Information] Get all gifts called
+2026-02-22 00:57:55 [Information] BLL: Get all gifts called
+2026-02-22 00:57:55 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:57:55 [Information] Returned gifts successfully
+2026-02-22 00:57:55 [Information] HTTP "GET" "/api/Gift" responded 200 in 64.9749 ms
+2026-02-22 00:57:56 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 00:57:56 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 00:57:56 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 59.5062 ms
+2026-02-22 00:57:56 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:57:56 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:57:56 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.2474 ms
+2026-02-22 00:57:56 [Information] GetCards called for UserId: 9
+2026-02-22 00:57:56 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 00:57:56 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 00:57:56 [Information] Returned 24 cards for UserId: 9
+2026-02-22 00:57:56 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 76.3355 ms
+2026-02-22 00:59:13 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "plus"
+2026-02-22 00:59:13 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "plus"
+2026-02-22 00:59:13 [Information] HTTP "PUT" "/api/Basket/9/1/plus" responded 200 in 67.2905 ms
+2026-02-22 00:59:13 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:59:13 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:59:13 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 10.9722 ms
+2026-02-22 00:59:17 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-22 00:59:17 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-22 00:59:17 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 21.7618 ms
+2026-02-22 00:59:17 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:59:17 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:59:17 [Information] GetCards called for UserId: 9
+2026-02-22 00:59:17 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 14.1807 ms
+2026-02-22 00:59:17 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 00:59:17 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 00:59:17 [Information] Returned 24 cards for UserId: 9
+2026-02-22 00:59:17 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 32.9660 ms
+2026-02-22 00:59:18 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-22 00:59:18 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-22 00:59:18 [Information] HTTP "PUT" "/api/Basket/9/3/plus" responded 200 in 11.3285 ms
+2026-02-22 00:59:18 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:59:18 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:59:18 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 10.4917 ms
+2026-02-22 00:59:20 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-22 00:59:20 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-22 00:59:20 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 48.2247 ms
+2026-02-22 00:59:20 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:59:20 [Information] GetCards called for UserId: 9
+2026-02-22 00:59:20 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:59:20 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 00:59:20 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.0092 ms
+2026-02-22 00:59:20 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 00:59:20 [Information] Returned 24 cards for UserId: 9
+2026-02-22 00:59:20 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 57.0108 ms
+2026-02-22 00:59:24 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-22 00:59:24 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "plus"
+2026-02-22 00:59:24 [Information] HTTP "PUT" "/api/Basket/9/3/plus" responded 200 in 24.8460 ms
+2026-02-22 00:59:24 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:59:24 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:59:24 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.8865 ms
+2026-02-22 00:59:48 [Information] Get all gifts called
+2026-02-22 00:59:48 [Information] BLL: Get all gifts called
+2026-02-22 00:59:48 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:59:48 [Information] Returned gifts successfully
+2026-02-22 00:59:48 [Information] HTTP "GET" "/api/Gift" responded 200 in 8.5529 ms
+2026-02-22 00:59:48 [Information] Get all gifts called
+2026-02-22 00:59:48 [Information] BLL: Get all gifts called
+2026-02-22 00:59:48 [Information] BLL: Retrieved gifts successfully
+2026-02-22 00:59:48 [Information] Returned gifts successfully
+2026-02-22 00:59:48 [Information] HTTP "GET" "/api/Gift" responded 200 in 52.4628 ms
+2026-02-22 00:59:51 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 00:59:51 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 00:59:51 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 15.4998 ms
+2026-02-22 00:59:51 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:59:51 [Information] GetCards called for UserId: 9
+2026-02-22 00:59:51 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:59:51 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 00:59:51 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 6.9062 ms
+2026-02-22 00:59:51 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 00:59:51 [Information] Returned 24 cards for UserId: 9
+2026-02-22 00:59:51 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 21.5435 ms
+2026-02-22 00:59:53 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "plus"
+2026-02-22 00:59:53 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "plus"
+2026-02-22 00:59:53 [Information] HTTP "PUT" "/api/Basket/9/1/plus" responded 200 in 61.6954 ms
+2026-02-22 00:59:53 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 00:59:53 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 00:59:53 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 22.0312 ms
+2026-02-22 01:35:07 [Information] Get all gifts called
+2026-02-22 01:35:07 [Information] BLL: Get all gifts called
+2026-02-22 01:35:10 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:35:10 [Information] Returned gifts successfully
+2026-02-22 01:35:10 [Information] Get all gifts called
+2026-02-22 01:35:10 [Information] HTTP "GET" "/api/Gift" responded 200 in 4675.8900 ms
+2026-02-22 01:35:10 [Information] BLL: Get all gifts called
+2026-02-22 01:35:10 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:35:10 [Information] Returned gifts successfully
+2026-02-22 01:35:10 [Information] HTTP "GET" "/api/Gift" responded 200 in 162.9395 ms
+2026-02-22 01:35:26 [Information] Get all gifts called
+2026-02-22 01:35:26 [Information] BLL: Get all gifts called
+2026-02-22 01:35:26 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:35:26 [Information] Returned gifts successfully
+2026-02-22 01:35:26 [Information] HTTP "GET" "/api/Gift" responded 200 in 246.2465 ms
+2026-02-22 01:35:26 [Information] Get all gifts called
+2026-02-22 01:35:26 [Information] BLL: Get all gifts called
+2026-02-22 01:35:26 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:35:26 [Information] Returned gifts successfully
+2026-02-22 01:35:26 [Information] HTTP "GET" "/api/Gift" responded 200 in 25.3609 ms
+2026-02-22 01:35:29 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 01:35:29 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 01:35:29 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 601.3898 ms
+2026-02-22 01:35:29 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:35:29 [Information] GetCards called for UserId: 9
+2026-02-22 01:35:29 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 01:35:29 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 01:35:29 [Information] Returned 24 cards for UserId: 9
+2026-02-22 01:35:29 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 99.7016 ms
+2026-02-22 01:35:29 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:35:29 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 145.0279 ms
+2026-02-22 01:35:32 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "plus"
+2026-02-22 01:35:32 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "plus"
+2026-02-22 01:35:32 [Information] HTTP "PUT" "/api/Basket/9/1/plus" responded 200 in 108.8496 ms
+2026-02-22 01:35:32 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:35:32 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:35:32 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 14.1943 ms
+2026-02-22 01:35:34 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 01:35:34 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 01:35:34 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 56.0021 ms
+2026-02-22 01:35:34 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:35:34 [Information] GetCards called for UserId: 9
+2026-02-22 01:35:34 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 01:35:34 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:35:34 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.5542 ms
+2026-02-22 01:35:34 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 01:35:34 [Information] Returned 24 cards for UserId: 9
+2026-02-22 01:35:34 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 23.8803 ms
+2026-02-22 01:35:37 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-22 01:35:37 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-22 01:35:37 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 31.5331 ms
+2026-02-22 01:35:37 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:35:37 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:35:37 [Information] GetCards called for UserId: 9
+2026-02-22 01:35:37 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.9690 ms
+2026-02-22 01:35:37 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 01:35:37 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 01:35:37 [Information] Returned 24 cards for UserId: 9
+2026-02-22 01:35:37 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 29.2897 ms
+2026-02-22 01:35:40 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 7
+2026-02-22 01:35:40 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 7
+2026-02-22 01:35:40 [Information] HTTP "POST" "/api/Basket/9/7" responded 200 in 20.4964 ms
+2026-02-22 01:35:40 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:35:40 [Information] GetCards called for UserId: 9
+2026-02-22 01:35:40 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 01:35:40 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:35:40 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 12.5091 ms
+2026-02-22 01:35:40 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 01:35:40 [Information] Returned 24 cards for UserId: 9
+2026-02-22 01:35:40 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 21.3504 ms
+2026-02-22 01:35:48 [Information] HTTP "POST" "/api/Card" responded 400 in 109.8939 ms
+2026-02-22 01:35:48 [Information] HTTP "POST" "/api/Card" responded 400 in 109.9597 ms
+2026-02-22 01:35:48 [Information] HTTP "POST" "/api/Card" responded 400 in 109.2693 ms
+2026-02-22 01:39:29 [Information] Get all gifts called
+2026-02-22 01:39:29 [Information] BLL: Get all gifts called
+2026-02-22 01:39:29 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:39:29 [Information] Returned gifts successfully
+2026-02-22 01:39:29 [Information] HTTP "GET" "/api/Gift" responded 200 in 29.8259 ms
+2026-02-22 01:39:29 [Information] Get all gifts called
+2026-02-22 01:39:29 [Information] BLL: Get all gifts called
+2026-02-22 01:39:29 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:39:29 [Information] Returned gifts successfully
+2026-02-22 01:39:29 [Information] HTTP "GET" "/api/Gift" responded 200 in 12.1434 ms
+2026-02-22 01:39:30 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 01:39:30 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 01:39:30 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 69.0734 ms
+2026-02-22 01:39:30 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:39:30 [Information] GetCards called for UserId: 9
+2026-02-22 01:39:30 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 01:39:30 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:39:30 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 01:39:30 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 25.8044 ms
+2026-02-22 01:39:30 [Information] Returned 24 cards for UserId: 9
+2026-02-22 01:39:30 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 33.9120 ms
+2026-02-22 01:39:33 [Information] HTTP "POST" "/api/Card" responded 400 in 10.2776 ms
+2026-02-22 01:39:33 [Information] HTTP "POST" "/api/Card" responded 400 in 6.9529 ms
+2026-02-22 01:39:33 [Information] HTTP "POST" "/api/Card" responded 400 in 4.9037 ms
+2026-02-22 01:39:50 [Information] Get all gifts called
+2026-02-22 01:39:50 [Information] BLL: Get all gifts called
+2026-02-22 01:39:50 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:39:50 [Information] Returned gifts successfully
+2026-02-22 01:39:50 [Information] HTTP "GET" "/api/Gift" responded 200 in 36.6067 ms
+2026-02-22 01:39:50 [Information] Get all gifts called
+2026-02-22 01:39:50 [Information] BLL: Get all gifts called
+2026-02-22 01:39:50 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:39:50 [Information] Returned gifts successfully
+2026-02-22 01:39:50 [Information] HTTP "GET" "/api/Gift" responded 200 in 92.8818 ms
+2026-02-22 01:39:54 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 01:39:54 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 01:39:54 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 56.3784 ms
+2026-02-22 01:39:54 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:39:54 [Information] GetCards called for UserId: 9
+2026-02-22 01:39:54 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 01:39:54 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:39:54 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 20.1920 ms
+2026-02-22 01:39:54 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 01:39:54 [Information] Returned 24 cards for UserId: 9
+2026-02-22 01:39:54 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 30.4700 ms
+2026-02-22 01:40:03 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "plus"
+2026-02-22 01:40:03 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "plus"
+2026-02-22 01:40:03 [Information] HTTP "PUT" "/api/Basket/9/1/plus" responded 200 in 13.0854 ms
+2026-02-22 01:40:03 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:40:03 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:40:03 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.3834 ms
+2026-02-22 01:40:13 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-22 01:40:13 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-22 01:40:13 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 45.9536 ms
+2026-02-22 01:40:13 [Information] GetCards called for UserId: 9
+2026-02-22 01:40:13 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:40:13 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 01:40:13 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:40:13 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 01:40:13 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 13.8707 ms
+2026-02-22 01:40:13 [Information] Returned 24 cards for UserId: 9
+2026-02-22 01:40:13 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 19.4016 ms
+2026-02-22 01:40:17 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 7, Action: "plus"
+2026-02-22 01:40:17 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 7, Action: "plus"
+2026-02-22 01:40:17 [Information] HTTP "PUT" "/api/Basket/9/7/plus" responded 200 in 13.9284 ms
+2026-02-22 01:40:17 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:40:17 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:40:17 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 7.4690 ms
+2026-02-22 01:40:19 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-22 01:40:19 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-22 01:40:19 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 49.4720 ms
+2026-02-22 01:40:19 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:40:19 [Information] GetCards called for UserId: 9
+2026-02-22 01:40:19 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 01:40:19 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:40:19 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 01:40:19 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 12.1809 ms
+2026-02-22 01:40:19 [Information] Returned 24 cards for UserId: 9
+2026-02-22 01:40:19 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 17.2865 ms
+2026-02-22 01:40:45 [Information] Get all gifts called
+2026-02-22 01:40:45 [Information] BLL: Get all gifts called
+2026-02-22 01:40:45 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:40:45 [Information] Returned gifts successfully
+2026-02-22 01:40:45 [Information] HTTP "GET" "/api/Gift" responded 200 in 34.5745 ms
+2026-02-22 01:40:45 [Information] Get all gifts called
+2026-02-22 01:40:45 [Information] BLL: Get all gifts called
+2026-02-22 01:40:45 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:40:45 [Information] Returned gifts successfully
+2026-02-22 01:40:45 [Information] HTTP "GET" "/api/Gift" responded 200 in 14.8023 ms
+2026-02-22 01:40:49 [Information] Get all gifts called
+2026-02-22 01:40:49 [Information] BLL: Get all gifts called
+2026-02-22 01:40:49 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:40:49 [Information] Returned gifts successfully
+2026-02-22 01:40:49 [Information] HTTP "GET" "/api/Gift" responded 200 in 30.6393 ms
+2026-02-22 01:40:49 [Information] Get all gifts called
+2026-02-22 01:40:49 [Information] BLL: Get all gifts called
+2026-02-22 01:40:49 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:40:49 [Information] Returned gifts successfully
+2026-02-22 01:40:49 [Information] HTTP "GET" "/api/Gift" responded 200 in 82.4038 ms
+2026-02-22 01:48:30 [Information] Get all gifts called
+2026-02-22 01:48:30 [Information] BLL: Get all gifts called
+2026-02-22 01:48:30 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:48:30 [Information] Returned gifts successfully
+2026-02-22 01:48:30 [Information] HTTP "GET" "/api/Gift" responded 200 in 53.1903 ms
+2026-02-22 01:48:30 [Information] Get all gifts called
+2026-02-22 01:48:30 [Information] BLL: Get all gifts called
+2026-02-22 01:48:30 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:48:30 [Information] Returned gifts successfully
+2026-02-22 01:48:30 [Information] HTTP "GET" "/api/Gift" responded 200 in 48.0272 ms
+2026-02-22 01:48:42 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 01:48:42 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 01:48:42 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 63.5643 ms
+2026-02-22 01:48:42 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:48:42 [Information] GetCards called for UserId: 9
+2026-02-22 01:48:42 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 01:48:42 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:48:42 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 17.9164 ms
+2026-02-22 01:48:42 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 01:48:42 [Information] Returned 24 cards for UserId: 9
+2026-02-22 01:48:42 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 26.4925 ms
+2026-02-22 01:48:45 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "+"
+2026-02-22 01:48:45 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "+"
+2026-02-22 01:48:45 [Information] HTTP "PUT" "/api/Basket/9/3/+" responded 200 in 43.7297 ms
+2026-02-22 01:48:45 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:48:45 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:48:45 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.0232 ms
+2026-02-22 01:49:10 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 4
+2026-02-22 01:49:10 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 4
+2026-02-22 01:49:10 [Information] HTTP "POST" "/api/Basket/9/4" responded 200 in 41.4519 ms
+2026-02-22 01:49:10 [Information] GetCards called for UserId: 9
+2026-02-22 01:49:10 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:49:10 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 01:49:10 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:49:10 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 26.9344 ms
+2026-02-22 01:49:10 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 01:49:10 [Information] Returned 24 cards for UserId: 9
+2026-02-22 01:49:10 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 38.0523 ms
+2026-02-22 01:49:13 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 4, Action: "+"
+2026-02-22 01:49:13 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 4, Action: "+"
+2026-02-22 01:49:13 [Information] HTTP "PUT" "/api/Basket/9/4/+" responded 200 in 42.5847 ms
+2026-02-22 01:49:13 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:49:13 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:49:13 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 13.8054 ms
+2026-02-22 01:54:58 [Information] Get all gifts called
+2026-02-22 01:54:58 [Information] BLL: Get all gifts called
+2026-02-22 01:54:58 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:54:58 [Information] Returned gifts successfully
+2026-02-22 01:54:58 [Information] HTTP "GET" "/api/Gift" responded 200 in 37.0555 ms
+2026-02-22 01:54:58 [Information] Get all gifts called
+2026-02-22 01:54:58 [Information] BLL: Get all gifts called
+2026-02-22 01:54:58 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:54:58 [Information] Returned gifts successfully
+2026-02-22 01:54:58 [Information] HTTP "GET" "/api/Gift" responded 200 in 66.7757 ms
+2026-02-22 01:55:01 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 01:55:01 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 01:55:01 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 55.4632 ms
+2026-02-22 01:55:01 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:55:01 [Information] GetCards called for UserId: 9
+2026-02-22 01:55:01 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 01:55:01 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:55:01 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 58.6165 ms
+2026-02-22 01:55:01 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 01:55:01 [Information] Returned 24 cards for UserId: 9
+2026-02-22 01:55:01 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 90.0950 ms
+2026-02-22 01:55:03 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "+"
+2026-02-22 01:55:03 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "+"
+2026-02-22 01:55:03 [Information] HTTP "PUT" "/api/Basket/9/3/+" responded 200 in 59.8209 ms
+2026-02-22 01:55:03 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:55:03 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:55:03 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 18.8407 ms
+2026-02-22 01:55:04 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 4, Action: "+"
+2026-02-22 01:55:04 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 4, Action: "+"
+2026-02-22 01:55:04 [Information] HTTP "PUT" "/api/Basket/9/4/+" responded 200 in 158.9958 ms
+2026-02-22 01:55:04 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:55:04 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:55:04 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.0670 ms
+2026-02-22 01:55:06 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 4, Action: "-"
+2026-02-22 01:55:06 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 4, Action: "-"
+2026-02-22 01:55:06 [Information] HTTP "PUT" "/api/Basket/9/4/-" responded 200 in 12.4799 ms
+2026-02-22 01:55:06 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:55:06 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:55:06 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 6.7889 ms
+2026-02-22 01:55:08 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "-"
+2026-02-22 01:55:08 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "-"
+2026-02-22 01:55:08 [Information] HTTP "PUT" "/api/Basket/9/3/-" responded 200 in 9.4929 ms
+2026-02-22 01:55:08 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:55:08 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:55:08 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.1802 ms
+2026-02-22 01:55:08 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "-"
+2026-02-22 01:55:09 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "-"
+2026-02-22 01:55:09 [Information] HTTP "PUT" "/api/Basket/9/3/-" responded 200 in 46.3961 ms
+2026-02-22 01:55:09 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:55:09 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:55:09 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.8984 ms
+2026-02-22 01:55:10 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 01:55:10 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 01:55:10 [Information] HTTP "PUT" "/api/Basket/9/1/-" responded 200 in 47.1542 ms
+2026-02-22 01:55:10 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 01:55:10 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 01:55:10 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 6.7336 ms
+2026-02-22 01:55:11 [Information] HTTP "POST" "/api/Card" responded 400 in 3.8236 ms
+2026-02-22 01:55:11 [Information] HTTP "POST" "/api/Card" responded 400 in 2.8959 ms
+2026-02-22 01:55:11 [Information] HTTP "POST" "/api/Card" responded 400 in 4.5339 ms
+2026-02-22 01:55:58 [Information] Get all gifts called
+2026-02-22 01:55:58 [Information] BLL: Get all gifts called
+2026-02-22 01:55:58 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:55:58 [Information] Returned gifts successfully
+2026-02-22 01:55:58 [Information] HTTP "GET" "/api/Gift" responded 200 in 17.6775 ms
+2026-02-22 01:55:58 [Information] Get all gifts called
+2026-02-22 01:55:58 [Information] BLL: Get all gifts called
+2026-02-22 01:55:58 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:55:58 [Information] Returned gifts successfully
+2026-02-22 01:55:58 [Information] HTTP "GET" "/api/Gift" responded 200 in 8.4498 ms
+2026-02-22 01:57:18 [Information] Get all gifts called
+2026-02-22 01:57:18 [Information] BLL: Get all gifts called
+2026-02-22 01:57:18 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:57:18 [Information] Returned gifts successfully
+2026-02-22 01:57:18 [Information] HTTP "GET" "/api/Gift" responded 200 in 31.8851 ms
+2026-02-22 01:57:18 [Information] Get all gifts called
+2026-02-22 01:57:18 [Information] BLL: Get all gifts called
+2026-02-22 01:57:18 [Information] BLL: Retrieved gifts successfully
+2026-02-22 01:57:18 [Information] Returned gifts successfully
+2026-02-22 01:57:18 [Information] HTTP "GET" "/api/Gift" responded 200 in 16.5149 ms
+2026-02-22 02:00:13 [Information] Get all gifts called
+2026-02-22 02:00:13 [Information] BLL: Get all gifts called
+2026-02-22 02:00:13 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:00:13 [Information] Returned gifts successfully
+2026-02-22 02:00:13 [Information] HTTP "GET" "/api/Gift" responded 200 in 28.7508 ms
+2026-02-22 02:00:13 [Information] Get all gifts called
+2026-02-22 02:00:13 [Information] BLL: Get all gifts called
+2026-02-22 02:00:13 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:00:13 [Information] Returned gifts successfully
+2026-02-22 02:00:13 [Information] HTTP "GET" "/api/Gift" responded 200 in 18.7799 ms
+2026-02-22 02:00:41 [Information] Get all gifts called
+2026-02-22 02:00:41 [Information] BLL: Get all gifts called
+2026-02-22 02:00:41 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:00:41 [Information] Returned gifts successfully
+2026-02-22 02:00:41 [Information] HTTP "GET" "/api/Gift" responded 200 in 20.2093 ms
+2026-02-22 02:00:41 [Information] Get all gifts called
+2026-02-22 02:00:41 [Information] BLL: Get all gifts called
+2026-02-22 02:00:41 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:00:41 [Information] Returned gifts successfully
+2026-02-22 02:00:41 [Information] HTTP "GET" "/api/Gift" responded 200 in 26.7611 ms
+2026-02-22 02:00:43 [Information] HTTP "POST" "/api/Basket/9/1" responded 401 in 44.7904 ms
+2026-02-22 02:01:17 [Information] Login attempt for Email: "leah@gmail.com"
+2026-02-22 02:01:17 [Information] BLL: Login attempt for Email: "leah@gmail.com"
+2026-02-22 02:01:17 [Information] BLL: Login successful. UserId: 9
+2026-02-22 02:01:17 [Information] BLL: CreateToken called for UserId: 9, Email: "leah@gmail.com"
+2026-02-22 02:01:17 [Information] BLL: Token created successfully for UserId: 9. ExpireMinutes: 60
+2026-02-22 02:01:17 [Information] Login successful. UserId: 9
+2026-02-22 02:01:17 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 184.7849 ms
+2026-02-22 02:01:18 [Information] Get all gifts called
+2026-02-22 02:01:18 [Information] BLL: Get all gifts called
+2026-02-22 02:01:18 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:01:18 [Information] Returned gifts successfully
+2026-02-22 02:01:18 [Information] HTTP "GET" "/api/Gift" responded 200 in 10.5291 ms
+2026-02-22 02:01:18 [Information] Get all gifts called
+2026-02-22 02:01:18 [Information] BLL: Get all gifts called
+2026-02-22 02:01:18 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:01:18 [Information] Returned gifts successfully
+2026-02-22 02:01:18 [Information] HTTP "GET" "/api/Gift" responded 200 in 11.5387 ms
+2026-02-22 02:01:22 [Information] Get all gifts called
+2026-02-22 02:01:22 [Information] BLL: Get all gifts called
+2026-02-22 02:01:22 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:01:22 [Information] Returned gifts successfully
+2026-02-22 02:01:22 [Information] HTTP "GET" "/api/Gift" responded 200 in 46.5870 ms
+2026-02-22 02:01:22 [Information] Get all gifts called
+2026-02-22 02:01:22 [Information] BLL: Get all gifts called
+2026-02-22 02:01:22 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:01:22 [Information] Returned gifts successfully
+2026-02-22 02:01:22 [Information] HTTP "GET" "/api/Gift" responded 200 in 15.0558 ms
+2026-02-22 02:01:27 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 02:01:27 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 02:01:27 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 66.4761 ms
+2026-02-22 02:01:27 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:01:27 [Information] GetCards called for UserId: 9
+2026-02-22 02:01:27 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:01:27 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:01:27 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 14.7137 ms
+2026-02-22 02:01:27 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 02:01:27 [Information] Returned 24 cards for UserId: 9
+2026-02-22 02:01:27 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 27.4183 ms
+2026-02-22 02:01:30 [Information] HTTP "POST" "/api/Card" responded 400 in 1.2012 ms
+2026-02-22 02:01:30 [Information] HTTP "POST" "/api/Card" responded 400 in 1.6043 ms
+2026-02-22 02:01:30 [Information] HTTP "POST" "/api/Card" responded 400 in 1.2715 ms
+2026-02-22 02:03:31 [Information] Get all gifts called
+2026-02-22 02:03:31 [Information] BLL: Get all gifts called
+2026-02-22 02:03:31 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:03:31 [Information] Returned gifts successfully
+2026-02-22 02:03:31 [Information] HTTP "GET" "/api/Gift" responded 200 in 54.2189 ms
+2026-02-22 02:03:31 [Information] Get all gifts called
+2026-02-22 02:03:31 [Information] BLL: Get all gifts called
+2026-02-22 02:03:31 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:03:31 [Information] Returned gifts successfully
+2026-02-22 02:03:31 [Information] HTTP "GET" "/api/Gift" responded 200 in 29.2373 ms
+2026-02-22 02:03:34 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 02:03:34 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 02:03:34 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 63.8365 ms
+2026-02-22 02:03:34 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:03:34 [Information] GetCards called for UserId: 9
+2026-02-22 02:03:34 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:03:34 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:03:34 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 24.5534 ms
+2026-02-22 02:03:34 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 02:03:34 [Information] Returned 24 cards for UserId: 9
+2026-02-22 02:03:34 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 38.3260 ms
+2026-02-22 02:03:36 [Information] HTTP "POST" "/api/Card" responded 400 in 2.3240 ms
+2026-02-22 02:03:36 [Information] HTTP "POST" "/api/Card" responded 400 in 1.1602 ms
+2026-02-22 02:03:36 [Information] HTTP "POST" "/api/Card" responded 400 in 1.2163 ms
+2026-02-22 02:04:38 [Information] Get all gifts called
+2026-02-22 02:04:38 [Information] BLL: Get all gifts called
+2026-02-22 02:04:38 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:04:38 [Information] Returned gifts successfully
+2026-02-22 02:04:38 [Information] HTTP "GET" "/api/Gift" responded 200 in 156.3332 ms
+2026-02-22 02:04:38 [Information] Get all gifts called
+2026-02-22 02:04:38 [Information] BLL: Get all gifts called
+2026-02-22 02:04:38 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:04:38 [Information] Returned gifts successfully
+2026-02-22 02:04:38 [Information] HTTP "GET" "/api/Gift" responded 200 in 28.4644 ms
+2026-02-22 02:04:53 [Information] Get all gifts called
+2026-02-22 02:04:53 [Information] BLL: Get all gifts called
+2026-02-22 02:04:54 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:04:54 [Information] Returned gifts successfully
+2026-02-22 02:04:54 [Information] HTTP "GET" "/api/Gift" responded 200 in 70.4996 ms
+2026-02-22 02:04:54 [Information] Get all gifts called
+2026-02-22 02:04:54 [Information] BLL: Get all gifts called
+2026-02-22 02:04:54 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:04:54 [Information] Returned gifts successfully
+2026-02-22 02:04:54 [Information] HTTP "GET" "/api/Gift" responded 200 in 23.2916 ms
+2026-02-22 02:05:25 [Information] Get all gifts called
+2026-02-22 02:05:25 [Information] BLL: Get all gifts called
+2026-02-22 02:05:25 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:05:25 [Information] Returned gifts successfully
+2026-02-22 02:05:25 [Information] HTTP "GET" "/api/Gift" responded 200 in 26.8316 ms
+2026-02-22 02:05:25 [Information] Get all gifts called
+2026-02-22 02:05:25 [Information] BLL: Get all gifts called
+2026-02-22 02:05:25 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:05:25 [Information] Returned gifts successfully
+2026-02-22 02:05:25 [Information] HTTP "GET" "/api/Gift" responded 200 in 31.1298 ms
+2026-02-22 02:05:27 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 02:05:27 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 02:05:27 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 74.5371 ms
+2026-02-22 02:05:27 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:05:27 [Information] GetCards called for UserId: 9
+2026-02-22 02:05:27 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:05:27 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:05:27 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 27.9231 ms
+2026-02-22 02:05:27 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 02:05:27 [Information] Returned 24 cards for UserId: 9
+2026-02-22 02:05:27 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 33.6275 ms
+2026-02-22 02:05:30 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 02:05:30 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 02:05:30 [Information] HTTP "PUT" "/api/Basket/9/1/-" responded 200 in 43.9128 ms
+2026-02-22 02:05:30 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:05:30 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:05:30 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 11.2719 ms
+2026-02-22 02:05:30 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 02:05:30 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 02:05:30 [Information] HTTP "PUT" "/api/Basket/9/1/-" responded 200 in 59.3524 ms
+2026-02-22 02:05:30 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:05:30 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:05:30 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 14.7547 ms
+2026-02-22 02:05:30 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 02:05:30 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 02:05:30 [Information] HTTP "PUT" "/api/Basket/9/1/-" responded 200 in 17.5482 ms
+2026-02-22 02:05:30 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:05:30 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:05:30 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 14.8134 ms
+2026-02-22 02:05:30 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 02:05:31 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 02:05:31 [Information] HTTP "PUT" "/api/Basket/9/1/-" responded 200 in 52.2538 ms
+2026-02-22 02:05:31 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:05:31 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:05:31 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 10.8202 ms
+2026-02-22 02:05:32 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "-"
+2026-02-22 02:05:32 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "-"
+2026-02-22 02:05:32 [Information] HTTP "PUT" "/api/Basket/9/3/-" responded 200 in 13.4059 ms
+2026-02-22 02:05:32 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:05:32 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:05:32 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 10.9767 ms
+2026-02-22 02:05:32 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "-"
+2026-02-22 02:05:32 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "-"
+2026-02-22 02:05:32 [Information] HTTP "PUT" "/api/Basket/9/3/-" responded 200 in 20.9988 ms
+2026-02-22 02:05:32 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:05:32 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:05:32 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 10.4080 ms
+2026-02-22 02:05:32 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "-"
+2026-02-22 02:05:32 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "-"
+2026-02-22 02:05:32 [Information] HTTP "PUT" "/api/Basket/9/3/-" responded 200 in 50.5442 ms
+2026-02-22 02:05:32 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:05:32 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:05:32 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.7967 ms
+2026-02-22 02:05:34 [Information] HTTP "POST" "/api/Card" responded 400 in 1.4907 ms
+2026-02-22 02:05:34 [Information] HTTP "POST" "/api/Card" responded 400 in 1.4910 ms
+2026-02-22 02:05:47 [Information] Get all gifts called
+2026-02-22 02:05:47 [Information] BLL: Get all gifts called
+2026-02-22 02:05:47 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:05:47 [Information] Returned gifts successfully
+2026-02-22 02:05:47 [Information] HTTP "GET" "/api/Gift" responded 200 in 10.5877 ms
+2026-02-22 02:05:47 [Information] Get all gifts called
+2026-02-22 02:05:47 [Information] BLL: Get all gifts called
+2026-02-22 02:05:47 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:05:47 [Information] Returned gifts successfully
+2026-02-22 02:05:47 [Information] HTTP "GET" "/api/Gift" responded 200 in 13.2223 ms
+2026-02-22 02:06:09 [Information] Get all gifts called
+2026-02-22 02:06:09 [Information] BLL: Get all gifts called
+2026-02-22 02:06:09 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:06:09 [Information] Returned gifts successfully
+2026-02-22 02:06:09 [Information] HTTP "GET" "/api/Gift" responded 200 in 42.6660 ms
+2026-02-22 02:06:09 [Information] Get all gifts called
+2026-02-22 02:06:09 [Information] BLL: Get all gifts called
+2026-02-22 02:06:09 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:06:09 [Information] Returned gifts successfully
+2026-02-22 02:06:09 [Information] HTTP "GET" "/api/Gift" responded 200 in 31.9989 ms
+2026-02-22 02:06:11 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 02:06:11 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 02:06:11 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 65.6191 ms
+2026-02-22 02:06:11 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:06:11 [Information] GetCards called for UserId: 9
+2026-02-22 02:06:11 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:06:11 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:06:11 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 02:06:11 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 31.1832 ms
+2026-02-22 02:06:11 [Information] Returned 24 cards for UserId: 9
+2026-02-22 02:06:11 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 35.3082 ms
+2026-02-22 02:06:12 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 02:06:12 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 02:06:12 [Information] HTTP "PUT" "/api/Basket/9/1/-" responded 200 in 25.0018 ms
+2026-02-22 02:06:12 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:06:12 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:06:12 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 16.3273 ms
+2026-02-22 02:06:14 [Information] HTTP "POST" "/api/Card" responded 400 in 2.0206 ms
+2026-02-22 02:06:14 [Information] HTTP "POST" "/api/Card" responded 400 in 2.1456 ms
+2026-02-22 02:16:09 [Information] Get all gifts called
+2026-02-22 02:16:09 [Information] BLL: Get all gifts called
+2026-02-22 02:16:12 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:16:12 [Information] Returned gifts successfully
+2026-02-22 02:16:12 [Information] HTTP "GET" "/api/Gift" responded 200 in 4623.0198 ms
+2026-02-22 02:16:12 [Information] Get all gifts called
+2026-02-22 02:16:12 [Information] BLL: Get all gifts called
+2026-02-22 02:16:12 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:16:12 [Information] Returned gifts successfully
+2026-02-22 02:16:12 [Information] HTTP "GET" "/api/Gift" responded 200 in 78.8082 ms
+2026-02-22 02:17:30 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 02:17:31 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 02:17:31 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 833.7455 ms
+2026-02-22 02:17:31 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:17:31 [Information] GetCards called for UserId: 9
+2026-02-22 02:17:31 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:17:31 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 02:17:31 [Information] Returned 24 cards for UserId: 9
+2026-02-22 02:17:31 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 161.4206 ms
+2026-02-22 02:17:31 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:17:31 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 193.1560 ms
+2026-02-22 02:17:32 [Information] HTTP "POST" "/api/Card" responded 400 in 138.5662 ms
+2026-02-22 02:17:32 [Information] HTTP "POST" "/api/Card" responded 400 in 142.3328 ms
+2026-02-22 02:17:58 [Information] Get all gifts called
+2026-02-22 02:17:58 [Information] BLL: Get all gifts called
+2026-02-22 02:17:58 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:17:58 [Information] Returned gifts successfully
+2026-02-22 02:17:58 [Information] HTTP "GET" "/api/Gift" responded 200 in 46.6599 ms
+2026-02-22 02:17:58 [Information] Get all gifts called
+2026-02-22 02:17:58 [Information] BLL: Get all gifts called
+2026-02-22 02:17:58 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:17:58 [Information] Returned gifts successfully
+2026-02-22 02:17:58 [Information] HTTP "GET" "/api/Gift" responded 200 in 15.6948 ms
+2026-02-22 02:18:01 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 02:18:01 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 02:18:01 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 91.2889 ms
+2026-02-22 02:18:01 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:18:01 [Information] GetCards called for UserId: 9
+2026-02-22 02:18:01 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:18:01 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:18:01 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 30.5532 ms
+2026-02-22 02:18:01 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 02:18:01 [Information] Returned 24 cards for UserId: 9
+2026-02-22 02:18:01 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 51.3576 ms
+2026-02-22 02:18:03 [Information] HTTP "POST" "/api/Card" responded 400 in 8.2977 ms
+2026-02-22 02:18:03 [Information] HTTP "POST" "/api/Card" responded 400 in 2.6206 ms
+2026-02-22 02:20:28 [Information] Get all gifts called
+2026-02-22 02:20:28 [Information] BLL: Get all gifts called
+2026-02-22 02:20:31 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:20:31 [Information] Returned gifts successfully
+2026-02-22 02:20:31 [Information] Get all gifts called
+2026-02-22 02:20:31 [Information] HTTP "GET" "/api/Gift" responded 200 in 4189.0210 ms
+2026-02-22 02:20:32 [Information] BLL: Get all gifts called
+2026-02-22 02:20:32 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:20:32 [Information] Returned gifts successfully
+2026-02-22 02:20:32 [Information] HTTP "GET" "/api/Gift" responded 200 in 117.2883 ms
+2026-02-22 02:20:36 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 02:20:36 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 02:20:36 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 851.7516 ms
+2026-02-22 02:20:36 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:20:36 [Information] GetCards called for UserId: 9
+2026-02-22 02:20:36 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:20:36 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 02:20:36 [Information] Returned 24 cards for UserId: 9
+2026-02-22 02:20:36 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 102.3409 ms
+2026-02-22 02:20:36 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:20:36 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 167.1284 ms
+2026-02-22 02:20:38 [Information] HTTP "POST" "/api/Card" responded 400 in 113.2825 ms
+2026-02-22 02:20:38 [Information] HTTP "POST" "/api/Card" responded 400 in 113.0751 ms
+2026-02-22 02:22:43 [Information] Get all gifts called
+2026-02-22 02:22:43 [Information] BLL: Get all gifts called
+2026-02-22 02:22:43 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:22:43 [Information] Returned gifts successfully
+2026-02-22 02:22:43 [Information] HTTP "GET" "/api/Gift" responded 200 in 100.1490 ms
+2026-02-22 02:22:43 [Information] Get all gifts called
+2026-02-22 02:22:43 [Information] BLL: Get all gifts called
+2026-02-22 02:22:43 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:22:43 [Information] Returned gifts successfully
+2026-02-22 02:22:43 [Information] HTTP "GET" "/api/Gift" responded 200 in 38.3049 ms
+2026-02-22 02:23:30 [Information] Get all gifts called
+2026-02-22 02:23:30 [Information] BLL: Get all gifts called
+2026-02-22 02:23:30 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:23:30 [Information] Returned gifts successfully
+2026-02-22 02:23:30 [Information] HTTP "GET" "/api/Gift" responded 200 in 43.8669 ms
+2026-02-22 02:23:30 [Information] Get all gifts called
+2026-02-22 02:23:30 [Information] BLL: Get all gifts called
+2026-02-22 02:23:30 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:23:30 [Information] Returned gifts successfully
+2026-02-22 02:23:30 [Information] HTTP "GET" "/api/Gift" responded 200 in 41.9048 ms
+2026-02-22 02:29:26 [Information] Get all gifts called
+2026-02-22 02:29:26 [Information] BLL: Get all gifts called
+2026-02-22 02:29:26 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:29:26 [Information] Returned gifts successfully
+2026-02-22 02:29:26 [Information] HTTP "GET" "/api/Gift" responded 200 in 132.0805 ms
+2026-02-22 02:29:26 [Information] Get all gifts called
+2026-02-22 02:29:26 [Information] BLL: Get all gifts called
+2026-02-22 02:29:26 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:29:26 [Information] Returned gifts successfully
+2026-02-22 02:29:26 [Information] HTTP "GET" "/api/Gift" responded 200 in 61.4833 ms
+2026-02-22 02:29:40 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 02:29:40 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 02:29:40 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 94.6985 ms
+2026-02-22 02:29:40 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:29:40 [Information] GetCards called for UserId: 9
+2026-02-22 02:29:40 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:29:40 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:29:40 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 30.6727 ms
+2026-02-22 02:29:40 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 02:29:40 [Information] Returned 24 cards for UserId: 9
+2026-02-22 02:29:40 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 59.2529 ms
+2026-02-22 02:29:42 [Information] HTTP "POST" "/api/Card" responded 400 in 6.1331 ms
+2026-02-22 02:29:42 [Information] HTTP "POST" "/api/Card" responded 400 in 2.7525 ms
+2026-02-22 02:32:25 [Information] Get all gifts called
+2026-02-22 02:32:25 [Information] BLL: Get all gifts called
+2026-02-22 02:32:25 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:32:25 [Information] Returned gifts successfully
+2026-02-22 02:32:25 [Information] HTTP "GET" "/api/Gift" responded 200 in 25.9886 ms
+2026-02-22 02:32:25 [Information] Get all gifts called
+2026-02-22 02:32:25 [Information] BLL: Get all gifts called
+2026-02-22 02:32:25 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:32:25 [Information] Returned gifts successfully
+2026-02-22 02:32:25 [Information] HTTP "GET" "/api/Gift" responded 200 in 43.0650 ms
+2026-02-22 02:32:36 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 02:32:36 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 02:32:36 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 81.2705 ms
+2026-02-22 02:32:36 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:32:36 [Information] GetCards called for UserId: 9
+2026-02-22 02:32:36 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:32:36 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:32:36 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 18.1897 ms
+2026-02-22 02:32:36 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 02:32:36 [Information] Returned 24 cards for UserId: 9
+2026-02-22 02:32:36 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 30.5900 ms
+2026-02-22 02:32:38 [Information] HTTP "POST" "/api/Card" responded 400 in 2.3442 ms
+2026-02-22 02:32:38 [Information] HTTP "POST" "/api/Card" responded 400 in 3.0809 ms
+2026-02-22 02:36:08 [Information] Get all gifts called
+2026-02-22 02:36:08 [Information] BLL: Get all gifts called
+2026-02-22 02:36:11 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:36:11 [Information] Returned gifts successfully
+2026-02-22 02:36:11 [Information] Get all gifts called
+2026-02-22 02:36:11 [Information] HTTP "GET" "/api/Gift" responded 200 in 4844.4951 ms
+2026-02-22 02:36:11 [Information] BLL: Get all gifts called
+2026-02-22 02:36:11 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:36:11 [Information] Returned gifts successfully
+2026-02-22 02:36:11 [Information] HTTP "GET" "/api/Gift" responded 200 in 151.7392 ms
+2026-02-22 02:36:23 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 02:36:24 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 02:36:24 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 785.5523 ms
+2026-02-22 02:36:24 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:36:24 [Information] GetCards called for UserId: 9
+2026-02-22 02:36:24 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:36:24 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 02:36:24 [Information] Returned 24 cards for UserId: 9
+2026-02-22 02:36:24 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 115.3101 ms
+2026-02-22 02:36:24 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:36:24 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 184.7589 ms
+2026-02-22 02:36:26 [Information] HTTP "POST" "/api/Card" responded 400 in 106.9920 ms
+2026-02-22 02:36:26 [Information] HTTP "POST" "/api/Card" responded 400 in 106.9886 ms
+2026-02-22 02:41:54 [Information] Get all gifts called
+2026-02-22 02:41:55 [Information] BLL: Get all gifts called
+2026-02-22 02:41:57 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:41:57 [Information] Returned gifts successfully
+2026-02-22 02:41:58 [Information] HTTP "GET" "/api/Gift" responded 200 in 4391.6107 ms
+2026-02-22 02:41:58 [Information] Get all gifts called
+2026-02-22 02:41:58 [Information] BLL: Get all gifts called
+2026-02-22 02:41:58 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:41:58 [Information] Returned gifts successfully
+2026-02-22 02:41:58 [Information] HTTP "GET" "/api/Gift" responded 200 in 112.6063 ms
+2026-02-22 02:42:06 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-22 02:42:07 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-22 02:42:07 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 930.9396 ms
+2026-02-22 02:42:07 [Information] GetCards called for UserId: 9
+2026-02-22 02:42:07 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:42:07 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:42:07 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 02:42:07 [Error] HTTP "GET" "/api/Auth/9/cards" responded 500 in 269.2548 ms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-02-22 02:42:07 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:42:07 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 366.6888 ms
+2026-02-22 02:42:07 [Error] An unhandled exception has occurred while executing the request.
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-02-22 02:42:38 [Information] Login attempt for Email: "leah@gmail.com"
+2026-02-22 02:42:38 [Information] BLL: Login attempt for Email: "leah@gmail.com"
+2026-02-22 02:42:38 [Information] BLL: Login successful. UserId: 9
+2026-02-22 02:42:38 [Information] BLL: CreateToken called for UserId: 9, Email: "leah@gmail.com"
+2026-02-22 02:42:38 [Information] BLL: Token created successfully for UserId: 9. ExpireMinutes: 60
+2026-02-22 02:42:38 [Information] Login successful. UserId: 9
+2026-02-22 02:42:38 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 242.3937 ms
+2026-02-22 02:42:39 [Information] Get all gifts called
+2026-02-22 02:42:39 [Information] BLL: Get all gifts called
+2026-02-22 02:42:39 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:42:39 [Information] Returned gifts successfully
+2026-02-22 02:42:39 [Information] HTTP "GET" "/api/Gift" responded 200 in 46.0980 ms
+2026-02-22 02:42:39 [Information] Get all gifts called
+2026-02-22 02:42:39 [Information] BLL: Get all gifts called
+2026-02-22 02:42:39 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:42:39 [Information] Returned gifts successfully
+2026-02-22 02:42:39 [Information] HTTP "GET" "/api/Gift" responded 200 in 16.2370 ms
+2026-02-22 02:42:44 [Information] Get all gifts called
+2026-02-22 02:42:44 [Information] BLL: Get all gifts called
+2026-02-22 02:42:44 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:42:44 [Information] Returned gifts successfully
+2026-02-22 02:42:44 [Information] HTTP "GET" "/api/Gift" responded 200 in 15.2146 ms
+2026-02-22 02:42:44 [Information] Get all gifts called
+2026-02-22 02:42:44 [Information] BLL: Get all gifts called
+2026-02-22 02:42:44 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:42:44 [Information] Returned gifts successfully
+2026-02-22 02:42:44 [Information] HTTP "GET" "/api/Gift" responded 200 in 108.1321 ms
+2026-02-22 02:42:45 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 02:42:45 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 02:42:45 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 139.4313 ms
+2026-02-22 02:42:45 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:42:45 [Information] GetCards called for UserId: 9
+2026-02-22 02:42:45 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:42:45 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:42:45 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 26.0450 ms
+2026-02-22 02:42:45 [Information] BLL: GetCards returned 24 cards for UserId: 9
+2026-02-22 02:42:45 [Error] HTTP "GET" "/api/Auth/9/cards" responded 500 in 151.2686 ms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-02-22 02:42:45 [Error] An unhandled exception has occurred while executing the request.
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-02-22 02:42:54 [Information] Card purchase attempt. UserId: 9, GiftId: 3, Quantity: 1
+2026-02-22 02:42:54 [Information] Card purchase attempt. UserId: 9, GiftId: 1, Quantity: 9
+2026-02-22 02:42:54 [Information] Card purchase attempt. UserId: 9, GiftId: 4, Quantity: 2
+2026-02-22 02:42:54 [Information] BLL: Add cards called. UserId: 9, GiftId: 1, Quantity: 9
+2026-02-22 02:42:54 [Information] BLL: Add cards called. UserId: 9, GiftId: 3, Quantity: 1
+2026-02-22 02:42:54 [Information] BLL: Add cards called. UserId: 9, GiftId: 4, Quantity: 2
+2026-02-22 02:42:54 [Information] BLL: Cards added successfully. UserId: 9, GiftId: 3, Quantity: 1
+2026-02-22 02:42:54 [Information] BLL: Cards added successfully. UserId: 9, GiftId: 4, Quantity: 2
+2026-02-22 02:42:54 [Information] Card purchase successful. UserId: 9, GiftId: 3, Quantity: 1
+2026-02-22 02:42:54 [Information] Card purchase successful. UserId: 9, GiftId: 4, Quantity: 2
+2026-02-22 02:42:54 [Information] HTTP "POST" "/api/Card" responded 200 in 160.1216 ms
+2026-02-22 02:42:54 [Information] HTTP "POST" "/api/Card" responded 200 in 161.1387 ms
+2026-02-22 02:42:54 [Information] BLL: Cards added successfully. UserId: 9, GiftId: 1, Quantity: 9
+2026-02-22 02:42:54 [Information] Card purchase successful. UserId: 9, GiftId: 1, Quantity: 9
+2026-02-22 02:42:54 [Information] HTTP "POST" "/api/Card" responded 200 in 210.8147 ms
+2026-02-22 02:42:54 [Warning] BLL: ClearBasket called for UserId: 9
+2026-02-22 02:42:54 [Information] BLL: ClearBasket completed for UserId: 9
+2026-02-22 02:42:54 [Information] HTTP "DELETE" "/api/Basket/9" responded 200 in 111.4703 ms
+2026-02-22 02:42:54 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:42:54 [Information] GetCards called for UserId: 9
+2026-02-22 02:42:54 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:42:54 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:42:54 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 22.0199 ms
+2026-02-22 02:42:54 [Information] BLL: GetCards returned 36 cards for UserId: 9
+2026-02-22 02:42:54 [Error] HTTP "GET" "/api/Auth/9/cards" responded 500 in 107.8264 ms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-02-22 02:42:54 [Error] An unhandled exception has occurred while executing the request.
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-02-22 02:44:47 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 3
+2026-02-22 02:44:47 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 3
+2026-02-22 02:44:47 [Information] HTTP "POST" "/api/Basket/9/3" responded 200 in 59.4008 ms
+2026-02-22 02:44:47 [Information] GetCards called for UserId: 9
+2026-02-22 02:44:47 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:44:47 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:44:47 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:44:47 [Information] BLL: GetCards returned 36 cards for UserId: 9
+2026-02-22 02:44:48 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 72.3453 ms
+2026-02-22 02:44:48 [Error] HTTP "GET" "/api/Auth/9/cards" responded 500 in 145.2999 ms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-02-22 02:44:48 [Error] An unhandled exception has occurred while executing the request.
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-02-22 02:44:51 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "+"
+2026-02-22 02:44:51 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "+"
+2026-02-22 02:44:51 [Information] HTTP "PUT" "/api/Basket/9/3/+" responded 200 in 58.7336 ms
+2026-02-22 02:44:51 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:44:51 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:44:51 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 18.7304 ms
+2026-02-22 02:44:52 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 3, Action: "+"
+2026-02-22 02:44:52 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 3, Action: "+"
+2026-02-22 02:44:52 [Information] HTTP "PUT" "/api/Basket/9/3/+" responded 200 in 62.7408 ms
+2026-02-22 02:44:52 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:44:52 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:44:52 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 20.2295 ms
+2026-02-22 02:44:58 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 4
+2026-02-22 02:44:58 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 4
+2026-02-22 02:44:58 [Information] HTTP "POST" "/api/Basket/9/4" responded 200 in 64.8202 ms
+2026-02-22 02:44:58 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:44:58 [Information] GetCards called for UserId: 9
+2026-02-22 02:44:58 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:44:58 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:44:58 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 11.0702 ms
+2026-02-22 02:44:58 [Information] BLL: GetCards returned 36 cards for UserId: 9
+2026-02-22 02:44:58 [Error] HTTP "GET" "/api/Auth/9/cards" responded 500 in 82.5485 ms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-02-22 02:44:58 [Error] An unhandled exception has occurred while executing the request.
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-02-22 02:45:01 [Information] Card purchase attempt. UserId: 9, GiftId: 4, Quantity: 1
+2026-02-22 02:45:01 [Information] Card purchase attempt. UserId: 9, GiftId: 3, Quantity: 3
+2026-02-22 02:45:01 [Information] BLL: Add cards called. UserId: 9, GiftId: 4, Quantity: 1
+2026-02-22 02:45:01 [Information] BLL: Add cards called. UserId: 9, GiftId: 3, Quantity: 3
+2026-02-22 02:45:01 [Information] BLL: Cards added successfully. UserId: 9, GiftId: 4, Quantity: 1
+2026-02-22 02:45:01 [Information] Card purchase successful. UserId: 9, GiftId: 4, Quantity: 1
+2026-02-22 02:45:01 [Information] HTTP "POST" "/api/Card" responded 200 in 49.8531 ms
+2026-02-22 02:45:01 [Information] BLL: Cards added successfully. UserId: 9, GiftId: 3, Quantity: 3
+2026-02-22 02:45:01 [Information] Card purchase successful. UserId: 9, GiftId: 3, Quantity: 3
+2026-02-22 02:45:01 [Information] HTTP "POST" "/api/Card" responded 200 in 70.5646 ms
+2026-02-22 02:45:01 [Warning] BLL: ClearBasket called for UserId: 9
+2026-02-22 02:45:01 [Information] BLL: ClearBasket completed for UserId: 9
+2026-02-22 02:45:01 [Information] HTTP "DELETE" "/api/Basket/9" responded 200 in 20.4187 ms
+2026-02-22 02:45:01 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:45:01 [Information] GetCards called for UserId: 9
+2026-02-22 02:45:01 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:45:01 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:45:01 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 14.6560 ms
+2026-02-22 02:45:01 [Information] BLL: GetCards returned 40 cards for UserId: 9
+2026-02-22 02:45:01 [Error] HTTP "GET" "/api/Auth/9/cards" responded 500 in 69.5091 ms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-02-22 02:45:01 [Error] An unhandled exception has occurred while executing the request.
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-02-22 02:49:51 [Information] HTTP "GET" "/api/Auth/9/cards" responded 401 in 19.5810 ms
+2026-02-22 02:50:28 [Information] Login attempt for Email: "leah@gmail.com"
+2026-02-22 02:50:28 [Information] BLL: Login attempt for Email: "leah@gmail.com"
+2026-02-22 02:50:28 [Information] BLL: Login successful. UserId: 9
+2026-02-22 02:50:28 [Information] BLL: CreateToken called for UserId: 9, Email: "leah@gmail.com"
+2026-02-22 02:50:28 [Information] BLL: Token created successfully for UserId: 9. ExpireMinutes: 60
+2026-02-22 02:50:28 [Information] Login successful. UserId: 9
+2026-02-22 02:50:28 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 107.4876 ms
+2026-02-22 02:50:52 [Information] GetCards called for UserId: 9
+2026-02-22 02:50:52 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:50:52 [Information] BLL: GetCards returned 40 cards for UserId: 9
+2026-02-22 02:50:52 [Error] HTTP "GET" "/api/Auth/9/cards" responded 500 in 101.9970 ms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-02-22 02:50:52 [Error] An unhandled exception has occurred while executing the request.
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-02-22 02:51:07 [Information] GetCards called for UserId: 9
+2026-02-22 02:51:07 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:51:07 [Information] BLL: GetCards returned 40 cards for UserId: 9
+2026-02-22 02:51:07 [Error] HTTP "GET" "/api/Auth/9/cards" responded 500 in 67.3577 ms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-02-22 02:51:07 [Error] An unhandled exception has occurred while executing the request.
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> List`1
+System.Collections.Generic.List`1[[project.Models.Card, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.List`1[[project.Models.DTO.CardHistoryDTO, project, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Card -> CardHistoryDTO
+project.Models.Card -> project.Models.DTO.CardHistoryDTO
+   at lambda_method132(Closure, Card, CardHistoryDTO, ResolutionContext)
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method131(Closure, Object, List`1, ResolutionContext)
+   at project.Controllers.AuthController.GetCards(Int32 id) in C:\Users\This User\Desktop\final project\server\project\Controllers\AuthController.cs:line 117
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-02-22 02:54:48 [Information] Login attempt for Email: "leah@gmail.com"
+2026-02-22 02:54:48 [Information] BLL: Login attempt for Email: "leah@gmail.com"
+2026-02-22 02:54:51 [Information] BLL: Login successful. UserId: 9
+2026-02-22 02:54:51 [Information] BLL: CreateToken called for UserId: 9, Email: "leah@gmail.com"
+2026-02-22 02:54:51 [Information] BLL: Token created successfully for UserId: 9. ExpireMinutes: 60
+2026-02-22 02:54:51 [Information] Login successful. UserId: 9
+2026-02-22 02:54:51 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 3615.1418 ms
+2026-02-22 02:55:21 [Information] GetCards called for UserId: 9
+2026-02-22 02:55:21 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:55:21 [Information] BLL: GetCards returned 40 cards for UserId: 9
+2026-02-22 02:55:21 [Information] Returned 40 cards for UserId: 9
+2026-02-22 02:55:21 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 261.4972 ms
+2026-02-22 02:55:33 [Information] Get all gifts called
+2026-02-22 02:55:33 [Information] BLL: Get all gifts called
+2026-02-22 02:55:33 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:55:33 [Information] Returned gifts successfully
+2026-02-22 02:55:33 [Information] HTTP "GET" "/api/Gift" responded 200 in 275.6348 ms
+2026-02-22 02:55:33 [Information] Get all gifts called
+2026-02-22 02:55:33 [Information] BLL: Get all gifts called
+2026-02-22 02:55:33 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:55:33 [Information] Returned gifts successfully
+2026-02-22 02:55:33 [Information] HTTP "GET" "/api/Gift" responded 200 in 25.1486 ms
+2026-02-22 02:55:35 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 02:55:35 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 02:55:35 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 352.5025 ms
+2026-02-22 02:55:35 [Information] GetCards called for UserId: 9
+2026-02-22 02:55:35 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:55:35 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:55:36 [Information] BLL: GetCards returned 40 cards for UserId: 9
+2026-02-22 02:55:36 [Information] Returned 40 cards for UserId: 9
+2026-02-22 02:55:36 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 41.5401 ms
+2026-02-22 02:55:36 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:55:36 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 149.6939 ms
+2026-02-22 02:55:42 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 02:55:42 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 02:55:42 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 77.8046 ms
+2026-02-22 02:55:42 [Information] GetCards called for UserId: 9
+2026-02-22 02:55:42 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:55:42 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 02:55:42 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:55:42 [Information] BLL: GetCards returned 40 cards for UserId: 9
+2026-02-22 02:55:42 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 34.2375 ms
+2026-02-22 02:55:42 [Information] Returned 40 cards for UserId: 9
+2026-02-22 02:55:42 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 44.6133 ms
+2026-02-22 02:55:45 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "+"
+2026-02-22 02:55:45 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "+"
+2026-02-22 02:55:45 [Information] HTTP "PUT" "/api/Basket/9/1/+" responded 200 in 49.9323 ms
+2026-02-22 02:55:45 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 02:55:45 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 02:55:45 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 13.4138 ms
+2026-02-22 02:56:12 [Information] Get all gifts called
+2026-02-22 02:56:12 [Information] BLL: Get all gifts called
+2026-02-22 02:56:12 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:56:12 [Information] Returned gifts successfully
+2026-02-22 02:56:12 [Information] HTTP "GET" "/api/Gift" responded 200 in 54.2588 ms
+2026-02-22 02:56:12 [Information] Get all gifts called
+2026-02-22 02:56:12 [Information] BLL: Get all gifts called
+2026-02-22 02:56:12 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:56:12 [Information] Returned gifts successfully
+2026-02-22 02:56:12 [Information] HTTP "GET" "/api/Gift" responded 200 in 31.8112 ms
+2026-02-22 02:57:03 [Information] Get all gifts called
+2026-02-22 02:57:03 [Information] BLL: Get all gifts called
+2026-02-22 02:57:03 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:57:03 [Information] Returned gifts successfully
+2026-02-22 02:57:03 [Information] HTTP "GET" "/api/Gift" responded 200 in 66.4639 ms
+2026-02-22 02:57:03 [Information] Get all gifts called
+2026-02-22 02:57:03 [Information] BLL: Get all gifts called
+2026-02-22 02:57:03 [Information] BLL: Retrieved gifts successfully
+2026-02-22 02:57:03 [Information] Returned gifts successfully
+2026-02-22 02:57:03 [Information] HTTP "GET" "/api/Gift" responded 200 in 19.1869 ms
+2026-02-22 03:02:02 [Information] Get all gifts called
+2026-02-22 03:02:02 [Information] BLL: Get all gifts called
+2026-02-22 03:02:02 [Information] BLL: Retrieved gifts successfully
+2026-02-22 03:02:02 [Information] Returned gifts successfully
+2026-02-22 03:02:02 [Information] HTTP "GET" "/api/Gift" responded 200 in 81.6247 ms
+2026-02-22 03:02:02 [Information] Get all gifts called
+2026-02-22 03:02:02 [Information] BLL: Get all gifts called
+2026-02-22 03:02:02 [Information] BLL: Retrieved gifts successfully
+2026-02-22 03:02:02 [Information] Returned gifts successfully
+2026-02-22 03:02:02 [Information] HTTP "GET" "/api/Gift" responded 200 in 28.9394 ms
+2026-02-22 03:02:07 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 03:02:07 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 03:02:07 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 48.3223 ms
+2026-02-22 03:02:07 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 03:02:07 [Information] GetCards called for UserId: 9
+2026-02-22 03:02:07 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 03:02:07 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 03:02:07 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 29.0539 ms
+2026-02-22 03:02:07 [Information] BLL: GetCards returned 40 cards for UserId: 9
+2026-02-22 03:02:07 [Information] Returned 40 cards for UserId: 9
+2026-02-22 03:02:07 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 69.3509 ms
+2026-02-22 03:40:16 [Information] Get all gifts called
+2026-02-22 03:40:16 [Information] BLL: Get all gifts called
+2026-02-22 03:40:16 [Information] BLL: Retrieved gifts successfully
+2026-02-22 03:40:16 [Information] Returned gifts successfully
+2026-02-22 03:40:16 [Information] HTTP "GET" "/api/Gift" responded 200 in 81.3371 ms
+2026-02-22 03:40:16 [Information] Get all gifts called
+2026-02-22 03:40:16 [Information] BLL: Get all gifts called
+2026-02-22 03:40:16 [Information] BLL: Retrieved gifts successfully
+2026-02-22 03:40:16 [Information] Returned gifts successfully
+2026-02-22 03:40:16 [Information] HTTP "GET" "/api/Gift" responded 200 in 9.1388 ms
+2026-02-22 03:44:19 [Information] Get all gifts called
+2026-02-22 03:44:20 [Information] BLL: Get all gifts called
+2026-02-22 03:44:23 [Information] BLL: Retrieved gifts successfully
+2026-02-22 03:44:23 [Information] Returned gifts successfully
+2026-02-22 03:44:23 [Information] HTTP "GET" "/api/Gift" responded 200 in 4732.5366 ms
+2026-02-22 03:44:23 [Information] Get all gifts called
+2026-02-22 03:44:23 [Information] BLL: Get all gifts called
+2026-02-22 03:44:23 [Information] BLL: Retrieved gifts successfully
+2026-02-22 03:44:23 [Information] Returned gifts successfully
+2026-02-22 03:44:23 [Information] HTTP "GET" "/api/Gift" responded 200 in 112.2768 ms
+2026-02-22 03:44:25 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 4
+2026-02-22 03:44:26 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 4
+2026-02-22 03:44:26 [Information] HTTP "POST" "/api/Basket/9/4" responded 200 in 795.8326 ms
+2026-02-22 03:44:26 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 03:44:26 [Information] GetCards called for UserId: 9
+2026-02-22 03:44:26 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 03:44:26 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 03:44:26 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 155.3774 ms
+2026-02-22 03:44:26 [Information] BLL: GetCards returned 40 cards for UserId: 9
+2026-02-22 03:44:26 [Information] Returned 40 cards for UserId: 9
+2026-02-22 03:44:26 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 274.9935 ms
+2026-02-22 03:45:19 [Information] Get all gifts called
+2026-02-22 03:45:19 [Information] BLL: Get all gifts called
+2026-02-22 03:45:19 [Information] BLL: Retrieved gifts successfully
+2026-02-22 03:45:19 [Information] Returned gifts successfully
+2026-02-22 03:45:19 [Information] HTTP "GET" "/api/Gift" responded 200 in 126.9937 ms
+2026-02-22 03:45:19 [Information] Get all gifts called
+2026-02-22 03:45:19 [Information] BLL: Get all gifts called
+2026-02-22 03:45:19 [Information] BLL: Retrieved gifts successfully
+2026-02-22 03:45:19 [Information] Returned gifts successfully
+2026-02-22 03:45:19 [Information] HTTP "GET" "/api/Gift" responded 200 in 86.7349 ms
+2026-02-22 03:45:25 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 4
+2026-02-22 03:45:25 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 4
+2026-02-22 03:45:25 [Information] HTTP "POST" "/api/Basket/9/4" responded 200 in 83.5615 ms
+2026-02-22 03:45:25 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 03:45:25 [Information] GetCards called for UserId: 9
+2026-02-22 03:45:25 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 03:45:25 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 03:45:25 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 32.8259 ms
+2026-02-22 03:45:25 [Information] BLL: GetCards returned 40 cards for UserId: 9
+2026-02-22 03:45:25 [Information] Returned 40 cards for UserId: 9
+2026-02-22 03:45:25 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 95.0317 ms
+2026-02-22 03:55:10 [Information] Get all gifts called
+2026-02-22 03:55:10 [Information] BLL: Get all gifts called
+2026-02-22 03:55:11 [Information] BLL: Retrieved gifts successfully
+2026-02-22 03:55:11 [Information] Returned gifts successfully
+2026-02-22 03:55:11 [Information] HTTP "GET" "/api/Gift" responded 200 in 104.5088 ms
+2026-02-22 03:55:11 [Information] Get all gifts called
+2026-02-22 03:55:11 [Information] BLL: Get all gifts called
+2026-02-22 03:55:11 [Information] BLL: Retrieved gifts successfully
+2026-02-22 03:55:11 [Information] Returned gifts successfully
+2026-02-22 03:55:11 [Information] HTTP "GET" "/api/Gift" responded 200 in 23.1327 ms
+2026-02-22 03:55:16 [Information] HTTP "POST" "/api/Basket/9/1" responded 401 in 14.6137 ms
+2026-02-22 03:55:25 [Information] HTTP "POST" "/api/Basket/9/1" responded 401 in 2.3552 ms
+2026-02-22 03:55:43 [Information] Login attempt for Email: "leah@gmail.com"
+2026-02-22 03:55:43 [Information] BLL: Login attempt for Email: "leah@gmail.com"
+2026-02-22 03:55:43 [Information] BLL: Login successful. UserId: 9
+2026-02-22 03:55:43 [Information] BLL: CreateToken called for UserId: 9, Email: "leah@gmail.com"
+2026-02-22 03:55:43 [Information] BLL: Token created successfully for UserId: 9. ExpireMinutes: 60
+2026-02-22 03:55:43 [Information] Login successful. UserId: 9
+2026-02-22 03:55:43 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 220.8141 ms
+2026-02-22 03:55:44 [Information] Get all gifts called
+2026-02-22 03:55:44 [Information] BLL: Get all gifts called
+2026-02-22 03:55:44 [Information] BLL: Retrieved gifts successfully
+2026-02-22 03:55:44 [Information] Returned gifts successfully
+2026-02-22 03:55:44 [Information] HTTP "GET" "/api/Gift" responded 200 in 22.6698 ms
+2026-02-22 03:55:44 [Information] Get all gifts called
+2026-02-22 03:55:44 [Information] BLL: Get all gifts called
+2026-02-22 03:55:44 [Information] BLL: Retrieved gifts successfully
+2026-02-22 03:55:44 [Information] Returned gifts successfully
+2026-02-22 03:55:44 [Information] HTTP "GET" "/api/Gift" responded 200 in 12.3071 ms
+2026-02-22 03:55:48 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 1
+2026-02-22 03:55:48 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 1
+2026-02-22 03:55:48 [Information] HTTP "POST" "/api/Basket/9/1" responded 200 in 60.7067 ms
+2026-02-22 03:55:48 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 03:55:48 [Information] GetCards called for UserId: 9
+2026-02-22 03:55:48 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 03:55:48 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 03:55:48 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 14.1324 ms
+2026-02-22 03:55:48 [Information] BLL: GetCards returned 40 cards for UserId: 9
+2026-02-22 03:55:48 [Information] Returned 40 cards for UserId: 9
+2026-02-22 03:55:48 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 24.3189 ms
+2026-02-22 03:55:55 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 03:55:55 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 03:55:55 [Information] HTTP "PUT" "/api/Basket/9/1/-" responded 200 in 48.5266 ms
+2026-02-22 03:55:55 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 03:55:55 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 03:55:55 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 20.9750 ms
+2026-02-22 03:55:55 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 03:55:56 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 03:55:56 [Information] HTTP "PUT" "/api/Basket/9/1/-" responded 200 in 48.8241 ms
+2026-02-22 03:55:56 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 03:55:56 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 03:55:56 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.5893 ms
+2026-02-22 03:55:56 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 03:55:56 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 03:55:56 [Information] HTTP "PUT" "/api/Basket/9/1/-" responded 200 in 37.0629 ms
+2026-02-22 03:55:56 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 03:55:56 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 03:55:56 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 14.3368 ms
+2026-02-22 03:55:57 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 03:55:57 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 03:55:57 [Information] HTTP "PUT" "/api/Basket/9/1/-" responded 200 in 21.9480 ms
+2026-02-22 03:55:57 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 03:55:57 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 03:55:57 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 9.9280 ms
+2026-02-22 03:55:58 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 03:55:58 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 1, Action: "-"
+2026-02-22 03:55:58 [Information] HTTP "PUT" "/api/Basket/9/1/-" responded 200 in 89.0068 ms
+2026-02-22 03:55:58 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 03:55:58 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 03:55:58 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 14.7741 ms
+2026-02-22 03:56:00 [Information] BLL: UpdateQuantity called. UserId: 9, GiftId: 4, Action: "-"
+2026-02-22 03:56:00 [Information] BLL: UpdateQuantity completed. UserId: 9, GiftId: 4, Action: "-"
+2026-02-22 03:56:00 [Information] HTTP "PUT" "/api/Basket/9/4/-" responded 200 in 48.9337 ms
+2026-02-22 03:56:00 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 03:56:00 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 03:56:00 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 11.0863 ms
+2026-02-22 03:56:04 [Information] Card purchase attempt. UserId: 9, GiftId: 4, Quantity: 1
+2026-02-22 03:56:04 [Information] BLL: Add cards called. UserId: 9, GiftId: 4, Quantity: 1
+2026-02-22 03:56:04 [Information] BLL: Cards added successfully. UserId: 9, GiftId: 4, Quantity: 1
+2026-02-22 03:56:04 [Information] Card purchase successful. UserId: 9, GiftId: 4, Quantity: 1
+2026-02-22 03:56:04 [Information] HTTP "POST" "/api/Card" responded 200 in 111.0531 ms
+2026-02-22 03:56:04 [Warning] BLL: ClearBasket called for UserId: 9
+2026-02-22 03:56:04 [Information] BLL: ClearBasket completed for UserId: 9
+2026-02-22 03:56:04 [Information] HTTP "DELETE" "/api/Basket/9" responded 200 in 34.2298 ms
+2026-02-22 03:56:04 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 03:56:04 [Information] GetCards called for UserId: 9
+2026-02-22 03:56:04 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 03:56:04 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 03:56:04 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 12.7568 ms
+2026-02-22 03:56:04 [Information] BLL: GetCards returned 41 cards for UserId: 9
+2026-02-22 03:56:04 [Information] Returned 41 cards for UserId: 9
+2026-02-22 03:56:04 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 22.3171 ms
+2026-02-22 04:01:51 [Information] Get all gifts called
+2026-02-22 04:01:51 [Information] BLL: Get all gifts called
+2026-02-22 04:01:51 [Information] BLL: Retrieved gifts successfully
+2026-02-22 04:01:51 [Information] Returned gifts successfully
+2026-02-22 04:01:51 [Information] HTTP "GET" "/api/Gift" responded 200 in 62.3996 ms
+2026-02-22 04:01:51 [Information] Get all gifts called
+2026-02-22 04:01:51 [Information] BLL: Get all gifts called
+2026-02-22 04:01:51 [Information] BLL: Retrieved gifts successfully
+2026-02-22 04:01:51 [Information] Returned gifts successfully
+2026-02-22 04:01:51 [Information] HTTP "GET" "/api/Gift" responded 200 in 79.7204 ms
+2026-02-22 04:02:19 [Information] Get all gifts called
+2026-02-22 04:02:19 [Information] BLL: Get all gifts called
+2026-02-22 04:02:19 [Information] BLL: Retrieved gifts successfully
+2026-02-22 04:02:19 [Information] Returned gifts successfully
+2026-02-22 04:02:19 [Information] HTTP "GET" "/api/Gift" responded 200 in 9.4447 ms
+2026-02-22 04:02:19 [Information] Get all gifts called
+2026-02-22 04:02:19 [Information] BLL: Get all gifts called
+2026-02-22 04:02:19 [Information] BLL: Retrieved gifts successfully
+2026-02-22 04:02:19 [Information] Returned gifts successfully
+2026-02-22 04:02:19 [Information] HTTP "GET" "/api/Gift" responded 200 in 11.3764 ms
+2026-02-22 04:02:24 [Information] BLL: AddToBasket called. UserId: 9, GiftId: 4
+2026-02-22 04:02:25 [Information] BLL: AddToBasket completed. UserId: 9, GiftId: 4
+2026-02-22 04:02:25 [Information] HTTP "POST" "/api/Basket/9/4" responded 200 in 72.0545 ms
+2026-02-22 04:02:25 [Information] BLL: Get basket items for UserId: 9
+2026-02-22 04:02:25 [Information] GetCards called for UserId: 9
+2026-02-22 04:02:25 [Information] BLL: GetCards called for UserId: 9
+2026-02-22 04:02:25 [Information] BLL: Retrieved basket items for UserId: 9
+2026-02-22 04:02:25 [Information] HTTP "GET" "/api/Basket/9" responded 200 in 8.9132 ms
+2026-02-22 04:02:25 [Information] BLL: GetCards returned 41 cards for UserId: 9
+2026-02-22 04:02:25 [Information] Returned 41 cards for UserId: 9
+2026-02-22 04:02:25 [Information] HTTP "GET" "/api/Auth/9/cards" responded 200 in 27.9870 ms
+2026-02-22 04:02:50 [Information] Get all gifts called
+2026-02-22 04:02:50 [Information] BLL: Get all gifts called
+2026-02-22 04:02:50 [Information] BLL: Retrieved gifts successfully
+2026-02-22 04:02:50 [Information] Returned gifts successfully
+2026-02-22 04:02:50 [Information] HTTP "GET" "/api/Gift" responded 200 in 19.2361 ms
+2026-02-22 04:02:50 [Information] Get all gifts called
+2026-02-22 04:02:50 [Information] BLL: Get all gifts called
+2026-02-22 04:02:50 [Information] BLL: Retrieved gifts successfully
+2026-02-22 04:02:50 [Information] Returned gifts successfully
+2026-02-22 04:02:50 [Information] HTTP "GET" "/api/Gift" responded 200 in 12.0373 ms
+2026-02-22 04:10:14 [Information] Get all gifts called
+2026-02-22 04:10:14 [Information] BLL: Get all gifts called
+2026-02-22 04:10:14 [Information] BLL: Retrieved gifts successfully
+2026-02-22 04:10:14 [Information] Returned gifts successfully
+2026-02-22 04:10:14 [Information] HTTP "GET" "/api/Gift" responded 200 in 23.7587 ms
+2026-02-22 04:10:14 [Information] Get all gifts called
+2026-02-22 04:10:14 [Information] BLL: Get all gifts called
+2026-02-22 04:10:14 [Information] BLL: Retrieved gifts successfully
+2026-02-22 04:10:14 [Information] Returned gifts successfully
+2026-02-22 04:10:14 [Information] HTTP "GET" "/api/Gift" responded 200 in 61.5966 ms
+2026-02-22 04:24:56 [Information] Get all gifts called
+2026-02-22 04:24:56 [Information] BLL: Get all gifts called
+2026-02-22 04:24:56 [Information] BLL: Retrieved gifts successfully
+2026-02-22 04:24:56 [Information] Returned gifts successfully
+2026-02-22 04:24:56 [Information] HTTP "GET" "/api/Gift" responded 200 in 44.1405 ms
+2026-02-22 04:24:56 [Information] Get all gifts called
+2026-02-22 04:24:56 [Information] BLL: Get all gifts called
+2026-02-22 04:24:56 [Information] BLL: Retrieved gifts successfully
+2026-02-22 04:24:56 [Information] Returned gifts successfully
+2026-02-22 04:24:56 [Information] HTTP "GET" "/api/Gift" responded 200 in 8.3003 ms
+2026-02-22 04:40:10 [Information] Register attempt for Email: "ss@ss.ss"
+2026-02-22 04:40:10 [Information] BLL: Register attempt for Email: "ss@ss.ss"
+2026-02-22 04:40:10 [Information] BLL: User registered successfully. UserId: 12
+2026-02-22 04:40:10 [Information] User registered successfully. Email: "ss@ss.ss"
+2026-02-22 04:40:10 [Information] HTTP "POST" "/api/Auth/register" responded 200 in 149.8655 ms
+2026-02-22 04:40:21 [Information] Login attempt for Email: "ss@ss.ss"
+2026-02-22 04:40:21 [Information] BLL: Login attempt for Email: "ss@ss.ss"
+2026-02-22 04:40:21 [Information] BLL: Login successful. UserId: 12
+2026-02-22 04:40:21 [Information] BLL: CreateToken called for UserId: 12, Email: "ss@ss.ss"
+2026-02-22 04:40:21 [Information] BLL: Token created successfully for UserId: 12. ExpireMinutes: 60
+2026-02-22 04:40:21 [Information] Login successful. UserId: 12
+2026-02-22 04:40:21 [Information] HTTP "POST" "/api/Auth/login" responded 200 in 19.8868 ms
+2026-02-22 04:40:21 [Information] Get all gifts called
+2026-02-22 04:40:21 [Information] BLL: Get all gifts called
+2026-02-22 04:40:21 [Information] BLL: Retrieved gifts successfully
+2026-02-22 04:40:21 [Information] Returned gifts successfully
+2026-02-22 04:40:21 [Information] HTTP "GET" "/api/Gift" responded 200 in 48.4770 ms
+2026-02-22 04:40:21 [Information] Get all gifts called
+2026-02-22 04:40:21 [Information] BLL: Get all gifts called
+2026-02-22 04:40:21 [Information] BLL: Retrieved gifts successfully
+2026-02-22 04:40:21 [Information] Returned gifts successfully
+2026-02-22 04:40:21 [Information] HTTP "GET" "/api/Gift" responded 200 in 7.4280 ms
+2026-02-22 04:42:26 [Information] BLL: AddToBasket called. UserId: 12, GiftId: 3
+2026-02-22 04:42:26 [Information] BLL: AddToBasket completed. UserId: 12, GiftId: 3
+2026-02-22 04:42:26 [Information] HTTP "POST" "/api/Basket/12/3" responded 200 in 41.3869 ms
+2026-02-22 04:42:26 [Information] GetCards called for UserId: 12
+2026-02-22 04:42:26 [Information] BLL: Get basket items for UserId: 12
+2026-02-22 04:42:26 [Information] BLL: GetCards called for UserId: 12
+2026-02-22 04:42:26 [Information] BLL: Retrieved basket items for UserId: 12
+2026-02-22 04:42:27 [Information] HTTP "GET" "/api/Basket/12" responded 200 in 67.7649 ms
+2026-02-22 04:42:27 [Information] BLL: GetCards returned 0 cards for UserId: 12
+2026-02-22 04:42:27 [Information] Returned 0 cards for UserId: 12
+2026-02-22 04:42:27 [Information] HTTP "GET" "/api/Auth/12/cards" responded 200 in 49.5418 ms
+2026-02-22 04:42:34 [Information] BLL: UpdateQuantity called. UserId: 12, GiftId: 3, Action: "+"
+2026-02-22 04:42:34 [Information] BLL: UpdateQuantity completed. UserId: 12, GiftId: 3, Action: "+"
+2026-02-22 04:42:34 [Information] HTTP "PUT" "/api/Basket/12/3/+" responded 200 in 57.9364 ms
+2026-02-22 04:42:34 [Information] BLL: Get basket items for UserId: 12
+2026-02-22 04:42:34 [Information] BLL: Retrieved basket items for UserId: 12
+2026-02-22 04:42:34 [Information] HTTP "GET" "/api/Basket/12" responded 200 in 15.5841 ms
+2026-02-22 04:42:37 [Information] BLL: AddToBasket called. UserId: 12, GiftId: 10
+2026-02-22 04:42:37 [Information] BLL: AddToBasket completed. UserId: 12, GiftId: 10
+2026-02-22 04:42:37 [Information] HTTP "POST" "/api/Basket/12/10" responded 200 in 51.1438 ms
+2026-02-22 04:42:37 [Information] BLL: Get basket items for UserId: 12
+2026-02-22 04:42:37 [Information] BLL: Retrieved basket items for UserId: 12
+2026-02-22 04:42:37 [Information] GetCards called for UserId: 12
+2026-02-22 04:42:37 [Information] HTTP "GET" "/api/Basket/12" responded 200 in 8.9397 ms
+2026-02-22 04:42:37 [Information] BLL: GetCards called for UserId: 12
+2026-02-22 04:42:37 [Information] BLL: GetCards returned 0 cards for UserId: 12
+2026-02-22 04:42:37 [Information] Returned 0 cards for UserId: 12
+2026-02-22 04:42:37 [Information] HTTP "GET" "/api/Auth/12/cards" responded 200 in 18.5035 ms
+2026-02-22 04:42:40 [Information] BLL: AddToBasket called. UserId: 12, GiftId: 7
+2026-02-22 04:42:40 [Information] BLL: AddToBasket completed. UserId: 12, GiftId: 7
+2026-02-22 04:42:40 [Information] HTTP "POST" "/api/Basket/12/7" responded 200 in 52.1925 ms
+2026-02-22 04:42:40 [Information] BLL: Get basket items for UserId: 12
+2026-02-22 04:42:40 [Information] GetCards called for UserId: 12
+2026-02-22 04:42:40 [Information] BLL: Retrieved basket items for UserId: 12
+2026-02-22 04:42:40 [Information] BLL: GetCards called for UserId: 12
+2026-02-22 04:42:40 [Information] HTTP "GET" "/api/Basket/12" responded 200 in 8.5260 ms
+2026-02-22 04:42:40 [Information] BLL: GetCards returned 0 cards for UserId: 12
+2026-02-22 04:42:40 [Information] Returned 0 cards for UserId: 12
+2026-02-22 04:42:40 [Information] HTTP "GET" "/api/Auth/12/cards" responded 200 in 27.9335 ms
+2026-02-22 04:53:11 [Information] Get all gifts called
+2026-02-22 04:53:11 [Information] BLL: Get all gifts called
+2026-02-22 04:53:11 [Information] BLL: Retrieved gifts successfully
+2026-02-22 04:53:11 [Information] Returned gifts successfully
+2026-02-22 04:53:11 [Information] HTTP "GET" "/api/Gift" responded 200 in 56.5769 ms
+2026-02-22 04:53:11 [Information] Get all gifts called
+2026-02-22 04:53:11 [Information] BLL: Get all gifts called
+2026-02-22 04:53:11 [Information] BLL: Retrieved gifts successfully
+2026-02-22 04:53:11 [Information] Returned gifts successfully
+2026-02-22 04:53:11 [Information] HTTP "GET" "/api/Gift" responded 200 in 16.1986 ms
+2026-02-22 05:14:40 [Information] Get all gifts called
+2026-02-22 05:14:40 [Information] BLL: Get all gifts called
+2026-02-22 05:14:41 [Information] BLL: Retrieved gifts successfully
+2026-02-22 05:14:41 [Information] Returned gifts successfully
+2026-02-22 05:14:41 [Information] HTTP "GET" "/api/Gift" responded 200 in 125.0668 ms
+2026-02-22 05:14:41 [Information] Get all gifts called
+2026-02-22 05:14:41 [Information] BLL: Get all gifts called
+2026-02-22 05:14:41 [Information] BLL: Retrieved gifts successfully
+2026-02-22 05:14:41 [Information] Returned gifts successfully
+2026-02-22 05:14:41 [Information] HTTP "GET" "/api/Gift" responded 200 in 49.7378 ms
+2026-02-22 05:23:51 [Information] Get all gifts called
+2026-02-22 05:23:51 [Information] BLL: Get all gifts called
+2026-02-22 05:23:51 [Information] BLL: Retrieved gifts successfully
+2026-02-22 05:23:51 [Information] Returned gifts successfully
+2026-02-22 05:23:51 [Information] HTTP "GET" "/api/Gift" responded 200 in 36.8570 ms
+2026-02-22 05:23:52 [Information] Get all gifts called
+2026-02-22 05:23:52 [Information] BLL: Get all gifts called
+2026-02-22 05:23:52 [Information] BLL: Retrieved gifts successfully
+2026-02-22 05:23:52 [Information] Returned gifts successfully
+2026-02-22 05:23:52 [Information] HTTP "GET" "/api/Gift" responded 200 in 17.0672 ms
+2026-02-22 21:10:25 [Information] Get all gifts called
+2026-02-22 21:10:25 [Information] BLL: Get all gifts called
+2026-02-22 21:10:25 [Information] BLL: Retrieved gifts successfully
+2026-02-22 21:10:25 [Information] Returned gifts successfully
+2026-02-22 21:10:25 [Information] HTTP "GET" "/api/Gift" responded 200 in 88.0786 ms
+2026-02-22 21:10:25 [Information] Get all gifts called
+2026-02-22 21:10:25 [Information] BLL: Get all gifts called
+2026-02-22 21:10:25 [Information] BLL: Retrieved gifts successfully
+2026-02-22 21:10:25 [Information] Returned gifts successfully
+2026-02-22 21:10:25 [Information] HTTP "GET" "/api/Gift" responded 200 in 43.1822 ms
+2026-02-22 21:10:27 [Information] HTTP "POST" "/api/Basket/12/4" responded 401 in 6.2207 ms
